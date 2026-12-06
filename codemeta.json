@@ -1,0 +1,32 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "CoreML-PhysicsNeMo",
+  "description": "Native Apple Silicon Core ML port of NVIDIA PhysicsNeMo and Earth-2 Physical AI foundation models on the 16-Core Apple Neural Engine (38 TOPS).",
+  "codeRepository": "https://github.com/alexpospekhov/coreml-physicsnemo",
+  "url": "https://github.com/alexpospekhov/coreml-physicsnemo",
+  "version": "0.1.1",
+  "datePublished": "2026-12-06",
+  "license": "https://spdx.org/licenses/Apache-2.0",
+  "programmingLanguage": [
+    "Swift",
+    "Python"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0006-0382-4576",
+      "givenName": "Alex",
+      "familyName": "Pospekhov",
+      "url": "https://alexpospekhov.com"
+    }
+  ],
+  "keywords": [
+    "apple-silicon",
+    "coreml",
+    "apple-neural-engine",
+    "physical-ai",
+    "physicsnemo",
+    "neural-operator"
+  ]
+}
