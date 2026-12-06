@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "CoreML-PhysicsNeMo: Native Apple Silicon & Core ML Port of NVIDIA Physical AI Foundation Models"
+message: "If you use these Core ML ports, Apple Neural Engine models, or PhysicalAIStudio in your work, please cite this repository or the Hugging Face model DOI."
+type: software
+authors:
+  - given-names: Alex
+    family-names: Pospekhov
+    orcid: "https://orcid.org/0009-0006-0382-4576"
+repository-code: "https://github.com/alexpospekhov/coreml-physicsnemo"
+url: "https://huggingface.co/alexpospekhov/coreml-physicsnemo"
+doi: "10.57967/hf/12206"
+identifiers:
+  - type: doi
+    value: "10.57967/hf/12206"
+    description: "Pre-converted Core ML model weights on Hugging Face"
+license: Apache-2.0
+version: "0.1.0-preview"
+date-released: "2026-10-10"
+keywords:
+  - apple-silicon
+  - coreml
+  - apple-neural-engine
+  - physical-ai
+  - physicsnemo
+  - neural-operator
+  - transolver
+  - earth-2
+  - swift
