@@ -53,7 +53,7 @@
   <text x="542" y="121" text-anchor="middle" class="serif-sm">26/26 checkpoints  ·  zero-Python <tspan class="mono">CoreAISession</tspan></text>
 
   <rect x="389" y="132" width="146" height="28" rx="1.5" fill="#FFFFFF" stroke="#4B5563" stroke-width="0.7"/>
-  <text x="462" y="149" text-anchor="middle" class="serif-sm">Metal 4 <tspan class="mono">natten2d_rope</tspan></text>
+  <text x="462" y="149" text-anchor="middle" class="serif-sm">Metal <tspan class="mono">natten2d_rope</tspan></text>
 
   <rect x="549" y="132" width="146" height="28" rx="1.5" fill="#FFFFFF" stroke="#4B5563" stroke-width="0.7"/>
   <text x="622" y="149" text-anchor="middle" class="serif-sm">256² Crop-Agnostic Tiles</text>

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Generate Figure 6: PCFlow/PU-HNO-grade vector architectural schematic of
-Fused Metal 4 `natten2d_rope` + Crop-Agnostic 256x256 Tiling for 678M-707M
+Fused Metal `natten2d_rope` + Crop-Agnostic 256x256 Tiling for 678M-707M
 CorrDiff-ERA5-HRRR Diffusion Transformers on 48 GB Apple Silicon UMA.
 
 Writes clean SVG and compiles to vector PDF + 300-DPI PNG via `/opt/homebrew/bin/rsvg-convert`.
@@ -83,7 +83,7 @@ def main() -> int:
 
   <!-- Main Header -->
   <text x="540" y="25" text-anchor="middle" class="title">
-    Scaling 678M–707M Weather DiTs (CorrDiff-ERA5-HRRR) to 48 GB Apple Silicon via Crop-Agnostic Tiling &amp; Fused Metal 4 natten2d_rope
+    Scaling 678M–707M Weather DiTs (CorrDiff-ERA5-HRRR) to 48 GB Apple Silicon via Crop-Agnostic Tiling &amp; Fused Metal natten2d_rope
   </text>
 
   <!-- ==================== ZONE A: MONOLITHIC BOTTLENECK (LEFT) ==================== -->
@@ -185,9 +185,9 @@ def main() -> int:
   <line x1="622" y1="184" x2="684" y2="380" stroke="#0072B2" stroke-width="1.2" stroke-dasharray="4,3"/>
   <line x1="656" y1="215" x2="682" y2="215" stroke="#0072B2" stroke-width="2.4" marker-end="url(#arr-blue)"/>
 
-  <!-- ==================== ZONE C: ZOOM-IN METAL 4 NATTEN2D_ROPE SHADER (RIGHT) ==================== -->
+  <!-- ==================== ZONE C: ZOOM-IN METAL NATTEN2D_ROPE SHADER (RIGHT) ==================== -->
   <rect x="688" y="42" width="376" height="352" rx="10" fill="url(#g-blue)" stroke="#0072B2" stroke-width="1.5"/>
-  <text x="702" y="62" class="zone-lbl" fill="#0072B2">c   ZOOM-IN: FUSED METAL 4 natten2d_rope KERNEL</text>
+  <text x="702" y="62" class="zone-lbl" fill="#0072B2">c   ZOOM-IN: FUSED METAL natten2d_rope KERNEL</text>
   <text x="702" y="81" class="h2">Drop-in Replacement for CUDA NATTEN</text>
 
   <!-- Step 1: Separated Adaptive Modulation -->
@@ -215,7 +215,7 @@ def main() -> int:
     <rect x="18" y="18" width="12" height="12" rx="1.5" fill="#0072B2"/>
     <text x="33" y="54" text-anchor="middle" class="mono" style="font-size:8px">k = 31×31</text>
   </g>
-  <text x="716" y="266" class="h3" fill="#047857">3. Fused Metal 4 Neighborhood Attention</text>
+  <text x="716" y="266" class="h3" fill="#047857">3. Fused Metal Neighborhood Attention</text>
   <text x="716" y="283" class="body">• Exact NATTEN border-clamping index map</text>
   <text x="716" y="298" class="body">• Streaming online softmax in threadgroup SRAM</text>
   <text x="716" y="313" class="body">• Zero materialized (HW × HW) attention matrix</text>

@@ -164,7 +164,7 @@ def main() -> int:
         f'  <rect x="16" y="{by}" width="1048" height="46" rx="8" fill="#F8FAFC" stroke="#334155" stroke-width="1.1"/>\n'
         f'  <text x="30" y="{by+18}" class="cat" fill="#0F172A">+ 6 Additional Non-Registry Pretrained Checkpoints Executed in Swift Core AI (Total = 26/26):</text>\n'
         f'  <text x="30" y="{by+36}" class="foot">'
-        f'CorrDiff-ERA5-HRRR Base (678.4M) &amp; 2-NFE Distil (707.6M) [Metal 4 natten2d_rope]   ·   '
+        f'CorrDiff-ERA5-HRRR Base (678.4M) &amp; 2-NFE Distil (707.6M) [Metal natten2d_rope]   ·   '
         f'DoMINO Surface &amp; Volume (DrivAerML)   ·   '
         f'GeoTransolver Surface &amp; Volume (DrivAerML)'
         f'</text>\n'

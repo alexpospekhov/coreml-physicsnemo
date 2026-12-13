@@ -305,7 +305,7 @@ This dataset distributes **24 open-license Apple Core AI (`.aimodel`) weight bun
    let result = try await session.run(inputs: tensors)
    ```
 
-See [PORTING_ENGINEERING_LOG.md](PORTING_ENGINEERING_LOG.md) for the complete technical log of Metal 4 neighborhood attention kernels, real-arithmetic 2D DFT lowering, FP32 conditioning baselines, unified-memory tiling, and upstream PhysicsNeMo 2.1.1 bugs uncovered during porting.
+See [PORTING_ENGINEERING_LOG.md](PORTING_ENGINEERING_LOG.md) for the complete technical log of Metal neighborhood attention kernels, real-arithmetic 2D DFT lowering, FP32 conditioning baselines, unified-memory tiling, and upstream PhysicsNeMo 2.1.1 bugs uncovered during porting.
 ''')
 
     print(f"STAGED HF DATASET AT: {out}")

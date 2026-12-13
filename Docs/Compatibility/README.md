@@ -1,3 +1,5 @@
+> **v2.0 GA Status:** All 32/32 PhysicsNeMo 2.1.1 registered architectures are verified in Swift + MLX (`qualified.tsv`), and 26/26 checkpoints (24 open-license `.aimodel` bundles + 2 fetch recipes) are verified on Core AI 1.0 GA (`COREAI_GA_24MODELS_VERIFICATION.json`). Notes below referring to the 8-package preview apply to the archived v0.1 baseline (`swift.tsv`, `weights.tsv`).
+
 # PhysicsNeMo 2.1.1 compatibility ledger
 
 The source baseline is NVIDIA commit `7e08f49f0af9af547f5834abbdcb7c486e2a4f32`. The ledger provides the denominator for the Swift framework port. Its rows include implementation-level names, imports, aliases and example assets, so the row count is not a count of models. [Pinned source](https://github.com/NVIDIA/physicsnemo/tree/7e08f49f0af9af547f5834abbdcb7c486e2a4f32)

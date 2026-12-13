@@ -20,7 +20,8 @@
   <a href="#3232-swift-and-mlx-coverage">32/32 coverage</a> ·
   <a href="#upstream-bugs-found">Upstream bugs</a> ·
   <a href="#what-failed-and-honest-limits">Limits</a> ·
-  <a href="#preprint-and-licenses">Paper & licenses</a>
+  <a href="https://huggingface.co/datasets/alexpospekhov/PhysicsNeMo-CoreAI-Apple-Silicon">Weights (HF)</a> ·
+  <a href="#preprint-and-licenses">Licenses</a>
 </p>
 
 # PhysicsNeMo on Apple Silicon
@@ -55,18 +56,26 @@ cd coreml-physicsnemo
 swift test -j 8
 ```
 
-Run any verified .aimodel checkpoint from Swift 6 via CoreAISession and PhysicsModelCatalog:
+Download the 24 Core AI 1.0 GA `.aimodel` bundles (15.36 GB SI) from [alexpospekhov/PhysicsNeMo-CoreAI-Apple-Silicon](https://huggingface.co/datasets/alexpospekhov/PhysicsNeMo-CoreAI-Apple-Silicon) (or the [NVIDIA PhysicsNeMo HF Collection](https://huggingface.co/collections/alexpospekhov/nvidia-physicsnemo-on-apple-silicon-6b1e44d835749c569b67a343)) and verify all 191 indexed SHA-256 digests:
+
+```zsh
+hf download alexpospekhov/PhysicsNeMo-CoreAI-Apple-Silicon --repo-type dataset --local-dir ./PhysicsNeMo-CoreAI-Apple-Silicon
+(cd ./PhysicsNeMo-CoreAI-Apple-Silicon && python3 verify.py)
+```
+
+Load any verified `.aimodel` checkpoint from Swift 6 via `CoreAISession` and `PhysicsModelCatalog`:
 
 ```swift
 import AppleSiliconPhysics
 import Foundation
 
 let catalog = try PhysicsModelCatalog(
-    manifest: URL(fileURLWithPath: "./coreai-catalog.json"),
-    expectedSHA256: expectedDigest
+    manifest: URL(fileURLWithPath: "./PhysicsNeMo-CoreAI-Apple-Silicon/coreai-catalog.json"),
+    expectedSHA256: "ca8c32009b3ac30d7ba6e5d49f0ad79d889d5f8650eb95f226d04c45ee4a24ce"
 )
 let selector = catalog.selectors.first { $0.model == "Transolver-Surface" }!
 let session = try await CoreAISession(catalog: catalog, selector: selector)
+let inputs = try session.makeZeroInputs() // or bind DrivAerML surface mesh tensors
 let result = try await session.run(inputs: inputs)
 print("Warm latency (ms):", result.runMilliseconds)
 ```
@@ -85,7 +94,7 @@ Physical verification plots of ModAFNO 0.25-degree global 2 m temperature (Swift
 
 ### Warm inference latency, cold AOT compile time, and IOReport energy
 
-Hardware comparison across all seven profiled Core AI families, exposing the cold-compile to warm-inference ratio (3x to 81x) and the FIGConvNet (63.19 ms, 19.4 W GPU) vs DoMINO (157.10 ms, 8.8 W GPU) 3D-gather memory-bandwidth bottleneck.
+Hardware comparison across all seven profiled Core AI families, exposing the cold-compile to warm-inference ratio (2.7x to 81x) and the FIGConvNet (63.19 ms, 19.4 W GPU) vs DoMINO (157.10 ms, 8.8 W GPU) 3D-gather memory-bandwidth bottleneck.
 
 <p align="center">
   <img src="./assets/showcase/fig2-latency-energy-m3max.png" width="100%" alt="Apple M3 Max Core AI warm latency vs cold compile duration and IOReport GPU energy Pareto frontier across 7 physics model families">
@@ -100,7 +109,7 @@ Every entry point in NVIDIA PhysicsNeMo 2.1.1 (`pyproject.toml` registry: 32 mod
 - Graph and mesh operators, 6 models: `GraphCastNet`, `MeshGraphNet`, `MeshGraphKAN`, `BiStrideMeshGraphNet`, `HybridMeshGraphNet`, `VFGN`.
 - 3D CFD, image, and sequence models, 8 models: `Transolver`, `FIGConvUNet`, `Pix2Pix`, `Pix2PixUnet`, `SRResNet`, `One2ManyRNN`, `Seq2SeqRNN`, `FullyConnected`.
 
-Alongside the 32 registered registry models, the Swift package and Core AI catalog ship native `DoMINO` Surface/Volume and experimental `GeoTransolver` Surface/Volume automotive aerodynamics builds.
+Alongside the 32 registered models, the Swift package and Core AI catalog ship native `DoMINO` Surface/Volume and experimental `GeoTransolver` Surface/Volume automotive aerodynamics builds.
 
 ## Key porting techniques
 

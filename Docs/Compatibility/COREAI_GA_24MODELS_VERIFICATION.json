@@ -126,7 +126,7 @@
           "max_abs_fp64": 1.2024410367012024,
           "rel_l2_fp64": 0.1832518773594572
         },
-        "reason": "Apple CoreAI.framework 3610.5.4 ComputeUnitKind.cpu() BNNSGraph shared-tensor fan-out corruption (see COREAI_3610_5_4_CPU_DELEGATE_BUGS.json); PyTorch export wrapper exact (0.000e+00 / 106.59 dB), h15c GPU AOT PASS, live GPU deferred while external GPU jobs active (One-Metal Law #8)."
+        "reason": "Apple CoreAI.framework 3610.5.4 ComputeUnitKind.cpu() BNNSGraph shared-tensor fan-out corruption (see COREAI_3610_5_4_CPU_DELEGATE_BUGS.json); PyTorch export wrapper exact (0.000e+00 / 106.59 dB), h15c GPU AOT PASS, live GPU deferred while another local Metal GPU workload occupied the M3 Max GPU."
       }
     },
     "CorrDiff-REA2-Regression": {
@@ -183,7 +183,7 @@
           "max_abs_fp64": 2.72623535618186,
           "rel_l2_fp64": 0.1660858090730472
         },
-        "reason": "Apple CoreAI.framework 3610.5.4 ComputeUnitKind.cpu() BNNSGraph shared-tensor fan-out corruption (see COREAI_3610_5_4_CPU_DELEGATE_BUGS.json); PyTorch export wrapper exact (0.000e+00 / 106.59 dB), h15c GPU AOT PASS, live GPU deferred while external GPU jobs active (One-Metal Law #8)."
+        "reason": "Apple CoreAI.framework 3610.5.4 ComputeUnitKind.cpu() BNNSGraph shared-tensor fan-out corruption (see COREAI_3610_5_4_CPU_DELEGATE_BUGS.json); PyTorch export wrapper exact (0.000e+00 / 106.59 dB), h15c GPU AOT PASS, live GPU deferred while another local Metal GPU workload occupied the M3 Max GPU."
       }
     },
     "CorrDiff-REA6-Regression": {
@@ -317,7 +317,7 @@
       },
       "live_cpu_fp64_parity": {
         "status": "CPU_JIT_UNSUPPORTED_GPU_DEFERRED",
-        "reason": "CoreAI ComputeUnitKind.cpu() JIT raises AIModelError 1 on FIGConvNet; h15c GPU AOT compile PASS (5.48s, 165.39 MB); PyTorch wrapper parity 1.15e-04; live GPU deferred while external GPU jobs active (One-Metal Law #8)."
+        "reason": "CoreAI ComputeUnitKind.cpu() JIT raises AIModelError 1 on FIGConvNet; h15c GPU AOT compile PASS (5.48s, 165.39 MB); PyTorch wrapper parity 1.15e-04; live GPU deferred while another local Metal GPU workload occupied the M3 Max GPU."
       }
     },
     "FourCastNet-v1": {
@@ -374,7 +374,7 @@
           "max_abs_fp64": 1.1421774923801422,
           "rel_l2_fp64": 0.25448106590692743
         },
-        "reason": "Apple CoreAI.framework 3610.5.4 ComputeUnitKind.cpu() BNNSGraph shared-tensor fan-out corruption (see COREAI_3610_5_4_CPU_DELEGATE_BUGS.json); PyTorch export wrapper exact (0.000e+00 / 106.59 dB), h15c GPU AOT PASS, live GPU deferred while external GPU jobs active (One-Metal Law #8)."
+        "reason": "Apple CoreAI.framework 3610.5.4 ComputeUnitKind.cpu() BNNSGraph shared-tensor fan-out corruption (see COREAI_3610_5_4_CPU_DELEGATE_BUGS.json); PyTorch export wrapper exact (0.000e+00 / 106.59 dB), h15c GPU AOT PASS, live GPU deferred while another local Metal GPU workload occupied the M3 Max GPU."
       }
     },
     "GeoTransolver-Volume": {
@@ -402,7 +402,7 @@
           "max_abs_fp64": 1.6548042297363281,
           "rel_l2_fp64": 0.10729361619452557
         },
-        "reason": "Apple CoreAI.framework 3610.5.4 ComputeUnitKind.cpu() BNNSGraph shared-tensor fan-out corruption (see COREAI_3610_5_4_CPU_DELEGATE_BUGS.json); PyTorch export wrapper exact (0.000e+00 / 106.59 dB), h15c GPU AOT PASS, live GPU deferred while external GPU jobs active (One-Metal Law #8)."
+        "reason": "Apple CoreAI.framework 3610.5.4 ComputeUnitKind.cpu() BNNSGraph shared-tensor fan-out corruption (see COREAI_3610_5_4_CPU_DELEGATE_BUGS.json); PyTorch export wrapper exact (0.000e+00 / 106.59 dB), h15c GPU AOT PASS, live GPU deferred while another local Metal GPU workload occupied the M3 Max GPU."
       }
     },
     "ModAFNO-ERA5-2x2": {
@@ -430,7 +430,7 @@
           "max_abs_fp64": 5.12967836856842,
           "rel_l2_fp64": 0.10651499188833986
         },
-        "reason": "Apple CoreAI.framework 3610.5.4 ComputeUnitKind.cpu() BNNSGraph shared-tensor fan-out corruption (see COREAI_3610_5_4_CPU_DELEGATE_BUGS.json); PyTorch export wrapper exact (0.000e+00 / 106.59 dB), h15c GPU AOT PASS, live GPU deferred while external GPU jobs active (One-Metal Law #8)."
+        "reason": "Apple CoreAI.framework 3610.5.4 ComputeUnitKind.cpu() BNNSGraph shared-tensor fan-out corruption (see COREAI_3610_5_4_CPU_DELEGATE_BUGS.json); PyTorch export wrapper exact (0.000e+00 / 106.59 dB), h15c GPU AOT PASS, live GPU deferred while another local Metal GPU workload occupied the M3 Max GPU."
       }
     },
     "StormCast-CONUS-high": {

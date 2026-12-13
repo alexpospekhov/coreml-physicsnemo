@@ -97,7 +97,7 @@ def build_fig1_stack(c: dict[str, str]) -> None:
   <text x="542" y="121" text-anchor="middle" class="serif-sm">{c['NumCkptExecuted']}/{c['NumCkptTotal']} checkpoints  ·  zero-Python <tspan class="mono">CoreAISession</tspan></text>
 
   <rect x="389" y="132" width="146" height="28" rx="1.5" fill="#FFFFFF" stroke="#4B5563" stroke-width="0.7"/>
-  <text x="462" y="149" text-anchor="middle" class="serif-sm">Metal 4 <tspan class="mono">natten2d_rope</tspan></text>
+  <text x="462" y="149" text-anchor="middle" class="serif-sm">Metal <tspan class="mono">natten2d_rope</tspan></text>
 
   <rect x="549" y="132" width="146" height="28" rx="1.5" fill="#FFFFFF" stroke="#4B5563" stroke-width="0.7"/>
   <text x="622" y="149" text-anchor="middle" class="serif-sm">256² Crop-Agnostic Tiles</text>
@@ -252,7 +252,7 @@ def build_fig6_natten(c: dict[str, str]) -> None:
 
   <!-- PANEL (b): STREAMINGLLM-STYLE ATTENTION GRIDS + OPERATOR CHAIN -->
   <text x="398" y="24" class="panel">b</text>
-  <text x="416" y="24" class="serif-b">Spatial Attention Support &amp; Fused Metal 4 <tspan class="mono">natten2d_rope</tspan> Kernel</text>
+  <text x="416" y="24" class="serif-b">Spatial Attention Support &amp; Fused Metal <tspan class="mono">natten2d_rope</tspan> Kernel</text>
 
   <text x="462" y="48" text-anchor="middle" class="serif-sm" fill="#9A3412">Global Attention (broken)</text>
   <text x="619" y="48" text-anchor="middle" class="serif-sm" fill="#065F46">31×31 Interior Window</text>
@@ -272,7 +272,7 @@ def build_fig6_natten(c: dict[str, str]) -> None:
   <text x="776" y="180" text-anchor="middle" class="serif-it">Matches CUDA NATTEN borders</text>
 
   <rect x="404" y="202" width="478" height="90" rx="2" fill="#F8FAFC" stroke="#374151" stroke-width="0.8"/>
-  <text x="414" y="218" class="serif-it">Fused Metal 4 Compute Pipeline (per DiT block):</text>
+  <text x="414" y="218" class="serif-it">Fused Metal Compute Pipeline (per DiT block):</text>
 
   <text x="415" y="256" class="serif-it">x</text>
   <line x1="424" y1="252" x2="438" y2="252" stroke="#374151" stroke-width="0.85" marker-end="url(#arr)"/>

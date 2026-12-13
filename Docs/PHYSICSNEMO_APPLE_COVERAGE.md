@@ -1,3 +1,5 @@
+> **Archived v0.1 Preview Audit:** This ledger documents the initial October preview baseline (8 Core ML packages). It is superseded by the v2.0 GA release documented in [README.md](../README.md): 32/32 trainable Swift + MLX architectures ([qualified.tsv](Compatibility/qualified.tsv)) and 26/26 verified Apple Core AI checkpoints ([COREAI_GA_24MODELS_VERIFICATION.json](Compatibility/COREAI_GA_24MODELS_VERIFICATION.json); weights in [alexpospekhov/PhysicsNeMo-CoreAI-Apple-Silicon](https://huggingface.co/datasets/alexpospekhov/PhysicsNeMo-CoreAI-Apple-Silicon)).
+
 # PhysicsNeMo 2.1.1 inference coverage on Apple Silicon
 
 Eight public Core ML packages have eight corresponding Swift prediction wrappers. The count includes four climate packages and two stages of CorrDiff. The pinned PhysicsNeMo wheel declares 32 model entry points. Several model classes live outside that registry. The audit below inventories the public preview separately from the local v2 candidates.

@@ -190,7 +190,7 @@ def fig1_architecture_overview() -> None:
         ax.text(0.289, 0.454, "AppleSiliconPhysics / CoreAISession", ha="left", va="top", fontsize=7.4, fontweight="bold", color="#0F172A", transform=ax.transAxes)
         t2_body = (
             f"• {c['NumCkptExecuted']}/{c['NumCkptTotal']} (100%) trained checkpoints run in Swift Core AI\n"
-            f"• Metal 4 natten2d_rope + 256×256 tiles ({c['HRRRDistilParamsM']}M DiT, 28× less RAM)\n"
+            f"• Metal natten2d_rope + 256×256 tiles ({c['HRRRDistilParamsM']}M DiT, 28× less RAM)\n"
             f"• Exact real 2D DFT (FourCastNet: 46.20 K → {c['FCNCoreAITempMAE']} K)\n"
             f"• SHA-256 catalog: {c['NumHFModels']} open .aimodel ({c['HFSizeGB']} GB) + 2 recipes"
         )

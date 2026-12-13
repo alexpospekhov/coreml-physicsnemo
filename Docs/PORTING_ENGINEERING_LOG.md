@@ -5,18 +5,18 @@
 **Upstream Reference:** NVIDIA PhysicsNeMo `v2.1.1` (`7e08f49f0af9af547f5834abbdcb7c486e2a4f32`) + `v2.2.0` (`a078229716ce39d9d9273b23d54b073d3adb925e`) for CorrDiff/StormCast Earth-2 checkpoints  
 **Release Branch:** `main`
 
-> This document is the living scientific and engineering record of how every trained checkpoint (`26 / 26`) was converted to native Apple Core AI `.aimodel` assets and how every registered PhysicsNeMo architecture (`26 / 32` trainable + `2 / 32` inference-only so far, moving to `32 / 32`) was ported to native Swift + MLX with verified forward and backward (VJP) parity against PyTorch. Every claim below links to its immutable JSON verification receipt in `Docs/Compatibility/` and its git commit.
+> This document is the living scientific and engineering record of how every trained checkpoint (`26 / 26`) was converted to native Apple Core AI `.aimodel` assets and how every registered PhysicsNeMo architecture (`32 / 32` trainable, 0 unmapped, 0 inference-only) was ported to native Swift + MLX with verified forward and backward (VJP) parity against PyTorch. Every claim below links to its immutable JSON verification receipt in `Docs/Compatibility/` and its git commit.
 
 ---
 
-## 1. Current Scoreboard (2026-11-19)
+## 1. Current Scoreboard (2026-12-13)
 
 | Track | Status | Evidence |
 |---|---|---|
 | **Trained Checkpoints in Swift Core AI (`.aimodel`)** | **26 / 26 (100%)** | [coreai-weight-inventory.json](Compatibility/coreai-weight-inventory.json) · [COREAI_CHECKPOINTS.md](Compatibility/COREAI_CHECKPOINTS.md) |
 | **Native Swift MLX Architectures (Forward + Backward VJP)** | **32 / 32 (100.0% — 0 unmapped, 0 inference-only)** | [qualified.tsv](Compatibility/qualified.tsv) · [upstream.tsv](Compatibility/upstream.tsv) |
 | **Hugging Face Dataset Release** | Staged 24 open-license Core AI 1.0 GA `.aimodel` bundles (`15.36 GB` SI) | Verified (`verify.py`) |
-| **Instruments Energy & Placement Profiling** | Full 7-family sweep captured (`COREAI_INSTRUMENTS_BENCHMARK.json` / `COREAI_ENERGY_BENCHMARK.json`) | [CMIP6_PLACEMENT.json](results/COREAI_CMIP6_DIFFUSION.json) |
+| **Instruments Energy & Placement Profiling** | Full 7-family sweep captured (`COREAI_INSTRUMENTS_BENCHMARK.json` / `COREAI_ENERGY_BENCHMARK.json`) | [COREAI_CMIP6_DIFFUSION.json](Compatibility/COREAI_CMIP6_DIFFUSION.json) |
 
 ---
 
@@ -35,9 +35,9 @@ Porting 26 published NVIDIA scientific ML checkpoints (spanning CFD, global/regi
   - `FourCastNet-v1.aimodel` (75M, 720×1440): 2m temperature MAE vs PyTorch = **`2.75e-5 K`** (+6h) / **`3.49e-5 K`** (+12h); ERA5 RMSE/MAE = `0.468 K` / `0.546 K`; warm Swift inference **`313 ms`** ([COREAI_FOURCASTNET_V1.json](Compatibility/COREAI_FOURCASTNET_V1.json)).
   - `ModAFNO-ERA5-2x2.aimodel` (260M+, 720×1440): 2m temperature MAE vs PyTorch = **`2.28e-5 K`**, normalized `MAE = 2.45e-6`, `rel L2 = 4.07e-6`, `0.315 K` vs ERA5 ([COREAI_MODAFNO_ERA5.json](Compatibility/COREAI_MODAFNO_ERA5.json)).
 
-### 2.3 Fused Metal 4 Neighborhood Attention + Separated Adaptive Modulation + FP32 Conditioning Analysis (`06f1246`, `493d94e`, `1d67893`, `2e54b26`)
+### 2.3 Fused Metal Neighborhood Attention + Separated Adaptive Modulation + FP32 Conditioning Analysis (`06f1246`, `493d94e`, `1d67893`, `2e54b26`)
 - **Problem 1 (NATTEN):** NVIDIA StormCast CONUS and CorrDiff ERA5→HRRR DiTs rely on CUDA/FlexAttention `natten2d` / `natten2d_rope` with `31×31` neighborhoods. Materializing explicit neighbor gather matrices on `1024×1792` explodes MPSGraph compile cache to **11 GB per binary**.
-- **Solution 1 ([Tools/coreai_local_attention.py](../Tools/coreai_local_attention.py)):** Authored a fused Metal 4 `TorchMetalKernel` (`local_attention_H_W_heads_31`, SIMD-group online-softmax over `head_dim=64`, zero intermediate attention matrix).
+- **Solution 1 ([Tools/coreai_local_attention.py](../Tools/coreai_local_attention.py)):** Authored a fused Metal `TorchMetalKernel` (`local_attention_H_W_heads_31`, SIMD-group online-softmax over `head_dim=64`, zero intermediate attention matrix).
 - **Problem 2 (Modulation chunking & FP32 conditioning floor):** StormCast CONUS high initially exhibited `MAE = 0.014583` (`rel L2 = 0.056352`) on `1024×1792` (`sigma = 8`) even after separating modulation projections ([Tools/stormcast_modulation.py](../Tools/stormcast_modulation.py)).
 - **Solution 2 ([Tools/check_stormcast_conditioning.py](../Tools/check_stormcast_conditioning.py)):** Proved with two independent experiments that this residual is **at the exact FP32 machine-epsilon conditioning floor** of the trained StormCast weights:
   1. On a real-weights `64×64` crop against an FP64 gold reference: `PyTorch FP32 CPU vs FP64 = 5.72e-3` rel L2, whereas `Core AI vs FP64 = 5.49e-3` (tighter than PyTorch CPU), and `Core AI vs PyTorch MPS = 1.77e-3` (4× tighter than `PyTorch MPS vs PyTorch CPU = 6.91e-3`).
@@ -72,7 +72,7 @@ Porting 26 published NVIDIA scientific ML checkpoints (spanning CFD, global/regi
 
 ---
 
-## 3. Native Swift + MLX Trainable Architecture Port (`14/32 → 26/32`)
+## 3. Native Swift + MLX Trainable Architecture Port (`14/32 → 32/32`)
 
 Every trainable Swift model in `Training/Sources/PhysicsNeMoTraining/` is verified against upstream PyTorch PhysicsNeMo 2.1.1 on **both Apple CPU and Apple GPU (Metal/MLX)** for: (1) exact forward output, (2) input gradient VJP, (3) every trainable parameter gradient VJP, and (4) bit-exact safetensors checkpoint round-trip.
 

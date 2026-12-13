@@ -62,9 +62,9 @@ Strict elementwise forward and gradient verification (`atol = 1e-6`) exposed fou
 
 Three compiler and hardware-architecture problems dominated the conversion of production checkpoints (`2.7M` to `707.6M` parameters) into `.aimodel`:
 
-1. **Fused Metal 4 Neighborhood Attention (`natten2d_rope`) for 678M–707M-Parameter CorrDiff DiTs:**
+1. **Fused Metal Neighborhood Attention (`natten2d_rope`) for 678M–707M-Parameter CorrDiff DiTs:**
    - NVIDIA's `CorrDiff-ERA5-HRRR` (678.4M params, 28 DiT blocks, `31×31` attention window) and `CorrDiff-ERA5-HRRR-Distil` (707.6M params, 2-NFE parallel decoding distillation, 64 heads) rely on CUDA NATTEN kernels unavailable on Apple Silicon.
-   - Lowering `natten2d_rope` as a fused custom Metal 4 compute shader inside the Core AI graph with exact NATTEN border-clamping semantics and separated adaptive modulation achieved **`MAE = 5.21e-7`** (`rel L2 = 2.42e-6`) on `CorrDiff-ERA5-HRRR` and **`MAE = 5.28e-7`** (`rel L2 = 4.12e-7`) on `CorrDiff-ERA5-HRRR-Distil`.
+   - Lowering `natten2d_rope` as a fused custom Metal compute shader inside the Core AI graph with exact NATTEN border-clamping semantics and separated adaptive modulation achieved **`MAE = 5.21e-7`** (`rel L2 = 2.42e-6`) on `CorrDiff-ERA5-HRRR` and **`MAE = 5.28e-7`** (`rel L2 = 4.12e-7`) on `CorrDiff-ERA5-HRRR-Distil`.
 
 2. **Unified-Memory Watchdog Tiling for `1024×1792` Weather Grids:**
    - Executing a monolithic `1024×1792` `CorrDiff-ERA5-HRRR` forward pass (`patch_size = 2`, `512×896 = 458,752` tokens, `hidden = 1152`, `mlp_ratio = 4.0`) materializes an **8.46 GB** FP32 MLP activation tensor and **6.34 GB** QKV tensor inside a single command buffer across 28 consecutive `31×31` kernels, triggering the macOS GPU/WindowServer watchdog (`ResetCounter`) on a 48 GB laptop.

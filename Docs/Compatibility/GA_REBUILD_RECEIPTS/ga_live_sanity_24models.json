@@ -222,7 +222,7 @@
       "aot_compile_s": 2.61,
       "compiled_files": 7,
       "compiled_mb": 335.08,
-      "live_gpu_deferred_reason": "768x1536x231..306ch UNet CPU activation footprint (~10 GB) competes with active QWEN4 training on 48 GB UMA; verified via h15c GPU AOT compile at 0% GPU",
+      "live_gpu_deferred_reason": "768x1536x231..306ch UNet CPU activation footprint (~10 GB) competes with other active local GPU workloads on 48 GB UMA; verified via h15c GPU AOT compile at 0% GPU",
       "asset_files": {
         "main.hash": "66c4d501016a865128cdc0ce7fc911feb8e343312655b71faefd530caedb519d",
         "main.mlirb": "067280e26a799788b6d555eece992d8b19e9eaafb43cb1cc1e9fefc077d6ab0f",
@@ -236,7 +236,7 @@
       "aot_compile_s": 2.05,
       "compiled_files": 7,
       "compiled_mb": 335.43,
-      "live_gpu_deferred_reason": "768x1536x231..306ch UNet CPU activation footprint (~10 GB) competes with active QWEN4 training on 48 GB UMA; verified via h15c GPU AOT compile at 0% GPU",
+      "live_gpu_deferred_reason": "768x1536x231..306ch UNet CPU activation footprint (~10 GB) competes with other active local GPU workloads on 48 GB UMA; verified via h15c GPU AOT compile at 0% GPU",
       "asset_files": {
         "main.hash": "52a8ddd587a98c9c3d32d49b9d97a64286c1d0d78c4b2e58baaf20c3f9b1c964",
         "main.mlirb": "be715271530ae359ac8207823c3ca57b189e71b9e859d66b1e926a241ec3809e",
@@ -355,7 +355,7 @@
       "aot_compile_s": 8.27,
       "compiled_files": 7,
       "compiled_mb": 1063.21,
-      "live_gpu_deferred_reason": "Custom TorchMetalKernel requires Metal GPU; deferred while external QWEN4 training holds M3 Max GPU (One-Metal Law #8)",
+      "live_gpu_deferred_reason": "Custom TorchMetalKernel requires Metal GPU; deferred while another local workload occupied the M3 Max GPU",
       "asset_files": {
         "main.hash": "c3106d5a78dfab26f75ea3ff983741efb5db4c0430f5e7bbb1ec1164cd3cfe73",
         "main.mlirb": "e4274a8e84b675a378a0db565384b20712d48be4a71ff01fe1d8e3becc47df87",
@@ -369,7 +369,7 @@
       "aot_compile_s": 5.55,
       "compiled_files": 7,
       "compiled_mb": 1063.21,
-      "live_gpu_deferred_reason": "Custom TorchMetalKernel requires Metal GPU; deferred while external QWEN4 training holds M3 Max GPU (One-Metal Law #8)",
+      "live_gpu_deferred_reason": "Custom TorchMetalKernel requires Metal GPU; deferred while another local workload occupied the M3 Max GPU",
       "asset_files": {
         "main.hash": "3b3bc27f5dd7b5d19e63f3be33479c2d5d1de5c271f325692e769b11aa440cc3",
         "main.mlirb": "cfc6dbd08a4b035155fbd0e348a50df193159f2b0bdc2dce21eeda7d4c50c136",
@@ -383,7 +383,7 @@
       "aot_compile_s": 5.47,
       "compiled_files": 7,
       "compiled_mb": 1063.21,
-      "live_gpu_deferred_reason": "Custom TorchMetalKernel requires Metal GPU; deferred while external QWEN4 training holds M3 Max GPU (One-Metal Law #8)",
+      "live_gpu_deferred_reason": "Custom TorchMetalKernel requires Metal GPU; deferred while another local workload occupied the M3 Max GPU",
       "asset_files": {
         "main.hash": "365bae452dbe31bed92ab4ad1bf8ed6f445a3cc7f8cc28e9669d6079c9e1b7d5",
         "main.mlirb": "8f536e628aa2c39570b2903911215d788b729558acdf0095fcf6aeddfdfc7938",
@@ -397,7 +397,7 @@
       "aot_compile_s": 5.45,
       "compiled_files": 7,
       "compiled_mb": 1063.21,
-      "live_gpu_deferred_reason": "Custom TorchMetalKernel requires Metal GPU; deferred while external QWEN4 training holds M3 Max GPU (One-Metal Law #8)",
+      "live_gpu_deferred_reason": "Custom TorchMetalKernel requires Metal GPU; deferred while another local workload occupied the M3 Max GPU",
       "asset_files": {
         "main.hash": "eccae533685f8416194875a5b088f62492bbc2a463e1eb9a2442a141f4bda1d0",
         "main.mlirb": "b354a2ac1fff3cdb673ecf065266e72399d11c612eb1f4521848b481c0d94a08",
@@ -411,7 +411,7 @@
       "aot_compile_s": 22.14,
       "compiled_files": 7,
       "compiled_mb": 2722.89,
-      "live_gpu_deferred_reason": "Custom TorchMetalKernel requires Metal GPU; deferred while external QWEN4 training holds M3 Max GPU (One-Metal Law #8)",
+      "live_gpu_deferred_reason": "Custom TorchMetalKernel requires Metal GPU; deferred while another local workload occupied the M3 Max GPU",
       "asset_files": {
         "main.hash": "9c3eea32685611eaad3ddf00832c3b4a741d665ab77ca7f9090bed2852fe0a07",
         "main.mlirb": "d3ab25088307152e0874b4d3d1dccaa450983d8a260f319027e475887ff4d5aa",
@@ -425,7 +425,7 @@
       "aot_compile_s": 44.4,
       "compiled_files": 7,
       "compiled_mb": 3685.65,
-      "live_gpu_deferred_reason": "Custom TorchMetalKernel requires Metal GPU; deferred while external QWEN4 training holds M3 Max GPU (One-Metal Law #8)",
+      "live_gpu_deferred_reason": "Custom TorchMetalKernel requires Metal GPU; deferred while another local workload occupied the M3 Max GPU",
       "asset_files": {
         "main.hash": "c21f124d73da9859f714a7a7f58f0b60e2b71b10fbd6b5676411370572b990fa",
         "main.mlirb": "551752bf58ac54634899026b9504e40c7ad15529ec2246758b76954d724190f6",

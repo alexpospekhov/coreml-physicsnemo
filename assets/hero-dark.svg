@@ -18,8 +18,8 @@
   <rect x="422" y="192" width="354" height="120" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
   <rect x="422" y="192" width="6" height="120" rx="3" fill="#58a6ff"/>
   <text x="444.0" y="224.0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#58a6ff" text-anchor="start">CORE AI METAL GPU</text>
-  <text x="444.0" y="264.0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="25" font-weight="700" fill="#e6edf3" text-anchor="start">8.4 - 295.3 ms</text>
-  <text x="444.0" y="294.0" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#8b949e" text-anchor="start">DLWP · Transolver · FourCastNet</text>
+  <text x="444.0" y="264.0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="25" font-weight="700" fill="#e6edf3" text-anchor="start">8.4 - 648.2 ms</text>
+  <text x="444.0" y="294.0" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#8b949e" text-anchor="start">DLWP to StormCast UNet</text>
   <rect x="796" y="192" width="354" height="120" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
   <rect x="796" y="192" width="6" height="120" rx="3" fill="#d29922"/>
   <text x="818.0" y="224.0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#d29922" text-anchor="start">707.6M CORRDIFF DIT</text>

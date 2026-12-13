@@ -1,7 +1,7 @@
 """Export and verify NVIDIA CorrDiff ERA5->HRRR Distilled (Parallel Decoding Distillation) in Swift Core AI.
 
 Implements the exact upstream `_CorrDiffEra5HrrrDistilled` 2-NFE rollout (two 32-interval
-blocks over the 64-node shifted time grid) using our fused Metal 4 neighborhood attention
+blocks over the 64-node shifted time grid) using our fused Metal neighborhood attention
 kernel and separated adaptive-modulation projections.
 
 Subcommands are strictly separated into `export`, `swift`, and `verify` so
