@@ -1,0 +1,37 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "coreml-physicsnemo",
+  "description": "All 32 NVIDIA PhysicsNeMo 2.1.1 architectures in Swift 6.4 + MLX and 26 verified checkpoints in Apple Core AI (100% Metal GPU).",
+  "codeRepository": "https://github.com/alexpospekhov/coreml-physicsnemo",
+  "url": "https://github.com/alexpospekhov/coreml-physicsnemo",
+  "version": "2.0.0",
+  "datePublished": "2026-12-13",
+  "license": "https://spdx.org/licenses/Apache-2.0",
+  "programmingLanguage": [
+    "Swift",
+    "Metal Shading Language",
+    "Python"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0006-0382-4576",
+      "givenName": "Alex",
+      "familyName": "Pospekhov",
+      "url": "https://alexpospekhov.com"
+    }
+  ],
+  "keywords": [
+    "apple-silicon",
+    "swift",
+    "mlx",
+    "coreai",
+    "metal",
+    "physicsnemo",
+    "neural-operator",
+    "cfd",
+    "weather-forecasting"
+  ],
+  "identifier": "https://doi.org/10.5281/zenodo.24891252"
+}
