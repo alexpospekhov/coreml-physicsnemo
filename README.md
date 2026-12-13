@@ -1,16 +1,10 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-    <img src="./assets/hero-light.svg" width="100%" alt="PhysicsNeMo on Apple Silicon: all 32 NVIDIA PhysicsNeMo 2.1.1 architectures in Swift + MLX and 26 trained checkpoints in Apple Core AI">
-  </picture>
-</p>
+# PhysicsNeMo on Apple Silicon
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Apple_Silicon-M3_Max_48_GB-000000?style=flat&logo=apple&logoColor=white" alt="Apple Silicon M3 Max">
-  <img src="https://img.shields.io/badge/Swift_6.4_%2B_MLX-32%2F32_models-1a7f37?style=flat" alt="32 of 32 Swift MLX models">
-  <img src="https://img.shields.io/badge/Core_AI_GA-26_checkpoints-0969da?style=flat" alt="26 Core AI checkpoints">
-  <img src="https://img.shields.io/badge/license-Apache_2.0-59636e?style=flat" alt="Apache 2.0 License">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-2563EB?style=flat-square" alt="Apache 2.0 License"></a>
+  <img src="https://img.shields.io/badge/Swift%206.4%20%2B%20MLX-32%2F32%20models-1A7F37?style=flat-square" alt="32 of 32 Swift MLX models">
+  <img src="https://img.shields.io/badge/Core%20AI%20GA-26%20checkpoints-0969DA?style=flat-square" alt="26 Core AI checkpoints">
+  <a href="https://huggingface.co/collections/alexpospekhov/nvidia-physicsnemo-on-apple-silicon-6b1e44d835749c569b67a343"><img src="https://img.shields.io/badge/Hugging%20Face-PhysicsNeMo%20Collection-F59E0B?style=flat-square" alt="Hugging Face PhysicsNeMo Collection"></a>
 </p>
 
 <p align="center">
@@ -24,11 +18,17 @@
   <a href="#preprint-and-licenses">Licenses</a>
 </p>
 
-# PhysicsNeMo on Apple Silicon
+---
 
 Native Apple Silicon implementation of all 32 registered model architectures in NVIDIA PhysicsNeMo 2.1.1 using Swift and MLX, paired with Apple Core AI conversions of 26 published NVIDIA scientific checkpoints across 3D automotive aerodynamics (DrivAerML) and atmospheric forecasting (ERA5, COSMO-REA, HRRR, CMIP6). Everything runs locally on a 48 GB MacBook Pro using native Metal kernels and pure Swift+MLX tensors.
 
 Hardware profiling with Apple Instruments Core AI traces and rootless macmon telemetry across all seven flagship Core AI model families proves 100% Metal GPU execution with 0 Neural Engine intervals and 0.0000 W ANE power. Warm single-step latencies range from 8.42 ms for DLWP-CS64 and 8.95 ms for Transolver-Surface to 295.32 ms for full-grid FP32 FourCastNet v1 and 648.21 ms for StormCast v1 UNet.
+
+<p align="center">
+  <img src="./assets/showcase/fig5-physical-fields.png" width="100%" alt="Physical field verification comparing Apple Core AI and upstream PyTorch on 753k-triangle DrivAerML aerodynamics and global ERA5 weather">
+</p>
+
+*Physical field verification on M3 Max: ModAFNO 0.25-degree global 2 m temperature (Swift + MLX vs PyTorch FP32, 1.34e-05 K MAE) alongside Transolver Core AI surface pressure and wall shear stress on a 753k-triangle DrivAerML vehicle mesh.*
 
 ## Core AI benchmarks on M3 Max
 
@@ -86,11 +86,7 @@ Prerequisites: Apple Silicon Mac tested on M3 Max 48 GB, Xcode 27.3 RC with Swif
 
 ### Continuous 3D DrivAerML aerodynamics and global ERA5 weather
 
-Physical verification plots of ModAFNO 0.25-degree global 2 m temperature (Swift + MLX vs PyTorch FP32, 1.34e-05 K MAE) alongside Transolver Core AI surface pressure and wall shear stress on a continuous 753k-triangle DrivAerML vehicle mesh, where port error is 82x to 101x smaller than upstream surrogate-vs-CFD error.
-
-<p align="center">
-  <img src="./assets/showcase/fig5-physical-fields.png" width="100%" alt="Physical field verification comparing Apple Core AI and upstream PyTorch on 753k-triangle DrivAerML aerodynamics and global ERA5 weather">
-</p>
+In the verification panel at the top, ModAFNO 0.25-degree global 2 m temperature (Swift + MLX vs PyTorch FP32, 1.34e-05 K MAE) sits alongside Transolver Core AI surface pressure and wall shear stress on a continuous 753k-triangle DrivAerML vehicle mesh, where port error is 82x to 101x smaller than upstream surrogate-vs-CFD error.
 
 ### Warm inference latency, cold AOT compile time, and IOReport energy
 

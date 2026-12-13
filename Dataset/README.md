@@ -21,9 +21,6 @@ configs:
 
 # NVIDIA PhysicsNeMo 2.1.1 on Apple Silicon Core AI Weights
 
-<img class="block dark:hidden" src="./assets/hero-light.svg" alt="PhysicsNeMo on Apple Silicon: 32 Swift+MLX architectures and 26 verified checkpoints in Apple Core AI" />
-<img class="hidden dark:block" src="./assets/hero-dark.svg" alt="PhysicsNeMo on Apple Silicon: 32 Swift+MLX architectures and 26 verified checkpoints in Apple Core AI" />
-
 <p align="center">
   <a href="https://github.com/alexpospekhov/coreml-physicsnemo">Code &amp; Swift SDK</a> |
   <a href="https://huggingface.co/collections/alexpospekhov/nvidia-physicsnemo-on-apple-silicon-6b1e44d835749c569b67a343">PhysicsNeMo Collection</a> |
@@ -33,6 +30,8 @@ configs:
 
 This dataset packages 24 open-license Apple Core AI .aimodel weight bundles rebuilt on Core AI 1.0 GA (coreai-torch 0.4.4, coreai-build 3610.5.4), covering 26 verified NVIDIA checkpoints alongside 2 publisher-hosted fetch recipes in [external-weights.json](external-weights.json). The paired native Swift and MLX implementation of all 32 PhysicsNeMo 2.1.1 architectures lives in [coreml-physicsnemo](https://github.com/alexpospekhov/coreml-physicsnemo).
 
+<img src="./assets/fig5-physical-fields.png" alt="Physical field parity on 753k-triangle DrivAerML aerodynamics and global ERA5 weather" />
+
 - Trainable Swift + MLX architectures: 32 of 32 (CPU and GPU forward + VJP verified against PyTorch)
 - Staged Core AI bundles: 24 models (15.36 GB SI / 14.30 GiB)
 - Verified indexed files: 191 files matching SHA-256 via [verify.py](verify.py)
@@ -41,8 +40,6 @@ This dataset packages 24 open-license Apple Core AI .aimodel weight bundles rebu
 - Isolated Core AI 3610.5.4 CPU delegate bug repros and strictly-5D MaxPool3d fix lifting DoMINO-Surface to 133.06 dB (3.49e-8 MAE) and DoMINO-Volume to 127.47 dB (5.95e-7 MAE): [COREAI_3610_5_4_CPU_DELEGATE_BUGS.json](results/COREAI_3610_5_4_CPU_DELEGATE_BUGS.json)
 
 November beta 1 Instruments and IOReport traces confirm 100% Metal GPU placement across all seven profiled physics families with 0 ANE intervals and 0.0000 W ANE draw.
-
-<img src="./assets/fig5-physical-fields.png" alt="Physical field parity on 753k-triangle DrivAerML aerodynamics and global ERA5 weather" />
 
 <img src="./assets/fig2-latency-energy-m3max.png" alt="Apple M3 Max Core AI warm latency, cold compile duration, and IOReport GPU energy across 7 physics model families" />
 
