@@ -1,0 +1,337 @@
+{
+  "clientSHA256": "fcdfb80e7ee95ce40e121afd88e48ae0e50f9959bbe1e03d6b91dcf5007012b9",
+  "input": [
+    -4.0,
+    -1.0,
+    -0.5,
+    0.0,
+    0.5,
+    1.0,
+    6.0,
+    24.0
+  ],
+  "results": [
+    {
+      "activation": "relu",
+      "device": "cpu",
+      "predictionMaxAbs": 0.0,
+      "inputGradientMaxAbs": 0.0,
+      "parameterMaxAbs": 1.9073486328125e-06
+    },
+    {
+      "activation": "relu",
+      "device": "gpu",
+      "predictionMaxAbs": 0.0,
+      "inputGradientMaxAbs": 0.0,
+      "parameterMaxAbs": 1.9073486328125e-06
+    },
+    {
+      "activation": "leaky_relu",
+      "device": "cpu",
+      "predictionMaxAbs": 0.0,
+      "inputGradientMaxAbs": 0.0,
+      "parameterMaxAbs": 4.76837158203125e-07
+    },
+    {
+      "activation": "leaky_relu",
+      "device": "gpu",
+      "predictionMaxAbs": 0.0,
+      "inputGradientMaxAbs": 0.0,
+      "parameterMaxAbs": 1.9073486328125e-06
+    },
+    {
+      "activation": "prelu",
+      "device": "cpu",
+      "predictionMaxAbs": 0.0,
+      "inputGradientMaxAbs": 0.0,
+      "parameterMaxAbs": 1.9073486328125e-06
+    },
+    {
+      "activation": "prelu",
+      "device": "gpu",
+      "predictionMaxAbs": 0.0,
+      "inputGradientMaxAbs": 0.0,
+      "parameterMaxAbs": 2.384185791015625e-07
+    },
+    {
+      "activation": "relu6",
+      "device": "cpu",
+      "predictionMaxAbs": 0.0,
+      "inputGradientMaxAbs": 0.0,
+      "parameterMaxAbs": 4.76837158203125e-07
+    },
+    {
+      "activation": "relu6",
+      "device": "gpu",
+      "predictionMaxAbs": 0.0,
+      "inputGradientMaxAbs": 0.0,
+      "parameterMaxAbs": 9.5367431640625e-07
+    },
+    {
+      "activation": "elu",
+      "device": "cpu",
+      "predictionMaxAbs": 0.0,
+      "inputGradientMaxAbs": 5.3551048040390015e-09,
+      "parameterMaxAbs": 1.9073486328125e-06
+    },
+    {
+      "activation": "elu",
+      "device": "gpu",
+      "predictionMaxAbs": 8.642673492431641e-07,
+      "inputGradientMaxAbs": 2.5331974029541016e-07,
+      "parameterMaxAbs": 1.9073486328125e-06
+    },
+    {
+      "activation": "celu",
+      "device": "cpu",
+      "predictionMaxAbs": 0.0,
+      "inputGradientMaxAbs": 5.3551048040390015e-09,
+      "parameterMaxAbs": 1.9073486328125e-06
+    },
+    {
+      "activation": "celu",
+      "device": "gpu",
+      "predictionMaxAbs": 8.642673492431641e-07,
+      "inputGradientMaxAbs": 2.5331974029541016e-07,
+      "parameterMaxAbs": 1.9073486328125e-06
+    },
+    {
+      "activation": "selu",
+      "device": "cpu",
+      "predictionMaxAbs": 1.1920928955078125e-07,
+      "inputGradientMaxAbs": 5.960464477539063e-08,
+      "parameterMaxAbs": 4.76837158203125e-07
+    },
+    {
+      "activation": "selu",
+      "device": "gpu",
+      "predictionMaxAbs": 1.5497207641601562e-06,
+      "inputGradientMaxAbs": 3.8743019104003906e-07,
+      "parameterMaxAbs": 1.9073486328125e-06
+    },
+    {
+      "activation": "silu",
+      "device": "cpu",
+      "predictionMaxAbs": 4.76837158203125e-07,
+      "inputGradientMaxAbs": 2.384185791015625e-07,
+      "parameterMaxAbs": 1.9073486328125e-06
+    },
+    {
+      "activation": "silu",
+      "device": "gpu",
+      "predictionMaxAbs": 4.76837158203125e-07,
+      "inputGradientMaxAbs": 2.384185791015625e-07,
+      "parameterMaxAbs": 2.384185791015625e-07
+    },
+    {
+      "activation": "gelu",
+      "device": "cpu",
+      "predictionMaxAbs": 5.960464477539063e-08,
+      "inputGradientMaxAbs": 1.1920928955078125e-07,
+      "parameterMaxAbs": 1.9073486328125e-06
+    },
+    {
+      "activation": "gelu",
+      "device": "gpu",
+      "predictionMaxAbs": 2.9802322387695312e-08,
+      "inputGradientMaxAbs": 5.960464477539063e-08,
+      "parameterMaxAbs": 1.9073486328125e-06
+    },
+    {
+      "activation": "sigmoid",
+      "device": "cpu",
+      "predictionMaxAbs": 5.960464477539063e-08,
+      "inputGradientMaxAbs": 4.202593117952347e-08,
+      "parameterMaxAbs": 4.76837158203125e-07
+    },
+    {
+      "activation": "sigmoid",
+      "device": "gpu",
+      "predictionMaxAbs": 5.960464477539063e-08,
+      "inputGradientMaxAbs": 4.202593117952347e-08,
+      "parameterMaxAbs": 2.7567148208618164e-07
+    },
+    {
+      "activation": "logsigmoid",
+      "device": "cpu",
+      "predictionMaxAbs": 4.656612873077393e-10,
+      "inputGradientMaxAbs": 3.4924596548080444e-10,
+      "parameterMaxAbs": 4.76837158203125e-07
+    },
+    {
+      "activation": "logsigmoid",
+      "device": "gpu",
+      "predictionMaxAbs": 9.313225746154785e-10,
+      "inputGradientMaxAbs": 1.4901161193847656e-08,
+      "parameterMaxAbs": 4.76837158203125e-07
+    },
+    {
+      "activation": "softplus",
+      "device": "cpu",
+      "predictionMaxAbs": 1.1920928955078125e-07,
+      "inputGradientMaxAbs": 5.960464477539063e-08,
+      "parameterMaxAbs": 1.9073486328125e-06
+    },
+    {
+      "activation": "softplus",
+      "device": "gpu",
+      "predictionMaxAbs": 1.1920928955078125e-07,
+      "inputGradientMaxAbs": 5.960464477539063e-08,
+      "parameterMaxAbs": 1.9073486328125e-06
+    },
+    {
+      "activation": "softshrink",
+      "device": "cpu",
+      "predictionMaxAbs": 0.0,
+      "inputGradientMaxAbs": 0.0,
+      "parameterMaxAbs": 1.9073486328125e-06
+    },
+    {
+      "activation": "softshrink",
+      "device": "gpu",
+      "predictionMaxAbs": 0.0,
+      "inputGradientMaxAbs": 0.0,
+      "parameterMaxAbs": 1.9073486328125e-06
+    },
+    {
+      "activation": "softsign",
+      "device": "cpu",
+      "predictionMaxAbs": 0.0,
+      "inputGradientMaxAbs": 0.0,
+      "parameterMaxAbs": 4.76837158203125e-07
+    },
+    {
+      "activation": "softsign",
+      "device": "gpu",
+      "predictionMaxAbs": 0.0,
+      "inputGradientMaxAbs": 0.0,
+      "parameterMaxAbs": 2.384185791015625e-07
+    },
+    {
+      "activation": "tanh",
+      "device": "cpu",
+      "predictionMaxAbs": 2.9802322387695312e-08,
+      "inputGradientMaxAbs": 2.9802322387695312e-08,
+      "parameterMaxAbs": 4.76837158203125e-07
+    },
+    {
+      "activation": "tanh",
+      "device": "gpu",
+      "predictionMaxAbs": 5.960464477539063e-08,
+      "inputGradientMaxAbs": 2.9802322387695312e-08,
+      "parameterMaxAbs": 2.384185791015625e-07
+    },
+    {
+      "activation": "tanhshrink",
+      "device": "cpu",
+      "predictionMaxAbs": 2.9802322387695312e-08,
+      "inputGradientMaxAbs": 2.9802322387695312e-08,
+      "parameterMaxAbs": 1.9073486328125e-06
+    },
+    {
+      "activation": "tanhshrink",
+      "device": "gpu",
+      "predictionMaxAbs": 5.960464477539063e-08,
+      "inputGradientMaxAbs": 2.9802322387695312e-08,
+      "parameterMaxAbs": 1.9073486328125e-06
+    },
+    {
+      "activation": "threshold",
+      "device": "cpu",
+      "predictionMaxAbs": 0.0,
+      "inputGradientMaxAbs": 0.0,
+      "parameterMaxAbs": 4.76837158203125e-07
+    },
+    {
+      "activation": "threshold",
+      "device": "gpu",
+      "predictionMaxAbs": 0.0,
+      "inputGradientMaxAbs": 0.0,
+      "parameterMaxAbs": 4.76837158203125e-07
+    },
+    {
+      "activation": "hardtanh",
+      "device": "cpu",
+      "predictionMaxAbs": 0.0,
+      "inputGradientMaxAbs": 0.0,
+      "parameterMaxAbs": 4.76837158203125e-07
+    },
+    {
+      "activation": "hardtanh",
+      "device": "gpu",
+      "predictionMaxAbs": 0.0,
+      "inputGradientMaxAbs": 0.0,
+      "parameterMaxAbs": 5.960464477539063e-08
+    },
+    {
+      "activation": "identity",
+      "device": "cpu",
+      "predictionMaxAbs": 0.0,
+      "inputGradientMaxAbs": 0.0,
+      "parameterMaxAbs": 1.9073486328125e-06
+    },
+    {
+      "activation": "identity",
+      "device": "gpu",
+      "predictionMaxAbs": 0.0,
+      "inputGradientMaxAbs": 0.0,
+      "parameterMaxAbs": 2.384185791015625e-07
+    },
+    {
+      "activation": "stan",
+      "device": "cpu",
+      "predictionMaxAbs": 5.960464477539063e-08,
+      "inputGradientMaxAbs": 5.960464477539063e-08,
+      "parameterMaxAbs": 1.9073486328125e-06
+    },
+    {
+      "activation": "stan",
+      "device": "gpu",
+      "predictionMaxAbs": 4.76837158203125e-07,
+      "inputGradientMaxAbs": 1.1920928955078125e-07,
+      "parameterMaxAbs": 3.814697265625e-06
+    },
+    {
+      "activation": "squareplus",
+      "device": "cpu",
+      "predictionMaxAbs": 0.0,
+      "inputGradientMaxAbs": 0.0,
+      "parameterMaxAbs": 1.9073486328125e-06
+    },
+    {
+      "activation": "squareplus",
+      "device": "gpu",
+      "predictionMaxAbs": 0.0,
+      "inputGradientMaxAbs": 0.0,
+      "parameterMaxAbs": 1.9073486328125e-06
+    },
+    {
+      "activation": "cappek_leaky_relu",
+      "device": "cpu",
+      "predictionMaxAbs": 0.0,
+      "inputGradientMaxAbs": 0.0,
+      "parameterMaxAbs": 4.76837158203125e-07
+    },
+    {
+      "activation": "cappek_leaky_relu",
+      "device": "gpu",
+      "predictionMaxAbs": 0.0,
+      "inputGradientMaxAbs": 0.0,
+      "parameterMaxAbs": 2.384185791015625e-07
+    },
+    {
+      "activation": "capped_gelu",
+      "device": "cpu",
+      "predictionMaxAbs": 5.960464477539063e-08,
+      "inputGradientMaxAbs": 1.1920928955078125e-07,
+      "parameterMaxAbs": 4.76837158203125e-07
+    },
+    {
+      "activation": "capped_gelu",
+      "device": "gpu",
+      "predictionMaxAbs": 2.9802322387695312e-08,
+      "inputGradientMaxAbs": 5.960464477539063e-08,
+      "parameterMaxAbs": 5.960464477539063e-08
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "upstream": "7e08f49f0af9af547f5834abbdcb7c486e2a4f32",
+  "torch": "2.10.0",
+  "cases": [
+    {
+      "name": "aligned",
+      "seed": 1493,
+      "batch": 1,
+      "config": {
+        "img_size": [
+          16,
+          32
+        ],
+        "pressure_level": 3,
+        "patch_size": [
+          4,
+          4
+        ],
+        "embed_dim": 8,
+        "num_heads": [
+          2,
+          4,
+          4,
+          2
+        ],
+        "window_size": [
+          2,
+          4,
+          8
+        ]
+      },
+      "parameterTensors": 1392,
+      "stateSHA256": "7aa3eb8dcadccccdc64ebff4fd690f52cfe1e2b65966a05c9da7e7dcc11b36a6",
+      "inputSHA256": "aa38c6435fa61ead778cf1a5d879d11ce8eb8eaa5cf0f36c78390fb664fb5639",
+      "referenceSHA256": "5dbbe14792a5975e5907053bcae145eb8fede721c3194febcd31092b8b43333e",
+      "intermediateSHA256": "7a600fcaee35824ac87736f729d4c65a456ad9e86f80d3ae052190e28418652d"
+    },
+    {
+      "name": "padded",
+      "seed": 1494,
+      "batch": 2,
+      "config": {
+        "img_size": [
+          17,
+          29
+        ],
+        "pressure_level": 5,
+        "patch_size": [
+          4,
+          4
+        ],
+        "embed_dim": 8,
+        "num_heads": [
+          2,
+          4,
+          4,
+          2
+        ],
+        "window_size": [
+          2,
+          4,
+          8
+        ]
+      },
+      "parameterTensors": 1392,
+      "stateSHA256": "2bc17f9a0f31c956aec64a7ed9d693cf962a0a3943923198a47cf9da29b2a737",
+      "inputSHA256": "c0a642eeea29c947c1dab06e04f94b9ca85910a80bf209ab71dfa1b1c3026945",
+      "referenceSHA256": "ee1e4712c31172481b5a8b93ca3259157d73a70346160c9b10a11a1c6d5edda8",
+      "intermediateSHA256": "294e933ac65a92cc029039d3a93a7ef7ad8121cb81624da13945faaa3a497a8e"
+    }
+  ],
+  "atol": 6e-05,
+  "rtol": 0.0005
+}

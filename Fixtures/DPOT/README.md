@@ -1,0 +1,7 @@
+# DPOT 2D and 3D numerical controls
+
+Run `python Tools/dpot_reference.py FRESH_DIRECTORY` from the repository root in the pinned PhysicsNeMo 2.1.1 environment. Each case contains the original state, input and output cotangent, embedded features, temporal aggregation, complete predicted field, input gradient and every named parameter gradient. The two MLP cases use direct temporal projection. The two exp_mlp cases include cosine modulation and input normalization. All four models run two spatial mixing blocks and predict two future frames.
+
+The reference tool runs the native Swift temporal aggregator on the actual embedded grids from each original network. It compares the temporal output and input/parameter gradients with a separate cotangent. The committed manifest records fixture digests and those measured differences. Whole-model Swift execution requires the spatial mixing blocks, patch encoder and decoder.
+
+The independent native spatial mixer implements the orthonormal spatial transform, the checkpoint's 2-D or 3-D mode selection, both complex projections and the residual addition. Run `python Tools/check_dpot_spatial.py /tmp/dpot-spatial.json` to compare all eight activation functions in both dimensions with the pinned NVIDIA layers. The controls use signed weights, two block partitions and a doubled hidden width. Results are in `Docs/Compatibility/DPOT_SPATIAL.json`. Spatial-mixer derivatives and full-model parity require further checks.

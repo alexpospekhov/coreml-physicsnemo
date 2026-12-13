@@ -1,7 +1,7 @@
 ---
 language:
   - en
-license: apache-2.0
+license: openmdw-1.1
 arxiv: "2309.15214"
 tags:
   - coreml
@@ -22,9 +22,19 @@ Native Core ML release of **NVIDIA CorrDiff 174M Diffusion (Apple Neural Engine 
 - **Primary Scientific Paper**: [CorrDiff: Resolving Weather Extremes through High-Resolution Generative AI](https://arxiv.org/abs/2309.15214)
 - **Original Upstream Codebase**: [NVIDIA/earth2studio](https://github.com/NVIDIA/earth2studio)
 - **Port Maintainer & Optimization**: [Alex Pospekhov](https://huggingface.co/alexpospekhov) ([alexpospekhov/coreml-physicsnemo](https://huggingface.co/alexpospekhov/coreml-physicsnemo))
-- **License**: Apache License 2.0
+- **Checkpoint license**: OpenMDW-1.1
 
 ---
+
+## Compatibility with the source checkpoint
+
+The existing Core ML package uses global attention across 16,384 tokens in each of its 16 transformer blocks. The source checkpoint specifies a 23 × 23 neighborhood (529 tokens). All 16 query/key/value projection matrices match the source after FP16 conversion. The attention domain changes the denoiser computation. Source-checkpoint parity and weather accuracy remain unqualified for this package. The source archive records PhysicsNeMo 2.2.0a0.
+
+The three-step Swift sampler comparison used this same Core ML graph in both drivers. See the [attention audit](../../../Docs/Compatibility/CORRDIFF_ATTENTION_AUDIT.json) and [sampler comparison](../../../Docs/Compatibility/CORRDIFF_SAMPLING.json).
+
+A separate local candidate restores the neighborhood in all 16 blocks. The compiled masks passed all 268,435,456 query/key membership comparisons against NATTEN. The candidate completed three full-size synthetic Swift sampling steps. [Repair and reproduction instructions](../../../Fixtures/DiffusionSamplers/README.md#restoring-corrdiff-neighborhood-attention)
+
+On three full-size synthetic Euler steps, the corrected candidate had final relative L2 error 0.0391 and mean absolute error 0.00653 against FP32 PyTorch. The legacy export had 0.7574 and 0.16242, respectively. The [checkpoint comparison](../../../Docs/Compatibility/CORRDIFF_CHECKPOINT.json) uses the release v2.2.0 model and a PyTorch neighborhood kernel on MPS. Weather-case accuracy remains unmeasured.
 
 ## Model Specifications
 - **Parameters**: 174M
@@ -101,5 +111,5 @@ out = model.predict({"noisy_latent_fields": noisy, "sigma_noise_level": sigma, "
 ---
 
 ## License & Attribution
-- Original architecture and trained weights: **Apache License 2.0** (NVIDIA Corporation).
+- Original model materials: **OpenMDW-1.1**, NVIDIA Corporation. The checkpoint matches the publisher’s [COSMO-REA6 diffusion file](https://huggingface.co/nvidia/corrdiff-cosmo-era5/blob/9e2e2388fc29e4a1aabc3d5869644c441d79af83/rea6/diffusion.mdlus). See the [model materials license](LICENSE.NVIDIA).
 - Core ML conversion and Apple Silicon optimizations: **Apache License 2.0** (Alex Pospekhov).

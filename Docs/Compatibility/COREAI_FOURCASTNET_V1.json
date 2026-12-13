@@ -1,0 +1,57 @@
+{
+  "checkpoint_sha256": "995cdfdc3b64330caade5518aff09e0ce8f941b4262f3f8eb792b6fea8b6423a",
+  "client_sha256": "d131ff083cb03590abb9f959d5849e8b6a9fce17cb4fa2f34e48dcd7a813d793",
+  "asset_files": {
+    "main.hash": "adb3e7a84e22f05a3b0da8bb2ef673bf586b62b399760bd747231053c9c9a2e1",
+    "main.mlirb": "f06f8017229ee5c5176268ea97e4cfdf57b432244b62e49a400ed547e1fdcd1f",
+    "metadata.json": "d228b146d802198feb40a22f542bf31c999e7c72976cdb5534eb84932746c394"
+  },
+  "signature": [
+    {
+      "outputs": [
+        {
+          "name": "forecast",
+          "type": "NDArray (Float32, 1 \u00d7 26 \u00d7 720 \u00d7 1440)"
+        }
+      ],
+      "name": "main",
+      "inputs": [
+        {
+          "type": "NDArray (Float32, 1 \u00d7 26 \u00d7 720 \u00d7 1440)",
+          "name": "state"
+        }
+      ]
+    }
+  ],
+  "real_era5_case": "2018-01-01T00:00:00Z -> +6h, +12h",
+  "cases": [
+    {
+      "lead_hours": 6,
+      "input_sha256": "299e1b17d7f7330e9bcdf27a3eba2fce7133ddb5592204bd0365b8e05cec56d2",
+      "output_sha256": "7ecc0ec323ad19b4c6ba1abd81f29936737667b0d002525356fe92a9af821cdd",
+      "swift_timing_ms": {
+        "load_ms": 1185.397167,
+        "run_ms": 1031.697541
+      },
+      "t2m_weighted_mae_vs_pytorch_K": 2.7546288870645825e-05,
+      "t2m_weighted_mae_vs_era5_K": 0.46845383511034894,
+      "normalized_mae_vs_pytorch": 1.8896001711648768e-06,
+      "normalized_max_abs_vs_pytorch": 7.319450378417969e-05,
+      "all_channels_max_abs_vs_pytorch": 0.125
+    },
+    {
+      "lead_hours": 12,
+      "input_sha256": "304b13768fbef103430ce1fb858d2e7af01443dbfbeb7274f754b42bf17bc942",
+      "output_sha256": "b453457d6c0f614b56bb87f0185f2430d688abd6a929a0d75f73197b1f6a0ca8",
+      "swift_timing_ms": {
+        "load_ms": 115.78220900000001,
+        "run_ms": 313.536042
+      },
+      "t2m_weighted_mae_vs_pytorch_K": 3.494714317793587e-05,
+      "t2m_weighted_mae_vs_era5_K": 0.5463320374112841,
+      "normalized_mae_vs_pytorch": 2.8972210099578425e-06,
+      "normalized_max_abs_vs_pytorch": 0.00014066696166992188,
+      "all_channels_max_abs_vs_pytorch": 0.15625
+    }
+  ]
+}

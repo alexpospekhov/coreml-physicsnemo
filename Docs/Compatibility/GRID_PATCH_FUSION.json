@@ -1,0 +1,129 @@
+{
+  "seed": 1494,
+  "torch": "2.10.0",
+  "source_sha256": "41f72d60965a1ddbe894b4e53921c97ce41e2903e9fce1cd551bb9cdbc0e4ef4",
+  "atol": 1e-06,
+  "rtol": 1e-06,
+  "checks": [
+    {
+      "image": [
+        6,
+        8
+      ],
+      "patch": [
+        3,
+        4
+      ],
+      "overlap": 0,
+      "boundary": 0,
+      "max_abs": {
+        "randomInputGradient": 0.0,
+        "randomAdditionalGradient": 0.0,
+        "inputGradient": 0.0,
+        "additionalGradient": 0.0,
+        "patchGradient": 0.0,
+        "indices": 0.0,
+        "counts": 0.0,
+        "patches": 0.0,
+        "identity": 0.0,
+        "modified": 0.0
+      }
+    },
+    {
+      "image": [
+        7,
+        9
+      ],
+      "patch": [
+        4,
+        5
+      ],
+      "overlap": 1,
+      "boundary": 0,
+      "max_abs": {
+        "randomInputGradient": 0.0,
+        "randomAdditionalGradient": 1.1920928955078125e-07,
+        "inputGradient": 0.0,
+        "additionalGradient": 2.384185791015625e-07,
+        "patchGradient": 0.0,
+        "indices": 0.0,
+        "counts": 0.0,
+        "patches": 1.1920928955078125e-07,
+        "identity": 0.0,
+        "modified": 2.384185791015625e-07
+      }
+    },
+    {
+      "image": [
+        9,
+        11
+      ],
+      "patch": [
+        6,
+        5
+      ],
+      "overlap": 1,
+      "boundary": 1,
+      "max_abs": {
+        "randomInputGradient": 0.0,
+        "randomAdditionalGradient": 2.384185791015625e-07,
+        "inputGradient": 0.0,
+        "additionalGradient": 4.76837158203125e-07,
+        "patchGradient": 0.0,
+        "indices": 0.0,
+        "counts": 0.0,
+        "patches": 1.1920928955078125e-07,
+        "identity": 0.0,
+        "modified": 2.384185791015625e-07
+      }
+    },
+    {
+      "image": [
+        13,
+        15
+      ],
+      "patch": [
+        8,
+        9
+      ],
+      "overlap": 2,
+      "boundary": 2,
+      "max_abs": {
+        "randomInputGradient": 0.0,
+        "randomAdditionalGradient": 7.152557373046875e-07,
+        "inputGradient": 0.0,
+        "additionalGradient": 9.5367431640625e-07,
+        "patchGradient": 0.0,
+        "indices": 0.0,
+        "counts": 0.0,
+        "patches": 1.9371509552001953e-07,
+        "identity": 0.0,
+        "modified": 2.384185791015625e-07
+      }
+    },
+    {
+      "image": [
+        5,
+        7
+      ],
+      "patch": [
+        5,
+        7
+      ],
+      "overlap": 0,
+      "boundary": 0,
+      "max_abs": {
+        "randomInputGradient": 0.0,
+        "randomAdditionalGradient": 3.5762786865234375e-07,
+        "inputGradient": 0.0,
+        "additionalGradient": 2.384185791015625e-07,
+        "patchGradient": 0.0,
+        "indices": 0.0,
+        "counts": 0.0,
+        "patches": 1.7881393432617188e-07,
+        "identity": 0.0,
+        "modified": 0.0
+      }
+    }
+  ]
+}

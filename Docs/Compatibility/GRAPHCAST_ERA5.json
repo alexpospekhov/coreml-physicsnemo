@@ -1,0 +1,107 @@
+{
+  "upstream": "7e08f49f0af9af547f5834abbdcb7c486e2a4f32",
+  "candidate": {
+    "mesh_level": 3,
+    "multimesh": true,
+    "input_res": [
+      19,
+      36
+    ],
+    "input_dim_grid_nodes": 4,
+    "output_dim_grid_nodes": 3,
+    "processor_layers": 6,
+    "hidden_dim": 48,
+    "hidden_layers": 2,
+    "aggregation": "sum",
+    "activation_fn": "silu"
+  },
+  "weights": "initialized, torch.manual_seed(1493); architecture validation",
+  "channels": [
+    "u10m",
+    "v10m",
+    "t2m",
+    "msl"
+  ],
+  "normalization": "channelwise training statistics from NVIDIA FourCastNet v1 for this input control",
+  "statsSHA256": {
+    "global_means.npy": "dd207b78084ad28387c1dc1110ac6db3bc85b25182433ce854ddb8968f219921",
+    "global_stds.npy": "d2adff90952d7980e1951e3b7688451dbb11b63eb04c1b43991e30b2d65e3dcb"
+  },
+  "dataSource": "NSF NCAR / ERA5",
+  "dataManifestSHA256": "033bd3b75a4c7ba81997770104ae68cb203b11adffd5c58a139036742aa6f02c",
+  "sampling": "ascending latitude and wrapped longitude, nearest source grid site; -90 mapped to -89.75 degrees",
+  "units": "normalized inputs and seeded network outputs",
+  "clientSHA256": "53d1c9770c36d38ad54092feb9acf2f9856caa1a0c0da2b7f8895c8f8ffaf9dd",
+  "mdlusSHA256": "6b7b07cc24a61b5eef01d4a1f2479497104af59da6c48c02f47ad24e40a1e7d5",
+  "stateSHA256": "fd964881eccaca5b0c896dddafc5b03fad6ab9dc17cdf224df412655c61771c6",
+  "strictWeightsExact": true,
+  "torch": "2.10.0",
+  "atol": 7e-05,
+  "rtol": 0.0003,
+  "results": [
+    {
+      "utc": "2018-01-01T00Z",
+      "geometry": "graphcast-predict",
+      "device": "cpu",
+      "maxAbs": 1.3783574104309082e-07,
+      "inputSHA256": "8ad87d6c2b6365b9293d6799758b17cf5ab37f4df8194930357cb8d018bd095d",
+      "era5SHA256": "a664c3ae9269e53eb86713c83e0af5c1914ec1af72dfd15897f4e85f00d7d99c"
+    },
+    {
+      "utc": "2018-01-01T00Z",
+      "geometry": "graphcast-predict",
+      "device": "gpu",
+      "maxAbs": 1.601874828338623e-07,
+      "inputSHA256": "8ad87d6c2b6365b9293d6799758b17cf5ab37f4df8194930357cb8d018bd095d",
+      "era5SHA256": "a664c3ae9269e53eb86713c83e0af5c1914ec1af72dfd15897f4e85f00d7d99c"
+    },
+    {
+      "utc": "2018-01-01T00Z",
+      "geometry": "graphcast-native-predict",
+      "device": "cpu",
+      "maxAbs": 1.6763806343078613e-07,
+      "inputSHA256": "8ad87d6c2b6365b9293d6799758b17cf5ab37f4df8194930357cb8d018bd095d",
+      "era5SHA256": "a664c3ae9269e53eb86713c83e0af5c1914ec1af72dfd15897f4e85f00d7d99c"
+    },
+    {
+      "utc": "2018-01-01T00Z",
+      "geometry": "graphcast-native-predict",
+      "device": "gpu",
+      "maxAbs": 1.601874828338623e-07,
+      "inputSHA256": "8ad87d6c2b6365b9293d6799758b17cf5ab37f4df8194930357cb8d018bd095d",
+      "era5SHA256": "a664c3ae9269e53eb86713c83e0af5c1914ec1af72dfd15897f4e85f00d7d99c"
+    },
+    {
+      "utc": "2018-01-01T06Z",
+      "geometry": "graphcast-predict",
+      "device": "cpu",
+      "maxAbs": 1.564621925354004e-07,
+      "inputSHA256": "a2325049d9eb95b8d6f23ad4893eecbbd2193271bb400cd13098cd7b615532de",
+      "era5SHA256": "0846996f7b008405377b690ff53d96acdcdea9d86a2357ac67c403ca40d80aa7"
+    },
+    {
+      "utc": "2018-01-01T06Z",
+      "geometry": "graphcast-predict",
+      "device": "gpu",
+      "maxAbs": 1.341104507446289e-07,
+      "inputSHA256": "a2325049d9eb95b8d6f23ad4893eecbbd2193271bb400cd13098cd7b615532de",
+      "era5SHA256": "0846996f7b008405377b690ff53d96acdcdea9d86a2357ac67c403ca40d80aa7"
+    },
+    {
+      "utc": "2018-01-01T06Z",
+      "geometry": "graphcast-native-predict",
+      "device": "cpu",
+      "maxAbs": 1.601874828338623e-07,
+      "inputSHA256": "a2325049d9eb95b8d6f23ad4893eecbbd2193271bb400cd13098cd7b615532de",
+      "era5SHA256": "0846996f7b008405377b690ff53d96acdcdea9d86a2357ac67c403ca40d80aa7"
+    },
+    {
+      "utc": "2018-01-01T06Z",
+      "geometry": "graphcast-native-predict",
+      "device": "gpu",
+      "maxAbs": 1.6763806343078613e-07,
+      "inputSHA256": "a2325049d9eb95b8d6f23ad4893eecbbd2193271bb400cd13098cd7b615532de",
+      "era5SHA256": "0846996f7b008405377b690ff53d96acdcdea9d86a2357ac67c403ca40d80aa7"
+    }
+  ]
+}

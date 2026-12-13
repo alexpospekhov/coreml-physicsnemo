@@ -1,0 +1,81 @@
+{
+  "seed": 1494,
+  "shape": [
+    2,
+    2,
+    2,
+    3
+  ],
+  "torch": "2.10.0",
+  "source_sha256": "2b42274900c09a1c2880e373f0e0e7b00cd3fdf05a09f5948fed9af3919dda75",
+  "atol": 2e-06,
+  "rtol": 2e-06,
+  "checks": [
+    {
+      "nu": 3,
+      "includeMean": false,
+      "max_abs": {
+        "noise": 0.0,
+        "sigma": 0.0,
+        "weight": 0.0,
+        "condition": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "nu": 3,
+      "includeMean": true,
+      "max_abs": {
+        "noise": 0.0,
+        "sigma": 0.0,
+        "weight": 0.0,
+        "condition": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "nu": 10,
+      "includeMean": false,
+      "max_abs": {
+        "noise": 2.384185791015625e-07,
+        "sigma": 1.1920928955078125e-07,
+        "weight": 0.0,
+        "condition": 0.0,
+        "loss": 9.5367431640625e-07
+      }
+    },
+    {
+      "nu": 10,
+      "includeMean": true,
+      "max_abs": {
+        "noise": 0.0,
+        "sigma": 0.0,
+        "weight": 0.0,
+        "condition": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "nu": 31,
+      "includeMean": false,
+      "max_abs": {
+        "noise": 0.0,
+        "sigma": 0.0,
+        "weight": 0.0,
+        "condition": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "nu": 31,
+      "includeMean": true,
+      "max_abs": {
+        "noise": 0.0,
+        "sigma": 0.0,
+        "weight": 0.0,
+        "condition": 0.0,
+        "loss": 0.0
+      }
+    }
+  ]
+}

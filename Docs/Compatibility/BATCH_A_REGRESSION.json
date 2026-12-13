@@ -1,0 +1,96 @@
+{
+  "clientSHA256": "9259e6f4f2a88a17c63a55ec5cd0ded83abc6ea17344ad5fbf1ffd054bb96e91",
+  "torch": "2.10.0",
+  "atol": 5e-05,
+  "rtol": 0.0002,
+  "results": [
+    {
+      "case": "topodiff",
+      "architecture": "TopoDiff",
+      "device": "cpu",
+      "stateSHA256": "c7f8270e141886473288c91fe3b9ae17c768b5494a5b6a4d83ebc5129fe00096",
+      "trainableParameters": 144,
+      "roundtripExact": true,
+      "maxOutputAbs": 0.0,
+      "maxInputGradAbs": 0.0,
+      "maxParamGradAbs": 3.5762786865234375e-07
+    },
+    {
+      "case": "topodiff",
+      "architecture": "TopoDiff",
+      "device": "gpu",
+      "stateSHA256": "c7f8270e141886473288c91fe3b9ae17c768b5494a5b6a4d83ebc5129fe00096",
+      "trainableParameters": 144,
+      "roundtripExact": true,
+      "maxOutputAbs": 0.0,
+      "maxInputGradAbs": 0.0,
+      "maxParamGradAbs": 4.76837158203125e-07
+    },
+    {
+      "case": "distributed-afno",
+      "architecture": "DistributedAFNO",
+      "device": "cpu",
+      "stateSHA256": "8112b766a6da06b045113e6bbb5c7550ed873af0425640306fc4c22259664a44",
+      "trainableParameters": 28,
+      "roundtripExact": true,
+      "maxOutputAbs": 1.1920928955078125e-07,
+      "maxInputGradAbs": 2.7939677238464355e-09,
+      "maxParamGradAbs": 2.980232238769531e-07
+    },
+    {
+      "case": "distributed-afno",
+      "architecture": "DistributedAFNO",
+      "device": "gpu",
+      "stateSHA256": "8112b766a6da06b045113e6bbb5c7550ed873af0425640306fc4c22259664a44",
+      "trainableParameters": 28,
+      "roundtripExact": true,
+      "maxOutputAbs": 1.1920928955078125e-07,
+      "maxInputGradAbs": 3.725290298461914e-09,
+      "maxParamGradAbs": 2.384185791015625e-07
+    },
+    {
+      "case": "swinrnn",
+      "architecture": "SwinRNN",
+      "device": "cpu",
+      "stateSHA256": "3a9cc1fbbb837f0aaa43c1d12d5b6aa064bd100e510a7a26b7368b77060a65c2",
+      "trainableParameters": 840,
+      "roundtripExact": true,
+      "maxOutputAbs": 3.337860107421875e-06,
+      "maxInputGradAbs": 9.685754776000977e-08,
+      "maxParamGradAbs": 2.8014183044433594e-06
+    },
+    {
+      "case": "swinrnn",
+      "architecture": "SwinRNN",
+      "device": "gpu",
+      "stateSHA256": "3a9cc1fbbb837f0aaa43c1d12d5b6aa064bd100e510a7a26b7368b77060a65c2",
+      "trainableParameters": 840,
+      "roundtripExact": true,
+      "maxOutputAbs": 2.86102294921875e-06,
+      "maxInputGradAbs": 1.2665987014770508e-07,
+      "maxParamGradAbs": 3.2186508178710938e-06
+    },
+    {
+      "case": "vfgn",
+      "architecture": "VFGN",
+      "device": "cpu",
+      "stateSHA256": "da0080bd2973460463044c481b7b985d7b196ab4c295212c8edb63fc86e8e49b",
+      "trainableParameters": 139,
+      "roundtripExact": true,
+      "maxOutputAbs": 2.2351741790771484e-07,
+      "maxInputGradAbs": 1.862645149230957e-08,
+      "maxParamGradAbs": 3.129243850708008e-07
+    },
+    {
+      "case": "vfgn",
+      "architecture": "VFGN",
+      "device": "gpu",
+      "stateSHA256": "da0080bd2973460463044c481b7b985d7b196ab4c295212c8edb63fc86e8e49b",
+      "trainableParameters": 139,
+      "roundtripExact": true,
+      "maxOutputAbs": 2.60770320892334e-07,
+      "maxInputGradAbs": 1.862645149230957e-08,
+      "maxParamGradAbs": 2.4586915969848633e-07
+    }
+  ]
+}

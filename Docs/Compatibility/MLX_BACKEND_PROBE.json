@@ -1,0 +1,144 @@
+{
+  "chip": "Apple M3 Max",
+  "os": "27.3",
+  "architecture": "arm64",
+  "xcode": "Xcode 27.3\nBuild version 27C5020n",
+  "fixtureSHA256": "c5519b9fa9ed9f0600b9cdfb93be8c2eb3c412f96fdab13385af60e90fe82b00",
+  "executableSHA256": "2ac0571856372d2173388333ba7fc7e11200ff5b11d0abe33aa6aef7b273371f",
+  "results": [
+    {
+      "passed": true,
+      "maxOutputError": 0,
+      "device": "cpu",
+      "operation": "dense",
+      "peakProcessBytes": 29982720,
+      "maxGradientError": 0,
+      "serializedBytes": 189,
+      "lossError": 0,
+      "outputShape": [
+        2,
+        2
+      ]
+    },
+    {
+      "passed": true,
+      "device": "cpu",
+      "serializedBytes": 187,
+      "maxGradientError": 0,
+      "outputShape": [
+        4
+      ],
+      "maxOutputError": 0,
+      "lossError": 0,
+      "peakProcessBytes": 29868032,
+      "operation": "first_derivative"
+    },
+    {
+      "passed": true,
+      "operation": "neighbor_aggregation",
+      "outputShape": [
+        4
+      ],
+      "lossError": 0,
+      "maxOutputError": 0,
+      "serializedBytes": 187,
+      "device": "cpu",
+      "maxGradientError": 0,
+      "peakProcessBytes": 30654464
+    },
+    {
+      "passed": true,
+      "maxGradientError": 0,
+      "operation": "repeated_index_sum",
+      "serializedBytes": 187,
+      "device": "cpu",
+      "outputShape": [
+        4
+      ],
+      "lossError": 0,
+      "maxOutputError": 0,
+      "peakProcessBytes": 30326784
+    },
+    {
+      "passed": true,
+      "maxOutputError": 0,
+      "lossError": 0,
+      "serializedBytes": 197,
+      "outputShape": [
+        3,
+        2
+      ],
+      "operation": "rfft",
+      "device": "cpu",
+      "peakProcessBytes": 31047680,
+      "maxGradientError": 0
+    },
+    {
+      "passed": true,
+      "operation": "dense",
+      "device": "gpu",
+      "serializedBytes": 189,
+      "maxOutputError": 0,
+      "lossError": 0,
+      "peakProcessBytes": 34127872,
+      "maxGradientError": 0,
+      "outputShape": [
+        2,
+        2
+      ]
+    },
+    {
+      "passed": true,
+      "lossError": 0,
+      "peakProcessBytes": 32702464,
+      "outputShape": [
+        4
+      ],
+      "maxOutputError": 0,
+      "device": "gpu",
+      "maxGradientError": 0,
+      "operation": "first_derivative",
+      "serializedBytes": 187
+    },
+    {
+      "passed": true,
+      "serializedBytes": 187,
+      "operation": "neighbor_aggregation",
+      "device": "gpu",
+      "maxOutputError": 0,
+      "peakProcessBytes": 33767424,
+      "outputShape": [
+        4
+      ],
+      "maxGradientError": 0,
+      "lossError": 0
+    },
+    {
+      "passed": true,
+      "outputShape": [
+        4
+      ],
+      "device": "gpu",
+      "operation": "repeated_index_sum",
+      "maxOutputError": 0,
+      "serializedBytes": 187,
+      "lossError": 0,
+      "maxGradientError": 0,
+      "peakProcessBytes": 32800768
+    },
+    {
+      "passed": true,
+      "lossError": 0,
+      "peakProcessBytes": 36749312,
+      "serializedBytes": 197,
+      "device": "gpu",
+      "operation": "rfft",
+      "maxGradientError": 0,
+      "outputShape": [
+        3,
+        2
+      ],
+      "maxOutputError": 0
+    }
+  ]
+}

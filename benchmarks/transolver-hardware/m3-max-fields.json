@@ -1,0 +1,69 @@
+{
+  "case": "run_197",
+  "sites": 1024,
+  "policies": {
+    "ane": {
+      "fields": {
+        "pressure": {
+          "mae_to_pytorch_Pa": 3.8322481774746855,
+          "mae_to_cfd_Pa": 164.96689945976917
+        },
+        "shear_x": {
+          "mae_to_pytorch_Pa": 0.0325696435861808,
+          "mae_to_cfd_Pa": 1.1084854669931197
+        },
+        "shear_y": {
+          "mae_to_pytorch_Pa": 0.02011136039609829,
+          "mae_to_cfd_Pa": 0.6981743056656678
+        },
+        "shear_z": {
+          "mae_to_pytorch_Pa": 0.02232858842335951,
+          "mae_to_cfd_Pa": 0.6057270141011638
+        }
+      },
+      "sha256": "ca10696e8194f133577a50867e4828c1abf9d1d67371c9e054b7b27c6eba633e"
+    },
+    "gpu": {
+      "fields": {
+        "pressure": {
+          "mae_to_pytorch_Pa": 1.7691852583144612,
+          "mae_to_cfd_Pa": 164.14529944557268
+        },
+        "shear_x": {
+          "mae_to_pytorch_Pa": 0.013654753497543972,
+          "mae_to_cfd_Pa": 1.1084625046833065
+        },
+        "shear_y": {
+          "mae_to_pytorch_Pa": 0.009629942768032468,
+          "mae_to_cfd_Pa": 0.6961804149790468
+        },
+        "shear_z": {
+          "mae_to_pytorch_Pa": 0.010263872208698196,
+          "mae_to_cfd_Pa": 0.6056213271848011
+        }
+      },
+      "sha256": "3425a349f8aeac1c606864ef61720d05eacbffdf16ab5c818ca007443a9c7812"
+    },
+    "all": {
+      "fields": {
+        "pressure": {
+          "mae_to_pytorch_Pa": 1.7691852583144612,
+          "mae_to_cfd_Pa": 164.14529944557268
+        },
+        "shear_x": {
+          "mae_to_pytorch_Pa": 0.013654753497543972,
+          "mae_to_cfd_Pa": 1.1084625046833065
+        },
+        "shear_y": {
+          "mae_to_pytorch_Pa": 0.009629942768032468,
+          "mae_to_cfd_Pa": 0.6961804149790468
+        },
+        "shear_z": {
+          "mae_to_pytorch_Pa": 0.010263872208698196,
+          "mae_to_cfd_Pa": 0.6056213271848011
+        }
+      },
+      "sha256": "3425a349f8aeac1c606864ef61720d05eacbffdf16ab5c818ca007443a9c7812"
+    }
+  }
+}

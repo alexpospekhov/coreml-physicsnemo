@@ -1,0 +1,311 @@
+{
+  "upstream": "7e08f49f0af9af547f5834abbdcb7c486e2a4f32",
+  "torch": "2.10.0",
+  "atol": 5e-05,
+  "rtol": 0.0005,
+  "cases": [
+    {
+      "name": "reset-every-step",
+      "config": {
+        "input_channels": 2,
+        "output_channels": 2,
+        "n_constants": 1,
+        "decoder_input_channels": 0,
+        "input_time_dim": 1,
+        "output_time_dim": 3,
+        "presteps": 0,
+        "delta_time": "6h",
+        "reset_cycle": "6h"
+      },
+      "encoder": {
+        "_target_": "physicsnemo.models.dlwp_healpix.layers.UNetEncoder",
+        "conv_block": {
+          "_target_": "physicsnemo.models.dlwp_healpix.layers.ConvNeXtBlock",
+          "activation": {
+            "_target_": "physicsnemo.nn.CappedGELU",
+            "cap_value": 10
+          },
+          "kernel_size": 3,
+          "dilation": 1,
+          "upscale_factor": 2
+        },
+        "down_sampling_block": {
+          "_target_": "physicsnemo.nn.HEALPixAvgPool",
+          "pooling": 2
+        },
+        "_recursive_": false,
+        "n_channels": [
+          4,
+          8
+        ],
+        "n_layers": [
+          1,
+          1
+        ],
+        "dilations": [
+          1,
+          1
+        ]
+      },
+      "decoder": {
+        "_target_": "physicsnemo.models.dlwp_healpix.layers.UNetDecoder",
+        "conv_block": {
+          "_target_": "physicsnemo.models.dlwp_healpix.layers.ConvNeXtBlock",
+          "activation": {
+            "_target_": "physicsnemo.nn.CappedGELU",
+            "cap_value": 10
+          },
+          "kernel_size": 3,
+          "dilation": 1,
+          "upscale_factor": 2
+        },
+        "up_sampling_block": {
+          "_target_": "physicsnemo.models.dlwp_healpix.layers.TransposedConvUpsample",
+          "upsampling": 2,
+          "activation": {
+            "_target_": "physicsnemo.nn.CappedGELU",
+            "cap_value": 10
+          }
+        },
+        "output_layer": {
+          "_target_": "physicsnemo.models.dlwp_healpix.layers.BasicConvBlock",
+          "kernel_size": 1,
+          "n_layers": 1
+        },
+        "_recursive_": false,
+        "n_channels": [
+          8,
+          4
+        ],
+        "n_layers": [
+          1,
+          1
+        ],
+        "dilations": [
+          1,
+          1
+        ],
+        "recurrent_block": {
+          "_target_": "physicsnemo.models.dlwp_healpix.layers.ConvGRUBlock",
+          "kernel_size": 1
+        }
+      },
+      "seed": 1503,
+      "resetSteps": [
+        0,
+        1,
+        2
+      ],
+      "recurrentCalls": {
+        "decoder.decoder.0.recurrent": 3,
+        "decoder.decoder.1.recurrent": 3
+      },
+      "parameterTensors": 44,
+      "stateSHA256": "0894dd9acc8239f4211bdd1f418190a1191a6633177ca740911d241e440c0901",
+      "inputSHA256": "ea3964cd5ce4eea170d9d13c14dd71495a6a37244cdcc37d3144c3bd60fb4950",
+      "referenceSHA256": "f94e39a4d521d1b0c6e4aa1942f8f3ca8a79dd2f57d2394b1472e638cb76b610",
+      "hiddenSHA256": "89d438e74b5bd9f540224df96a368ec3ac4cd036b25349b2fc5a3a39caab6ab3"
+    },
+    {
+      "name": "warm-history",
+      "config": {
+        "input_channels": 2,
+        "output_channels": 2,
+        "n_constants": 1,
+        "decoder_input_channels": 1,
+        "input_time_dim": 1,
+        "output_time_dim": 4,
+        "presteps": 1,
+        "delta_time": "6h",
+        "reset_cycle": "12h"
+      },
+      "encoder": {
+        "_target_": "physicsnemo.models.dlwp_healpix.layers.UNetEncoder",
+        "conv_block": {
+          "_target_": "physicsnemo.models.dlwp_healpix.layers.ConvNeXtBlock",
+          "activation": {
+            "_target_": "physicsnemo.nn.CappedGELU",
+            "cap_value": 10
+          },
+          "kernel_size": 3,
+          "dilation": 1,
+          "upscale_factor": 2
+        },
+        "down_sampling_block": {
+          "_target_": "physicsnemo.nn.HEALPixAvgPool",
+          "pooling": 2
+        },
+        "_recursive_": false,
+        "n_channels": [
+          4,
+          8
+        ],
+        "n_layers": [
+          1,
+          1
+        ],
+        "dilations": [
+          1,
+          1
+        ]
+      },
+      "decoder": {
+        "_target_": "physicsnemo.models.dlwp_healpix.layers.UNetDecoder",
+        "conv_block": {
+          "_target_": "physicsnemo.models.dlwp_healpix.layers.ConvNeXtBlock",
+          "activation": {
+            "_target_": "physicsnemo.nn.CappedGELU",
+            "cap_value": 10
+          },
+          "kernel_size": 3,
+          "dilation": 1,
+          "upscale_factor": 2
+        },
+        "up_sampling_block": {
+          "_target_": "physicsnemo.models.dlwp_healpix.layers.TransposedConvUpsample",
+          "upsampling": 2,
+          "activation": {
+            "_target_": "physicsnemo.nn.CappedGELU",
+            "cap_value": 10
+          }
+        },
+        "output_layer": {
+          "_target_": "physicsnemo.models.dlwp_healpix.layers.BasicConvBlock",
+          "kernel_size": 1,
+          "n_layers": 1
+        },
+        "_recursive_": false,
+        "n_channels": [
+          8,
+          4
+        ],
+        "n_layers": [
+          1,
+          1
+        ],
+        "dilations": [
+          1,
+          1
+        ],
+        "recurrent_block": {
+          "_target_": "physicsnemo.models.dlwp_healpix.layers.ConvGRUBlock",
+          "kernel_size": 3
+        }
+      },
+      "seed": 1504,
+      "resetSteps": [
+        0,
+        2
+      ],
+      "recurrentCalls": {
+        "decoder.decoder.0.recurrent": 6,
+        "decoder.decoder.1.recurrent": 6
+      },
+      "parameterTensors": 42,
+      "stateSHA256": "9e5b947ab62c21d7bbf12fb799d5ecd0cc363179960e59a709ac027daf4dbb03",
+      "inputSHA256": "65757d54cd34e67e47be250d281e2a1780b219a84517607e454f67be36ee7012",
+      "referenceSHA256": "9f1375e847f56f883350a47ade0b14cdd989aa4163fd14bf1071055c0510464c",
+      "hiddenSHA256": "288159db91fd3b0c2b5847a84302895aeec6f5152a2c27f3503e5e779633072d"
+    },
+    {
+      "name": "continuous",
+      "config": {
+        "input_channels": 2,
+        "output_channels": 2,
+        "n_constants": 1,
+        "decoder_input_channels": 0,
+        "input_time_dim": 1,
+        "output_time_dim": 4,
+        "presteps": 2,
+        "delta_time": "6h",
+        "reset_cycle": "48h"
+      },
+      "encoder": {
+        "_target_": "physicsnemo.models.dlwp_healpix.layers.UNetEncoder",
+        "conv_block": {
+          "_target_": "physicsnemo.models.dlwp_healpix.layers.ConvNeXtBlock",
+          "activation": {
+            "_target_": "physicsnemo.nn.CappedGELU",
+            "cap_value": 10
+          },
+          "kernel_size": 3,
+          "dilation": 1,
+          "upscale_factor": 2
+        },
+        "down_sampling_block": {
+          "_target_": "physicsnemo.nn.HEALPixAvgPool",
+          "pooling": 2
+        },
+        "_recursive_": false,
+        "n_channels": [
+          4,
+          8
+        ],
+        "n_layers": [
+          1,
+          1
+        ],
+        "dilations": [
+          1,
+          1
+        ]
+      },
+      "decoder": {
+        "_target_": "physicsnemo.models.dlwp_healpix.layers.UNetDecoder",
+        "conv_block": {
+          "_target_": "physicsnemo.models.dlwp_healpix.layers.ConvNeXtBlock",
+          "activation": {
+            "_target_": "physicsnemo.nn.CappedGELU",
+            "cap_value": 10
+          },
+          "kernel_size": 3,
+          "dilation": 1,
+          "upscale_factor": 2
+        },
+        "up_sampling_block": {
+          "_target_": "physicsnemo.models.dlwp_healpix.layers.TransposedConvUpsample",
+          "upsampling": 2,
+          "activation": {
+            "_target_": "physicsnemo.nn.CappedGELU",
+            "cap_value": 10
+          }
+        },
+        "output_layer": {
+          "_target_": "physicsnemo.models.dlwp_healpix.layers.BasicConvBlock",
+          "kernel_size": 1,
+          "n_layers": 1
+        },
+        "_recursive_": false,
+        "n_channels": [
+          8,
+          4
+        ],
+        "n_layers": [
+          1,
+          1
+        ],
+        "dilations": [
+          1,
+          1
+        ],
+        "recurrent_block": {
+          "_target_": "physicsnemo.models.dlwp_healpix.layers.ConvGRUBlock",
+          "kernel_size": 1
+        }
+      },
+      "seed": 1505,
+      "resetSteps": [
+        0
+      ],
+      "recurrentCalls": {
+        "decoder.decoder.0.recurrent": 6,
+        "decoder.decoder.1.recurrent": 6
+      },
+      "parameterTensors": 44,
+      "stateSHA256": "00e9fcb81b9bf39340b775954505f1f11998c1489d9f81ef28355b51fdc47446",
+      "inputSHA256": "057188ecef0139cc44469edc0c0c3b7a640a156187cbbe2daa6ac230a955b05a",
+      "referenceSHA256": "6edaf606d922e437e9d1b5e479ee913a2e1a5faf7ee1c4e0b39d8e4267263745",
+      "hiddenSHA256": "ed654cb9cbfe32f5d0ac31fb28e048c1b8e8d6c90c243b6f6cee12fd372e2926"
+    }
+  ]
+}

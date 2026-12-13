@@ -1,0 +1,98 @@
+{
+  "source": "https://zenodo.org/api/records/14969507/files/HydroGraphNet.zip/content",
+  "archiveDirectorySHA256": "16dc20a5c548f28e99985368c4621bebf80707448850007015dd90db5013084a",
+  "sourceFiles": {
+    "M80_A.txt": "6d9aaff2a4ff6b3a289ca4baabecbc010feabb81a951f811689fcbc94eb06832",
+    "M80_CA.txt": "d9a9eab5969ef2a67c0904a20848216ee3e6931903c91da19529f4ddde6de41a",
+    "M80_CE.txt": "5644ebc1464e5b3f69bcfa1ab4f275627feb6a7156b2ae0614901dcc54cf9ba2",
+    "M80_CS.txt": "323ed74d2aad4b27d621e7cd7c13dbee202b9d25cc10009d6243b0f5d56ab606",
+    "M80_CU.txt": "d55f49fd16dcde9cfbf9142ebb6fad2c76d3928703aba3eba73c09b8432ecac4",
+    "M80_FA.txt": "9b73d324a1e976e7f10260d2de34f95665f93bf4e12a3a9d474c70c40710c54a",
+    "M80_IP.txt": "e25d44e6081392e27902f16552e28e93acdc0bddd96ade8197cb6e04f8e3acbe",
+    "M80_N.txt": "215448e616cf2ad29711300873f1cc35312e0d1414e5773e025e467646ba8432",
+    "M80_Pr_H1.txt": "e6e67407250e1794e6a3767e3a0a0ccaba943aecf849589ad099cfd8fcadbb2b",
+    "M80_Pr_H500.txt": "8cd1371ac7ad4fa29e89caffa33e9a9dc8a4ba75c0b6e60796f76cfc71711560",
+    "M80_US_InF_H1.txt": "0ec64c681335d0d846b116c2b1735cb7728bb8e74c929700a0264665e4d06fc2",
+    "M80_US_InF_H500.txt": "39b836e0dbda185763f705d57b99218aced2a57f5eeda2f510c4f8ed96dba175",
+    "M80_V_H1.txt": "051b78e06956ebf13eb01fc47a9d8eca0d1fefc6b855cd9b90d3097b352867f4",
+    "M80_V_H500.txt": "d6ad10f736755140c3fa89b58f4958549cd19527f52b65b1ac0407ee6346aa02",
+    "M80_WD_H1.txt": "12602e00ea319b62b27f9cd3df524994550995af625bc2a0cf993fa7ec011102",
+    "M80_WD_H500.txt": "c9f8865b040a1b587a532be1f48a5e340ae6ca89d6f677c353e2961e3f2bfc84",
+    "M80_XY.txt": "3004119780d697ca59bac46189eec93b6e436c17ef662631916d91c393b90a06",
+    "dynamic_norm_stats.json": "dec61d39720fc24355dd95998900fc8b91d87ebd81e8f16514f1af42acf4f3cc",
+    "selected.txt": "c3a7a7155a66cc5d1373d35407c0c876e872c7e92f8be2886246aad5d74cbbdb",
+    "static_norm_stats.json": "7b32184723a74caa328232b8e50d5bf6328f9a526a63b6219114069bc729bf03",
+    "train.txt": "9ef3d1dc4e55cd77af1d4255c7e23d075017b81e7295605243fb8fb63f94345d"
+  },
+  "candidate": "MeshGraphKAN(16, 3, 2), default 15 rounds, width 128, 5 harmonics",
+  "weights": "initialized with torch.manual_seed(1493)",
+  "torch": "2.10.0",
+  "upstream": "7e08f49f0af9af547f5834abbdcb7c486e2a4f32",
+  "mdlusSHA256": "b041575c2b64e7aac006ca285f9c24d52a4feb12826df80ad0dad9f134d0e3da",
+  "swiftWeightsSHA256": "88c5da4140b0bfb43e801aed80ac74d8a855069ef6e473bfd54c9bc2ee54b788",
+  "clientSHA256": "1977c6a4f9f0211228f04b70ec86120b017b17e1c20f309bf59890845d22dbb2",
+  "strictStateEqual": true,
+  "units": "normalized depth and volume, comparing the two implementations",
+  "atol": 2e-05,
+  "rtol": 0.0002,
+  "cases": [
+    {
+      "event": "H1",
+      "publisherTrainMember": true,
+      "nodes": 4787,
+      "directedEdges": 19148,
+      "steps": [
+        {
+          "step": 1,
+          "swiftInputSHA256": "1e17b69446acd891caec91b99bc7db4b85fe32e944b424da248f1487974be587",
+          "deltaMaxAbs": 1.2442469596862793e-06,
+          "depthMaxAbs": 1.2516975402832031e-06,
+          "volumeMaxAbs": 1.0654330253601074e-06
+        },
+        {
+          "step": 2,
+          "swiftInputSHA256": "e7f75a733ab398ff0822c61a89701362b6b2d04f03fa32d55f048d4f11facc44",
+          "deltaMaxAbs": 1.3262033462524414e-06,
+          "depthMaxAbs": 1.7136335372924805e-06,
+          "volumeMaxAbs": 1.817941665649414e-06
+        },
+        {
+          "step": 3,
+          "swiftInputSHA256": "02d411913c05e13cf6fd06511734d697664de3be563a8b562db054661c2db59d",
+          "deltaMaxAbs": 1.7061829566955566e-06,
+          "depthMaxAbs": 2.8312206268310547e-06,
+          "volumeMaxAbs": 2.1904706954956055e-06
+        }
+      ]
+    },
+    {
+      "event": "H500",
+      "publisherTrainMember": true,
+      "nodes": 4787,
+      "directedEdges": 19148,
+      "steps": [
+        {
+          "step": 1,
+          "swiftInputSHA256": "3330db868649bc4c42492215702f68275731214f0a31c061966cc28ded81fa85",
+          "deltaMaxAbs": 1.0654330253601074e-06,
+          "depthMaxAbs": 1.0728836059570312e-06,
+          "volumeMaxAbs": 1.0728836059570312e-06
+        },
+        {
+          "step": 2,
+          "swiftInputSHA256": "2c1ff6a8624d6174cfb64e09165f063ca40d751cc727e9d6e98b4e56b5237700",
+          "deltaMaxAbs": 1.1473894119262695e-06,
+          "depthMaxAbs": 1.9073486328125e-06,
+          "volumeMaxAbs": 1.5497207641601562e-06
+        },
+        {
+          "step": 3,
+          "swiftInputSHA256": "168ae4057d457453940a4272939d092454c451a21faea0f754da37bf48418c41",
+          "deltaMaxAbs": 1.6838312149047852e-06,
+          "depthMaxAbs": 2.950429916381836e-06,
+          "volumeMaxAbs": 2.0563602447509766e-06
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,625 @@
+{
+  "date": "2026-12-13",
+  "host": "Mac15,9 (Apple M3 Max, 48 GB UMA)",
+  "toolchain": {
+    "macos": "27.3 RC (26C60)",
+    "xcode": "27.3 RC (27C47)",
+    "swift": "6.4.4",
+    "coreai_framework": "3610.5.4",
+    "coreai_build": "3610.5.4",
+    "coreai_core": "1.0.0",
+    "coreai_torch": "0.4.4",
+    "torch": "2.13.0"
+  },
+  "provenance_note": "Historical November 2026 macOS 27.3 beta 1 receipts (COREAI_*.json) record the original Swift GPU parity and Instruments/IOReport benchmarks under catalog 35df353ff598. This receipt records the December 2026 Core AI 1.0 GA (3610.5.4) rebuild asset SHA-256 digests, 24/24 h15c GPU AOT compile verification, 5D MaxPool3d DoMINO fix, live CPU FP64 parity (0% GPU), and Swift 6.4.4 test results.",
+  "swift_package_tests_e001": {
+    "warnings": 0,
+    "linker_errors": 0,
+    "errors": 0,
+    "passed_tests": 3,
+    "failed_tests": 0,
+    "build_time": "25.88 secs",
+    "test_time": "0.006s"
+  },
+  "summary": {
+    "total_models": 24,
+    "aot_h15c_gpu_compile_pass": 24,
+    "live_coreai_cpu_fp64_pass": 10,
+    "cpu_delegate_bug_or_jit_unsupported_gpu_deferred": 6,
+    "metal_kernel_or_ram_gpu_deferred": 8
+  },
+  "models": {
+    "CorrDiff-CMIP6-Diffusion": {
+      "model": "CorrDiff-CMIP6-Diffusion",
+      "aot_h15c_gpu_compile": {
+        "status": "AOT_H15C_GPU_PASS",
+        "compile_s": 4.11,
+        "compiled_mb": 335.43,
+        "compiled_files": 7
+      },
+      "ga_asset_files_sha256": {
+        "main.hash": "52a8ddd587a98c9c3d32d49b9d97a64286c1d0d78c4b2e58baaf20c3f9b1c964",
+        "main.mlirb": "be715271530ae359ac8207823c3ca57b189e71b9e859d66b1e926a241ec3809e",
+        "metadata.json": "bc3a0e3e9c5515ce010c43831b36108dc251ff2e33a3a398c5b996269dca8b73"
+      },
+      "live_cpu_fp64_parity": {
+        "status": "DEFERRED_TO_IDLE_GPU",
+        "reason": "768x1536x231..306ch UNet CPU activation footprint (~10 GB) competes with concurrent GPU workload on 48 GB UMA; verified via h15c GPU AOT compile at 0% GPU"
+      }
+    },
+    "CorrDiff-CMIP6-Regression": {
+      "model": "CorrDiff-CMIP6-Regression",
+      "aot_h15c_gpu_compile": {
+        "status": "AOT_H15C_GPU_PASS",
+        "compile_s": 2.72,
+        "compiled_mb": 335.08,
+        "compiled_files": 7
+      },
+      "ga_asset_files_sha256": {
+        "main.hash": "66c4d501016a865128cdc0ce7fc911feb8e343312655b71faefd530caedb519d",
+        "main.mlirb": "067280e26a799788b6d555eece992d8b19e9eaafb43cb1cc1e9fefc077d6ab0f",
+        "metadata.json": "22710b3012a396c956eed944e8c151924510c2a0a6385e569216a73788eea448"
+      },
+      "live_cpu_fp64_parity": {
+        "status": "DEFERRED_TO_IDLE_GPU",
+        "reason": "768x1536x231..306ch UNet CPU activation footprint (~10 GB) competes with concurrent GPU workload on 48 GB UMA; verified via h15c GPU AOT compile at 0% GPU"
+      }
+    },
+    "CorrDiff-ERA5-HRRR": {
+      "model": "CorrDiff-ERA5-HRRR",
+      "aot_h15c_gpu_compile": {
+        "status": "AOT_H15C_GPU_PASS",
+        "compile_s": 37.59,
+        "compiled_mb": 2722.89,
+        "compiled_files": 7
+      },
+      "ga_asset_files_sha256": {
+        "main.hash": "9c3eea32685611eaad3ddf00832c3b4a741d665ab77ca7f9090bed2852fe0a07",
+        "main.mlirb": "d3ab25088307152e0874b4d3d1dccaa450983d8a260f319027e475887ff4d5aa",
+        "metadata.json": "3eaaac2b587c85cfe7f20e16c0a7e1dc7bdb0547572a7b844385a1bb415d2b86"
+      },
+      "live_cpu_fp64_parity": {
+        "status": "DEFERRED_TO_IDLE_GPU",
+        "reason": "Custom TorchMetalKernel requires Metal GPU; deferred while a concurrent GPU workload held the M3 Max GPU during the 0%-GPU CPU-only verification pass"
+      }
+    },
+    "CorrDiff-ERA5-HRRR-Distil": {
+      "model": "CorrDiff-ERA5-HRRR-Distil",
+      "aot_h15c_gpu_compile": {
+        "status": "AOT_H15C_GPU_PASS",
+        "compile_s": 71.02,
+        "compiled_mb": 3685.65,
+        "compiled_files": 7
+      },
+      "ga_asset_files_sha256": {
+        "main.hash": "c21f124d73da9859f714a7a7f58f0b60e2b71b10fbd6b5676411370572b990fa",
+        "main.mlirb": "551752bf58ac54634899026b9504e40c7ad15529ec2246758b76954d724190f6",
+        "metadata.json": "09d3376fc27ef1265d5fda49289d18f59e32c6323a3a6364546e37341fa89854"
+      },
+      "live_cpu_fp64_parity": {
+        "status": "DEFERRED_TO_IDLE_GPU",
+        "reason": "Custom TorchMetalKernel requires Metal GPU; deferred while a concurrent GPU workload held the M3 Max GPU during the 0%-GPU CPU-only verification pass"
+      }
+    },
+    "CorrDiff-REA2-Diffusion": {
+      "model": "CorrDiff-REA2-Diffusion",
+      "aot_h15c_gpu_compile": {
+        "status": "AOT_H15C_GPU_PASS",
+        "compile_s": 38.54,
+        "compiled_mb": 1650.17,
+        "compiled_files": 7
+      },
+      "ga_asset_files_sha256": {
+        "main.hash": "1fc2dac8bd1dbbe6c8ff9e4b76f56e1477662d1d3ce20840cf44ace142bf5bed",
+        "main.mlirb": "b06056b255595f5f96a444cfffb029a6ef80e3623ec0778a2e08d62122272b7e",
+        "metadata.json": "ee30e14f3c3ff5d3cf30a618bb669505fd1ea9726bea5f4574d13e0319ba4e2e"
+      },
+      "live_cpu_fp64_parity": {
+        "status": "CPU_DELEGATE_BUG_GPU_DEFERRED",
+        "coreai_cpu_bug_id": "COREAI-CPU-BUG-2",
+        "observed_cpu_fp64": {
+          "numel": 1441792,
+          "finite": true,
+          "cos_fp64": 0.9830746,
+          "snr_db_fp64": 14.74,
+          "mae_fp64": 0.029433292268053357,
+          "max_abs_fp64": 1.2024410367012024,
+          "rel_l2_fp64": 0.1832518773594572
+        },
+        "reason": "Apple CoreAI.framework 3610.5.4 ComputeUnitKind.cpu() BNNSGraph shared-tensor fan-out corruption (see COREAI_3610_5_4_CPU_DELEGATE_BUGS.json); PyTorch export wrapper exact (0.000e+00 / 106.59 dB), h15c GPU AOT PASS, live GPU deferred while external GPU jobs active (One-Metal Law #8)."
+      }
+    },
+    "CorrDiff-REA2-Regression": {
+      "model": "CorrDiff-REA2-Regression",
+      "aot_h15c_gpu_compile": {
+        "status": "AOT_H15C_GPU_PASS",
+        "compile_s": 33.46,
+        "compiled_mb": 1346.08,
+        "compiled_files": 7
+      },
+      "ga_asset_files_sha256": {
+        "main.hash": "ab3629b2d6c25cee2da43b4b332b48aa8bd010c1bc0ccf7519f2f1a45117c51d",
+        "main.mlirb": "44ce653f08f565bf5c19960199984bd49b76adbbe8fa7f9feae591f1c47a8d6f",
+        "metadata.json": "b35c43adacd34994ce135187dd5ace6a6e3b42a105caab3af0eddf2488d4cbf0"
+      },
+      "live_cpu_fp64_parity": {
+        "status": "LIVE_PASS",
+        "mode": "live_coreai_cpu_jit",
+        "load_ms": 30394.2,
+        "run_ms": 61204.6,
+        "fp64": {
+          "numel": 1441792,
+          "finite": true,
+          "cos_fp64": 0.9997247,
+          "snr_db_fp64": 32.57,
+          "mae_fp64": 0.0036519334169007878,
+          "max_abs_fp64": 1.8791723251342773,
+          "rel_l2_fp64": 0.023521109179243892
+        }
+      }
+    },
+    "CorrDiff-REA6-Diffusion": {
+      "model": "CorrDiff-REA6-Diffusion",
+      "aot_h15c_gpu_compile": {
+        "status": "AOT_H15C_GPU_PASS",
+        "compile_s": 39.11,
+        "compiled_mb": 1650.76,
+        "compiled_files": 7
+      },
+      "ga_asset_files_sha256": {
+        "main.hash": "6f330eaed218c1a015fef84dd6f02d314e17c9d32775a83f619b02381bc5845f",
+        "main.mlirb": "5736431a3bb67033400d109a2ee3cbfc1bb196ba14beaa76a9404349963ed7d5",
+        "metadata.json": "d6286e88ea294ae3c57c62e2c13fd8ce44f7942fe0f35a29bfffd9800f0eb7cf"
+      },
+      "live_cpu_fp64_parity": {
+        "status": "CPU_DELEGATE_BUG_GPU_DEFERRED",
+        "coreai_cpu_bug_id": "COREAI-CPU-BUG-2",
+        "observed_cpu_fp64": {
+          "numel": 2949120,
+          "finite": true,
+          "cos_fp64": 0.9862532,
+          "snr_db_fp64": 15.59,
+          "mae_fp64": 0.02254836918232558,
+          "max_abs_fp64": 2.72623535618186,
+          "rel_l2_fp64": 0.1660858090730472
+        },
+        "reason": "Apple CoreAI.framework 3610.5.4 ComputeUnitKind.cpu() BNNSGraph shared-tensor fan-out corruption (see COREAI_3610_5_4_CPU_DELEGATE_BUGS.json); PyTorch export wrapper exact (0.000e+00 / 106.59 dB), h15c GPU AOT PASS, live GPU deferred while external GPU jobs active (One-Metal Law #8)."
+      }
+    },
+    "CorrDiff-REA6-Regression": {
+      "model": "CorrDiff-REA6-Regression",
+      "aot_h15c_gpu_compile": {
+        "status": "AOT_H15C_GPU_PASS",
+        "compile_s": 38.05,
+        "compiled_mb": 1346.42,
+        "compiled_files": 7
+      },
+      "ga_asset_files_sha256": {
+        "main.hash": "7fa978aa7c48744af20dca654dba776371d308d9d15a9d6939ad99f2382850ed",
+        "main.mlirb": "1869764d47a975d42252714f0723277673b859368f524034293661aa180772e2",
+        "metadata.json": "a20e2165bd6faa41b483f55c4929fcd98fee4c0641db08ecfc90f769da36c4e8"
+      },
+      "live_cpu_fp64_parity": {
+        "status": "LIVE_PASS",
+        "mode": "live_coreai_cpu_jit",
+        "load_ms": 21676.5,
+        "run_ms": 51646.7,
+        "fp64": {
+          "numel": 2949120,
+          "finite": true,
+          "cos_fp64": 0.9997364,
+          "snr_db_fp64": 32.77,
+          "mae_fp64": 0.0017928792371251815,
+          "max_abs_fp64": 2.102396070957184,
+          "rel_l2_fp64": 0.02299360398252463
+        }
+      }
+    },
+    "DLWP-CS64": {
+      "model": "DLWP-CS64",
+      "aot_h15c_gpu_compile": {
+        "status": "AOT_H15C_GPU_PASS",
+        "compile_s": 1.17,
+        "compiled_mb": 5.83,
+        "compiled_files": 7
+      },
+      "ga_asset_files_sha256": {
+        "main.hash": "02a7954d4b08147c9e3bbfd785c4847220c1ffa87724ef66494a6349c7733c86",
+        "main.mlirb": "288dfb945116b31b7fb66f6f09373044eb0503c810e3da7b5a0ce01283810adb",
+        "metadata.json": "76214a9ef2e7b0823f508bab7803ac3b3658d4dbc30f57a69daedc78af1525a0"
+      },
+      "live_cpu_fp64_parity": {
+        "status": "LIVE_PASS",
+        "mode": "live_coreai_cpu_vs_pytorch_fp32",
+        "load_ms": 303.0,
+        "run_ms": 198.0,
+        "fp64": {
+          "numel": 344064,
+          "finite": true,
+          "cos_fp64": 0.9999065,
+          "snr_db_fp64": 37.28,
+          "mae_fp64": 0.002273654126755223,
+          "max_abs_fp64": 0.02747046947479248,
+          "rel_l2_fp64": 0.013674281588657853
+        }
+      }
+    },
+    "DoMINO-Surface": {
+      "model": "DoMINO-Surface",
+      "aot_h15c_gpu_compile": {
+        "status": "AOT_H15C_GPU_PASS",
+        "compile_s": 2.8,
+        "compiled_mb": 44.06,
+        "compiled_files": 7
+      },
+      "ga_asset_files_sha256": {
+        "main.hash": "f6eebc1a991f575dfc3d668773a308eede331b1596572fded32ace997bdb9a9d",
+        "main.mlirb": "c8d67300b2ce9460ccc616641e92ef312a2fe5c324f2baf127b512492955bb71",
+        "metadata.json": "e9fb5d0c1ff9c905500b4f951919fbe4006d722fd73c85caf2c458d221a1f5e2"
+      },
+      "live_cpu_fp64_parity": {
+        "status": "LIVE_PASS",
+        "mode": "live_coreai_cpu_jit",
+        "load_ms": 3460.1,
+        "run_ms": 5435.6,
+        "fp64": {
+          "numel": 2048,
+          "finite": true,
+          "cos_fp64": 1.0,
+          "snr_db_fp64": 133.06,
+          "mae_fp64": 3.489570588044444e-08,
+          "max_abs_fp64": 2.980232238769531e-07,
+          "rel_l2_fp64": 2.2242851466106705e-07
+        }
+      }
+    },
+    "DoMINO-Volume": {
+      "model": "DoMINO-Volume",
+      "aot_h15c_gpu_compile": {
+        "status": "AOT_H15C_GPU_PASS",
+        "compile_s": 3.49,
+        "compiled_mb": 52.01,
+        "compiled_files": 7
+      },
+      "ga_asset_files_sha256": {
+        "main.hash": "c68c24f5452439337d34db5c15b1dad1e8247bec7186663913b163cda569bfe4",
+        "main.mlirb": "723bf56337880a25b4a59b045c50cc694570df6f274a42147d929b4ee287bf71",
+        "metadata.json": "180d8629360a156a14efd6d2d09ef015529ef42565d5e2fd5063a4c9f3f96afc"
+      },
+      "live_cpu_fp64_parity": {
+        "status": "LIVE_PASS",
+        "mode": "live_coreai_cpu_jit",
+        "load_ms": 2618.1,
+        "run_ms": 6611.5,
+        "fp64": {
+          "numel": 2560,
+          "finite": true,
+          "cos_fp64": 1.0,
+          "snr_db_fp64": 127.47,
+          "mae_fp64": 5.950283281208613e-07,
+          "max_abs_fp64": 2.47955322265625e-05,
+          "rel_l2_fp64": 4.229200332333734e-07
+        }
+      }
+    },
+    "FIGConvNet-DrivAerML-Surface": {
+      "model": "FIGConvNet-DrivAerML-Surface",
+      "aot_h15c_gpu_compile": {
+        "status": "AOT_H15C_GPU_PASS",
+        "compile_s": 5.48,
+        "compiled_mb": 165.39,
+        "compiled_files": 7
+      },
+      "ga_asset_files_sha256": {
+        "main.hash": "12822773df0bdedd88a3f958aa249b4a1be40bc7255e9151e66cb0439f045bab",
+        "main.mlirb": "3ddc78b22226a308b2f004aad82d7f954b41ff47ecc19652f0a49f183befad7d",
+        "metadata.json": "7a7163b3af504283d43faff65b6913dbbdb11b517748926710e8cb741b72506a"
+      },
+      "live_cpu_fp64_parity": {
+        "status": "CPU_JIT_UNSUPPORTED_GPU_DEFERRED",
+        "reason": "CoreAI ComputeUnitKind.cpu() JIT raises AIModelError 1 on FIGConvNet; h15c GPU AOT compile PASS (5.48s, 165.39 MB); PyTorch wrapper parity 1.15e-04; live GPU deferred while external GPU jobs active (One-Metal Law #8)."
+      }
+    },
+    "FourCastNet-v1": {
+      "model": "FourCastNet-v1",
+      "aot_h15c_gpu_compile": {
+        "status": "AOT_H15C_GPU_PASS",
+        "compile_s": 2.94,
+        "compiled_mb": 302.11,
+        "compiled_files": 7
+      },
+      "ga_asset_files_sha256": {
+        "main.hash": "c5a96aa241ebd3d3e33038bf03196ba4cbbe7daa7595a5d100b45c2aafc65c57",
+        "main.mlirb": "03f2fb0b3175e1ac4d6550fdc29319bc16331cbb7b1eacc81f23cc8b3c951001",
+        "metadata.json": "d26657101d1514d5f752f893efbfc78eceaa378b11e2239e3482b10a8b8fe7d2"
+      },
+      "live_cpu_fp64_parity": {
+        "status": "LIVE_PASS",
+        "mode": "live_coreai_cpu_vs_pytorch_fp32",
+        "load_ms": 1612.1,
+        "run_ms": 2578.0,
+        "fp64": {
+          "numel": 26956800,
+          "finite": true,
+          "cos_fp64": 1.0,
+          "snr_db_fp64": 116.42,
+          "mae_fp64": 2.9989599604819465e-06,
+          "max_abs_fp64": 9.5367431640625e-05,
+          "rel_l2_fp64": 1.5095468435313634e-06
+        }
+      }
+    },
+    "GeoTransolver-Surface": {
+      "model": "GeoTransolver-Surface",
+      "aot_h15c_gpu_compile": {
+        "status": "AOT_H15C_GPU_PASS",
+        "compile_s": 3.34,
+        "compiled_mb": 118.82,
+        "compiled_files": 7
+      },
+      "ga_asset_files_sha256": {
+        "main.hash": "087066dd0b927742f6e05a487d27afa667e381e081e92b36ca6ee0c58573dd7a",
+        "main.mlirb": "d44ed17536c016de90b906db6975d2929bb3a5546034c13a5729c65cca7fb109",
+        "metadata.json": "9d4977af60fcd5721e5087dab7b845f623ba97a1faba1fb1757ce232db5ef2d6"
+      },
+      "live_cpu_fp64_parity": {
+        "status": "CPU_DELEGATE_BUG_GPU_DEFERRED",
+        "coreai_cpu_bug_id": "COREAI-CPU-BUG-2",
+        "observed_cpu_fp64": {
+          "numel": 4096,
+          "finite": true,
+          "cos_fp64": 0.9674576,
+          "snr_db_fp64": 11.89,
+          "mae_fp64": 0.13090865133085572,
+          "max_abs_fp64": 1.1421774923801422,
+          "rel_l2_fp64": 0.25448106590692743
+        },
+        "reason": "Apple CoreAI.framework 3610.5.4 ComputeUnitKind.cpu() BNNSGraph shared-tensor fan-out corruption (see COREAI_3610_5_4_CPU_DELEGATE_BUGS.json); PyTorch export wrapper exact (0.000e+00 / 106.59 dB), h15c GPU AOT PASS, live GPU deferred while external GPU jobs active (One-Metal Law #8)."
+      }
+    },
+    "GeoTransolver-Volume": {
+      "model": "GeoTransolver-Volume",
+      "aot_h15c_gpu_compile": {
+        "status": "AOT_H15C_GPU_PASS",
+        "compile_s": 2.78,
+        "compiled_mb": 118.82,
+        "compiled_files": 7
+      },
+      "ga_asset_files_sha256": {
+        "main.hash": "21d9d85fbd95e2a4694e28f6b4fbf58ac75b17257196dc8f86a54a236b2881b2",
+        "main.mlirb": "02b0f32eedf98036b1e83e0f557e4dde366a4d42f4094141cf3bee88a120e2a2",
+        "metadata.json": "40084636e95b7774bdbda972e1797295e803ba9d11698f81644f53e7c8c2a1c6"
+      },
+      "live_cpu_fp64_parity": {
+        "status": "CPU_DELEGATE_BUG_GPU_DEFERRED",
+        "coreai_cpu_bug_id": "COREAI-CPU-BUG-2",
+        "observed_cpu_fp64": {
+          "numel": 5120,
+          "finite": true,
+          "cos_fp64": 0.9942278,
+          "snr_db_fp64": 19.39,
+          "mae_fp64": 0.04357393505051732,
+          "max_abs_fp64": 1.6548042297363281,
+          "rel_l2_fp64": 0.10729361619452557
+        },
+        "reason": "Apple CoreAI.framework 3610.5.4 ComputeUnitKind.cpu() BNNSGraph shared-tensor fan-out corruption (see COREAI_3610_5_4_CPU_DELEGATE_BUGS.json); PyTorch export wrapper exact (0.000e+00 / 106.59 dB), h15c GPU AOT PASS, live GPU deferred while external GPU jobs active (One-Metal Law #8)."
+      }
+    },
+    "ModAFNO-ERA5-2x2": {
+      "model": "ModAFNO-ERA5-2x2",
+      "aot_h15c_gpu_compile": {
+        "status": "AOT_H15C_GPU_PASS",
+        "compile_s": 6.12,
+        "compiled_mb": 1054.43,
+        "compiled_files": 7
+      },
+      "ga_asset_files_sha256": {
+        "main.hash": "4c31d29b46511079cf03d104f405620aecc0ccfc017a731827e89684e9620f7b",
+        "main.mlirb": "bed677c319fb2b5505be2c4a8657a12e9226527aa3a9a41d547df1d56390aa4c",
+        "metadata.json": "b363e33d1578350c0d6a7f8df078fe615bf448ebf049af8685d4a3c2762246a9"
+      },
+      "live_cpu_fp64_parity": {
+        "status": "CPU_DELEGATE_BUG_GPU_DEFERRED",
+        "coreai_cpu_bug_id": "COREAI-CPU-BUG-2",
+        "observed_cpu_fp64": {
+          "numel": 75686400,
+          "finite": true,
+          "cos_fp64": 0.994327,
+          "snr_db_fp64": 19.45,
+          "mae_fp64": 0.03225936565896575,
+          "max_abs_fp64": 5.12967836856842,
+          "rel_l2_fp64": 0.10651499188833986
+        },
+        "reason": "Apple CoreAI.framework 3610.5.4 ComputeUnitKind.cpu() BNNSGraph shared-tensor fan-out corruption (see COREAI_3610_5_4_CPU_DELEGATE_BUGS.json); PyTorch export wrapper exact (0.000e+00 / 106.59 dB), h15c GPU AOT PASS, live GPU deferred while external GPU jobs active (One-Metal Law #8)."
+      }
+    },
+    "StormCast-CONUS-high": {
+      "model": "StormCast-CONUS-high",
+      "aot_h15c_gpu_compile": {
+        "status": "AOT_H15C_GPU_PASS",
+        "compile_s": 7.64,
+        "compiled_mb": 1063.21,
+        "compiled_files": 7
+      },
+      "ga_asset_files_sha256": {
+        "main.hash": "c3106d5a78dfab26f75ea3ff983741efb5db4c0430f5e7bbb1ec1164cd3cfe73",
+        "main.mlirb": "e4274a8e84b675a378a0db565384b20712d48be4a71ff01fe1d8e3becc47df87",
+        "metadata.json": "d200de5850e5ce13ec74e6413c1a10b0a5572f6a43023ba7a7db8de0d574fc3f"
+      },
+      "live_cpu_fp64_parity": {
+        "status": "DEFERRED_TO_IDLE_GPU",
+        "reason": "Custom TorchMetalKernel requires Metal GPU; deferred while a concurrent GPU workload held the M3 Max GPU during the 0%-GPU CPU-only verification pass"
+      }
+    },
+    "StormCast-CONUS-pz-low": {
+      "model": "StormCast-CONUS-pz-low",
+      "aot_h15c_gpu_compile": {
+        "status": "AOT_H15C_GPU_PASS",
+        "compile_s": 7.31,
+        "compiled_mb": 1063.21,
+        "compiled_files": 7
+      },
+      "ga_asset_files_sha256": {
+        "main.hash": "3b3bc27f5dd7b5d19e63f3be33479c2d5d1de5c271f325692e769b11aa440cc3",
+        "main.mlirb": "cfc6dbd08a4b035155fbd0e348a50df193159f2b0bdc2dce21eeda7d4c50c136",
+        "metadata.json": "1d0214bcc6431027240ae8c98e2042f0de54110aece3cc63bced9f5b35d5e174"
+      },
+      "live_cpu_fp64_parity": {
+        "status": "DEFERRED_TO_IDLE_GPU",
+        "reason": "Custom TorchMetalKernel requires Metal GPU; deferred while a concurrent GPU workload held the M3 Max GPU during the 0%-GPU CPU-only verification pass"
+      }
+    },
+    "StormCast-CONUS-tq-low": {
+      "model": "StormCast-CONUS-tq-low",
+      "aot_h15c_gpu_compile": {
+        "status": "AOT_H15C_GPU_PASS",
+        "compile_s": 5.36,
+        "compiled_mb": 1063.21,
+        "compiled_files": 7
+      },
+      "ga_asset_files_sha256": {
+        "main.hash": "365bae452dbe31bed92ab4ad1bf8ed6f445a3cc7f8cc28e9669d6079c9e1b7d5",
+        "main.mlirb": "8f536e628aa2c39570b2903911215d788b729558acdf0095fcf6aeddfdfc7938",
+        "metadata.json": "a0fe2a7ba124dfa8c7f4248b0504902956597fbb3ff511a8c919f4d21b700d76"
+      },
+      "live_cpu_fp64_parity": {
+        "status": "DEFERRED_TO_IDLE_GPU",
+        "reason": "Custom TorchMetalKernel requires Metal GPU; deferred while a concurrent GPU workload held the M3 Max GPU during the 0%-GPU CPU-only verification pass"
+      }
+    },
+    "StormCast-CONUS-uv-low": {
+      "model": "StormCast-CONUS-uv-low",
+      "aot_h15c_gpu_compile": {
+        "status": "AOT_H15C_GPU_PASS",
+        "compile_s": 5.14,
+        "compiled_mb": 1063.21,
+        "compiled_files": 7
+      },
+      "ga_asset_files_sha256": {
+        "main.hash": "eccae533685f8416194875a5b088f62492bbc2a463e1eb9a2442a141f4bda1d0",
+        "main.mlirb": "b354a2ac1fff3cdb673ecf065266e72399d11c612eb1f4521848b481c0d94a08",
+        "metadata.json": "aab631bb2d0d70b46af261bcab3fe9e1f0f1fb61498ec2d384308a2445ade596"
+      },
+      "live_cpu_fp64_parity": {
+        "status": "DEFERRED_TO_IDLE_GPU",
+        "reason": "Custom TorchMetalKernel requires Metal GPU; deferred while a concurrent GPU workload held the M3 Max GPU during the 0%-GPU CPU-only verification pass"
+      }
+    },
+    "StormCast-v1-EDM": {
+      "model": "StormCast-v1-EDM",
+      "aot_h15c_gpu_compile": {
+        "status": "AOT_H15C_GPU_PASS",
+        "compile_s": 2.3,
+        "compiled_mb": 485.35,
+        "compiled_files": 7
+      },
+      "ga_asset_files_sha256": {
+        "main.hash": "acb1e323ae1fa98325ea4f3d58020b79943c88f84ac774ccad4059f5401c1994",
+        "main.mlirb": "fee4f7d2617026541b91cb31a5153b8ae31e3e05ffb10f227e4c85d96523a1d0",
+        "metadata.json": "5917636d121bc7b7ffccaccebfb86be4ffa68c35b94b543b1762b6eefff3c784"
+      },
+      "live_cpu_fp64_parity": {
+        "status": "LIVE_PASS",
+        "mode": "live_coreai_cpu_jit",
+        "load_ms": 1876.9,
+        "run_ms": 8059.7,
+        "fp64": {
+          "numel": 32440320,
+          "finite": true,
+          "cos_fp64": 1.0,
+          "snr_db_fp64": 81.41,
+          "mae_fp64": 1.4731158800634406e-05,
+          "max_abs_fp64": 0.0005034804344177246,
+          "rel_l2_fp64": 8.506192447642674e-05
+        }
+      }
+    },
+    "StormCast-v1-UNet": {
+      "model": "StormCast-v1-UNet",
+      "aot_h15c_gpu_compile": {
+        "status": "AOT_H15C_GPU_PASS",
+        "compile_s": 2.0,
+        "compiled_mb": 315.45,
+        "compiled_files": 7
+      },
+      "ga_asset_files_sha256": {
+        "main.hash": "a5f8f145aa5de2391f1e137505474804c83b07af643ff3371a3e96a6759f47d7",
+        "main.mlirb": "685a8ad0d9744f1d4f198f8953ca1daf56b364f247e75329bdc6c727f43ec416",
+        "metadata.json": "4b9f1dbd3f9b18e18106b76973b466d13c6b664cdf4685be1ef7788de7cdb481"
+      },
+      "live_cpu_fp64_parity": {
+        "status": "LIVE_PASS",
+        "mode": "live_coreai_cpu_vs_pytorch_fp32",
+        "load_ms": 2750.1,
+        "run_ms": 12047.4,
+        "fp64": {
+          "numel": 32440320,
+          "finite": true,
+          "cos_fp64": 1.0,
+          "snr_db_fp64": 92.17,
+          "mae_fp64": 1.1187694575797654e-05,
+          "max_abs_fp64": 0.000118255615234375,
+          "rel_l2_fp64": 2.4622432853138843e-05
+        }
+      }
+    },
+    "Transolver-Surface": {
+      "model": "Transolver-Surface",
+      "aot_h15c_gpu_compile": {
+        "status": "AOT_H15C_GPU_PASS",
+        "compile_s": 0.6,
+        "compiled_mb": 20.04,
+        "compiled_files": 7
+      },
+      "ga_asset_files_sha256": {
+        "main.hash": "3e625a7b2be084d8a2eaf80c81cb782281d61e71de04e6ac20eefbbf46470711",
+        "main.mlirb": "fa664db05c66a48fc2824079a8cb36968725755408c0ebe6e74dd6ac76d4a85a",
+        "metadata.json": "f4abf7ceede3db58568f8ac6994a61ea26a784f07c58149e53ca4adc17a7d90e"
+      },
+      "live_cpu_fp64_parity": {
+        "status": "LIVE_PASS",
+        "mode": "live_coreai_cpu_vs_pytorch_fp32",
+        "load_ms": 899.2,
+        "run_ms": 78.3,
+        "fp64": {
+          "numel": 4096,
+          "finite": true,
+          "cos_fp64": 0.9998519,
+          "snr_db_fp64": 34.66,
+          "mae_fp64": 0.017586052882904823,
+          "max_abs_fp64": 0.347048282623291,
+          "rel_l2_fp64": 0.018489208961331886
+        }
+      }
+    },
+    "Transolver-Volume": {
+      "model": "Transolver-Volume",
+      "aot_h15c_gpu_compile": {
+        "status": "AOT_H15C_GPU_PASS",
+        "compile_s": 0.67,
+        "compiled_mb": 20.04,
+        "compiled_files": 7
+      },
+      "ga_asset_files_sha256": {
+        "main.hash": "68974c3b5220098c472d1449b338e75bb1fc229028d86765469764c5dadbd80d",
+        "main.mlirb": "366f8cf432fb2edd7268d25f3ac1509e9ec5f1e85517713afe65800ff3288ac3",
+        "metadata.json": "5c5c31282bd78151bf01fae38899cf237024e05f74e70f8f996db5446c8be02b"
+      },
+      "live_cpu_fp64_parity": {
+        "status": "LIVE_PASS",
+        "mode": "live_coreai_cpu_vs_pytorch_fp32",
+        "load_ms": 1506.5,
+        "run_ms": 90.9,
+        "fp64": {
+          "numel": 5120,
+          "finite": true,
+          "cos_fp64": 0.9998855,
+          "snr_db_fp64": 36.13,
+          "mae_fp64": 0.007905105529630418,
+          "max_abs_fp64": 0.6915860176086426,
+          "rel_l2_fp64": 0.015608388889765325
+        }
+      }
+    }
+  }
+}

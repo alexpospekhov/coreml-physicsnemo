@@ -1,0 +1,202 @@
+{
+  "chip": "Apple M3 Max",
+  "macos": "27.3",
+  "case": "run_197",
+  "case_sha256": "592e75283ec3e784238c4d28f22677e678278e55f7cf80f899b34cb26b81a2a5",
+  "batch": 1,
+  "points": 1024,
+  "weights_sha256": "0d18223968dc4e2dc79ddd821460b70640ea414795c4219896c2b385942f7cdb",
+  "macmon": "macmon 0.12.0",
+  "scheme": "three balanced rounds, 4 seconds after four warmups, predictions only",
+  "energy_domain": "gross system sensor from macmon sys_power; includes other host activity",
+  "aggregates": {
+    "ane": {
+      "median_ms": 37.5437500042608,
+      "system_J_per_prediction": 2.4052742299889545,
+      "max_abs_vs_reference": 0.42717278,
+      "system_W": 64.01136478947369
+    },
+    "gpu": {
+      "median_ms": 9.399083330208668,
+      "system_J_per_prediction": 0.787615992899364,
+      "max_abs_vs_reference": 0.6295681,
+      "system_W": 84.25919163157894
+    },
+    "all": {
+      "median_ms": 9.372624997922685,
+      "system_J_per_prediction": 0.8139548209116966,
+      "max_abs_vs_reference": 0.6295681,
+      "system_W": 86.79477163157895
+    }
+  },
+  "trials": [
+    {
+      "policy": "ane",
+      "predictions": 106,
+      "power_samples": 19,
+      "median_ms": 37.87454166740645,
+      "mean_ms": 37.96800825422803,
+      "mean_W": {
+        "cpu_power": 6.629240315789474,
+        "gpu_power": 0.8149302631578947,
+        "ane_power": 3.3940410526315787,
+        "sys_power": 47.79133621052632
+      },
+      "system_J_per_prediction": 1.8146104177321258,
+      "max_abs_vs_reference": 0.42717278,
+      "start_epoch": 1795040389.061415,
+      "end_epoch": 1795040393.086176
+    },
+    {
+      "policy": "gpu",
+      "predictions": 424,
+      "power_samples": 19,
+      "median_ms": 9.399083330208668,
+      "mean_ms": 9.442851807933657,
+      "mean_W": {
+        "cpu_power": 6.841507263157895,
+        "gpu_power": 31.891906684210525,
+        "ane_power": 0.0,
+        "sys_power": 83.04682278947368
+      },
+      "system_J_per_prediction": 0.7842650102118804,
+      "max_abs_vs_reference": 0.6295681,
+      "start_epoch": 1795040394.009676,
+      "end_epoch": 1795040398.013783
+    },
+    {
+      "policy": "all",
+      "predictions": 427,
+      "power_samples": 19,
+      "median_ms": 9.372624997922685,
+      "mean_ms": 9.377172131131434,
+      "mean_W": {
+        "cpu_power": 4.791663210526316,
+        "gpu_power": 32.23913305263158,
+        "ane_power": 0.00032463157894736843,
+        "sys_power": 86.79477163157895
+      },
+      "system_J_per_prediction": 0.8139548209116966,
+      "max_abs_vs_reference": 0.6295681,
+      "start_epoch": 1795040399.3219972,
+      "end_epoch": 1795040403.326371
+    },
+    {
+      "policy": "gpu",
+      "predictions": 424,
+      "power_samples": 19,
+      "median_ms": 9.409854166733567,
+      "mean_ms": 9.440782822409501,
+      "mean_W": {
+        "cpu_power": 3.9283455789473685,
+        "gpu_power": 32.513460263157896,
+        "ane_power": 0.0,
+        "sys_power": 96.762393
+      },
+      "system_J_per_prediction": 0.9135873571351908,
+      "max_abs_vs_reference": 0.6295681,
+      "start_epoch": 1795040404.151622,
+      "end_epoch": 1795040408.154841
+    },
+    {
+      "policy": "all",
+      "predictions": 420,
+      "power_samples": 19,
+      "median_ms": 9.324250000645407,
+      "mean_ms": 9.54481775770546,
+      "mean_W": {
+        "cpu_power": 5.625253684210526,
+        "gpu_power": 33.1282262631579,
+        "ane_power": 0.0,
+        "sys_power": 98.46285931578947
+      },
+      "system_J_per_prediction": 0.939901140006869,
+      "max_abs_vs_reference": 0.6295681,
+      "start_epoch": 1795040408.893409,
+      "end_epoch": 1795040412.902621
+    },
+    {
+      "policy": "ane",
+      "predictions": 107,
+      "power_samples": 19,
+      "median_ms": 37.539625001954846,
+      "mean_ms": 37.57480919032268,
+      "mean_W": {
+        "cpu_power": 2.0635889473684212,
+        "gpu_power": 0.7682268947368421,
+        "ane_power": 3.322853052631579,
+        "sys_power": 64.01136478947369
+      },
+      "system_J_per_prediction": 2.4052742299889545,
+      "max_abs_vs_reference": 0.42717278,
+      "start_epoch": 1795040413.6791291,
+      "end_epoch": 1795040417.699733
+    },
+    {
+      "policy": "all",
+      "predictions": 424,
+      "power_samples": 19,
+      "median_ms": 9.397875001013745,
+      "mean_ms": 9.437385514776803,
+      "mean_W": {
+        "cpu_power": 3.870898894736842,
+        "gpu_power": 33.05528163157895,
+        "ane_power": 0.0,
+        "sys_power": 80.55533689473684
+      },
+      "system_J_per_prediction": 0.7602865852749725,
+      "max_abs_vs_reference": 0.6295681,
+      "start_epoch": 1795040418.442038,
+      "end_epoch": 1795040422.443778
+    },
+    {
+      "policy": "ane",
+      "predictions": 107,
+      "power_samples": 20,
+      "median_ms": 37.5437500042608,
+      "mean_ms": 37.544655374038605,
+      "mean_W": {
+        "cpu_power": 2.76652305,
+        "gpu_power": 0.72529325,
+        "ane_power": 3.3241111,
+        "sys_power": 64.0718169
+      },
+      "system_J_per_prediction": 2.4056175713881824,
+      "max_abs_vs_reference": 0.42717278,
+      "start_epoch": 1795040423.135153,
+      "end_epoch": 1795040427.1525369
+    },
+    {
+      "policy": "gpu",
+      "predictions": 428,
+      "power_samples": 19,
+      "median_ms": 9.340291668195277,
+      "mean_ms": 9.346828660548276,
+      "mean_W": {
+        "cpu_power": 5.801231052631579,
+        "gpu_power": 33.36018421052631,
+        "ane_power": 0.0,
+        "sys_power": 84.25919163157894
+      },
+      "system_J_per_prediction": 0.787615992899364,
+      "max_abs_vs_reference": 0.6295681,
+      "start_epoch": 1795040427.8698878,
+      "end_epoch": 1795040431.870634
+    }
+  ],
+  "all_policy_trace": {
+    "template": "Core ML",
+    "table": "metal-gpu-intervals",
+    "process": "swift (33633)",
+    "model_labeled_compute_intervals": 3769,
+    "example": "transolver-1024_main__Op0_MpsGraphInference+:Compute Command 0   (swift (33633)) 0x4658948b",
+    "export_sha256": "7855d6100178aca948a322737196badf293ce2103ef046f99747e9d636bcc03c",
+    "scope": "Includes warmup. Metal trace confirms model GPU work. Concurrent Neural Engine model execution is unconfirmed."
+  },
+  "checkpoint_sha256": "eb98f399a050a8f8a24919335c61642e4a835bd4044f7e21abec231aa31fd82c",
+  "precision": "fp16",
+  "input_fp16_sha256": [
+    "6ec44dc3b6ebb3195caddfa4d7df32295ba99af0bdb78fa6e2372149c22ae99e",
+    "f004baaa60773d024c5036c79cb22c96222a17b213dde4ce85d746ca764c0f16"
+  ]
+}

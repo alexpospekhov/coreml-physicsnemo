@@ -1,0 +1,30 @@
+{
+  "clientSHA256": "47bb7d9f7f84ef960a940f7601c446afb71798fc182468f7b4fc64c10f57905a",
+  "torch": "2.10.0",
+  "atol": 5e-05,
+  "rtol": 0.0002,
+  "results": [
+    {
+      "case": "figconvunet-surface",
+      "architecture": "FIGConvUNet",
+      "device": "cpu",
+      "stateSHA256": "513f319e0241c44886fb3a849e7702c5c11367d63a0d31cdbf8ef01209b5d596",
+      "trainableParameters": 224,
+      "roundtripExact": true,
+      "maxOutputAbs": 3.8743019104003906e-07,
+      "maxInputGradAbs": 1.3709068298339844e-06,
+      "maxParamGradAbs": 1.4901161193847656e-06
+    },
+    {
+      "case": "figconvunet-surface",
+      "architecture": "FIGConvUNet",
+      "device": "gpu",
+      "stateSHA256": "513f319e0241c44886fb3a849e7702c5c11367d63a0d31cdbf8ef01209b5d596",
+      "trainableParameters": 224,
+      "roundtripExact": true,
+      "maxOutputAbs": 5.21540641784668e-07,
+      "maxInputGradAbs": 1.2516975402832031e-06,
+      "maxParamGradAbs": 1.430511474609375e-06
+    }
+  ]
+}

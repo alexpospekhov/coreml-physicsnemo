@@ -1,0 +1,72 @@
+{
+  "domain": "volume",
+  "checkpoint_sha256": "436804a02c1fe4cc3f70072826df933a39b0e98bc88bd4edf231eeb1d10e55d3",
+  "model": "Transolver-Volume.aimodel",
+  "asset_files": {
+    "main.hash": "4ca93dacd09a00066ec6cf045e9a8c88b27008aed91a127bb03e0a84e210879c",
+    "main.mlirb": "52a5b1da0a6d473a08427323fba16b0b6801cc5816f07841282f63c60b2583a0",
+    "metadata.json": "aec0d514fb102108482a22a2e8dba34103a7e4d4c6dfcbf52683228e63bef055"
+  },
+  "signature": [
+    {
+      "name": "main",
+      "outputs": [
+        {
+          "type": "NDArray (Float16, 1 \u00d7 1024 \u00d7 5)",
+          "name": "volume_fields"
+        }
+      ],
+      "inputs": [
+        {
+          "type": "NDArray (Float16, 1 \u00d7 1024 \u00d7 2)",
+          "name": "fx"
+        },
+        {
+          "name": "embedding",
+          "type": "NDArray (Float16, 1 \u00d7 1024 \u00d7 7)"
+        }
+      ]
+    }
+  ],
+  "swift_client_sha256": "d841e70ed6008e71882af5a02e735195669ab3e0493ed417c97f222fa57ea337",
+  "cases": [
+    {
+      "case": "run_197",
+      "case_sha256": "ae1fe0b272d4a08fbfd2c3eb7040319a75448b7ae0af589f434341a353b5b19c",
+      "output_sha256": "fa21265b893f97a65ed36556f9a9b5a1b899bffcd06542308b606f792e0c263f",
+      "mae_vs_pytorch": {
+        "velocity_x_m_s": 0.23814056229571046,
+        "velocity_y_m_s": 0.1601291282594784,
+        "velocity_z_m_s": 0.1029013262902935,
+        "pressure_Pa": 2.586566495880828,
+        "viscosity_m2_s": 1.0669806715538614e-05
+      },
+      "mae_vs_cfd": {
+        "velocity_x_m_s": 5.991593122685806,
+        "velocity_y_m_s": 2.431220200254985,
+        "velocity_z_m_s": 1.7857349435302101,
+        "pressure_Pa": 102.51004789004853,
+        "viscosity_m2_s": 0.00018129990490725219
+      }
+    },
+    {
+      "case": "run_1",
+      "case_sha256": "278bce779ab2e7103dae01473b3da440e28aaf233ac01f43a97aa7490280f813",
+      "output_sha256": "a1c1fca9721117829ddd46226213c7ad10b086102c15d232b0fddb7f26975cbb",
+      "mae_vs_pytorch": {
+        "velocity_x_m_s": 0.224400564523616,
+        "velocity_y_m_s": 0.1817281697857678,
+        "velocity_z_m_s": 0.10966547336074214,
+        "pressure_Pa": 2.561136513178122,
+        "viscosity_m2_s": 1.031569804750792e-05
+      },
+      "mae_vs_cfd": {
+        "velocity_x_m_s": 6.24698056201533,
+        "velocity_y_m_s": 2.2040433396398686,
+        "velocity_z_m_s": 1.6314808549864948,
+        "pressure_Pa": 108.16530391204695,
+        "viscosity_m2_s": 0.00017710720842883764
+      }
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "atol": 3e-05,
+  "rtol": 0.0002,
+  "checkpoint_archive_sha256": "5391bb826448871608722f4e58d476a3205bcb39582a2a42e6a6ea29c5b0f710",
+  "split": "test",
+  "record": {
+    "index": 0,
+    "offset": 0,
+    "size": 13912169,
+    "sha256": "c3c0cbab09a44cd02d9d8f43ae58bfe048530cb4ea3831371d2ba1bb032f893d"
+  },
+  "nodes": 1923,
+  "edges": 11070,
+  "max_indegree": 8,
+  "parameters": 2332419,
+  "normalization": "reconstructed from 400 training trajectories",
+  "channel_order": [
+    "velocity_x",
+    "velocity_y",
+    "pressure"
+  ],
+  "units": "simulation dataset units",
+  "dt": 0.01,
+  "stats_sha256": "fece34424e030d4f49fc07615f63d459d48a4a2543525f2fbfd4ae19832bf410",
+  "client_sha256": "9c70975dde0a2e1e066978321ae12e7b1a6edafeff0ff9b63599765e1a801954",
+  "asset_files": {
+    "main.hash": "0677359c9e490033b4d6903a0923ea9b09d7f55334ce91e37c018b701af32b46",
+    "main.mlirb": "757c8e687b8f4441035240a5dab677c606b9bc01361ee3d5c2d403f68e603059",
+    "metadata.json": "e9c42f27c6a5a9bf3e76ca4b570a275ae2e6144863fff9a3b87a4c20dbe8ccb3"
+  },
+  "cases": [
+    {
+      "frame": 0,
+      "next_frame": 1,
+      "source_adapter_max_abs": 0.0,
+      "max_abs_vs_pytorch": 1.33514404296875e-05,
+      "mae_vs_pytorch": [
+        3.395380332449349e-08,
+        1.5319615798148334e-08,
+        2.4801269660201797e-07
+      ],
+      "mae_vs_simulation": [
+        0.001999614527449012,
+        0.001328575424849987,
+        0.040339354425668716
+      ],
+      "input_sha256": {
+        "nodes.f32": "06d02cbcc959e6f37657a155810104f6cc2562eee63ebec186d81ca73f19cc3e",
+        "edges.f32": "384748634dc82c2555aa7ad73550e29d75f7ecd3fd2a279c6aec7dd112a68e40",
+        "senders.i32": "f2900682a00e76fa3ee0e319ad8c298144f232b7e4e2098542112895e2f191b2",
+        "receivers.i32": "423ab84a0450caaeccb2ea83f27e9083e21249466bec1c10a7492223d0059faa",
+        "incoming.i32": "0cf4fb3dfbbd6937a179df45d807d09b02c8499ea74bc741c6b00b36d046c482"
+      },
+      "output_sha256": "9475912efaef050b77b4d90fbc903f034882866b1ac706ca807ce3ef897449b4"
+    },
+    {
+      "frame": 149,
+      "next_frame": 150,
+      "source_adapter_max_abs": 0.0,
+      "max_abs_vs_pytorch": 1.245737075805664e-05,
+      "mae_vs_pytorch": [
+        3.83243126123034e-08,
+        1.5541196773938282e-08,
+        1.361241999120466e-07
+      ],
+      "mae_vs_simulation": [
+        0.002763379132375121,
+        0.0016085713868960738,
+        0.03423188999295235
+      ],
+      "input_sha256": {
+        "nodes.f32": "fe8c70c3bdd2558dee0768deac88042b84d53541159e6683632e3317baccd2c4",
+        "edges.f32": "384748634dc82c2555aa7ad73550e29d75f7ecd3fd2a279c6aec7dd112a68e40",
+        "senders.i32": "f2900682a00e76fa3ee0e319ad8c298144f232b7e4e2098542112895e2f191b2",
+        "receivers.i32": "423ab84a0450caaeccb2ea83f27e9083e21249466bec1c10a7492223d0059faa",
+        "incoming.i32": "0cf4fb3dfbbd6937a179df45d807d09b02c8499ea74bc741c6b00b36d046c482"
+      },
+      "output_sha256": "13a302947a8ffedfc801427e98117d6702d7cded4a5c38be7a02eb548400cf1d"
+    },
+    {
+      "frame": 299,
+      "next_frame": 300,
+      "source_adapter_max_abs": 0.0,
+      "max_abs_vs_pytorch": 1.2814998626708984e-05,
+      "mae_vs_pytorch": [
+        3.7694348975492176e-08,
+        1.528257698169e-08,
+        1.2209963529130619e-07
+      ],
+      "mae_vs_simulation": [
+        0.002633377443999052,
+        0.0015381447738036513,
+        0.02767573855817318
+      ],
+      "input_sha256": {
+        "nodes.f32": "3db695c34bb07de6cf17afd5e45cff843642b4b2377498eb484f9acad2239ed6",
+        "edges.f32": "384748634dc82c2555aa7ad73550e29d75f7ecd3fd2a279c6aec7dd112a68e40",
+        "senders.i32": "f2900682a00e76fa3ee0e319ad8c298144f232b7e4e2098542112895e2f191b2",
+        "receivers.i32": "423ab84a0450caaeccb2ea83f27e9083e21249466bec1c10a7492223d0059faa",
+        "incoming.i32": "0cf4fb3dfbbd6937a179df45d807d09b02c8499ea74bc741c6b00b36d046c482"
+      },
+      "output_sha256": "f7f2260cd35f6376ca000e80cb716ce1b26b110906adb9deb90876c97fe1fd25"
+    }
+  ]
+}

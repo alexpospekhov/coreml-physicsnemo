@@ -1,0 +1,162 @@
+{
+  "clientSHA256": "0e66c275f1121645695ea998b6f6de1c417f0adedcce7c15900bae4d7af73cca",
+  "torch": "2.10.0",
+  "atol": 3e-05,
+  "rtol": 0.0001,
+  "results": [
+    {
+      "case": "song-standard",
+      "architecture": "SongUNet",
+      "device": "cpu",
+      "stateSHA256": "e5ff92372528d470eeb17ad1d896d4c5cb274ebbe0b077b4c1d124a2d8dbb13d",
+      "trainableParameters": 146,
+      "roundtripExact": true,
+      "maxOutputAbs": 6.366462912410498e-12,
+      "maxInputGradAbs": 5.684341886080801e-13,
+      "maxParamGradAbs": 5.066394805908203e-07
+    },
+    {
+      "case": "song-standard",
+      "architecture": "SongUNet",
+      "device": "gpu",
+      "stateSHA256": "e5ff92372528d470eeb17ad1d896d4c5cb274ebbe0b077b4c1d124a2d8dbb13d",
+      "trainableParameters": 146,
+      "roundtripExact": true,
+      "maxOutputAbs": 8.185452315956354e-12,
+      "maxInputGradAbs": 3.126388037344441e-13,
+      "maxParamGradAbs": 3.5762786865234375e-07
+    },
+    {
+      "case": "song-residual-skip-fourier",
+      "architecture": "SongUNet",
+      "device": "cpu",
+      "stateSHA256": "209d51f2d2a7ef47ec42d0d807b7839ecbc1aabdeec00186e42b065b9117812a",
+      "trainableParameters": 148,
+      "roundtripExact": true,
+      "maxOutputAbs": 7.275957614183426e-12,
+      "maxInputGradAbs": 5.115907697472721e-13,
+      "maxParamGradAbs": 3.5762786865234375e-07
+    },
+    {
+      "case": "song-residual-skip-fourier",
+      "architecture": "SongUNet",
+      "device": "gpu",
+      "stateSHA256": "209d51f2d2a7ef47ec42d0d807b7839ecbc1aabdeec00186e42b065b9117812a",
+      "trainableParameters": 148,
+      "roundtripExact": true,
+      "maxOutputAbs": 1.2732925824820995e-11,
+      "maxInputGradAbs": 6.821210263296962e-13,
+      "maxParamGradAbs": 3.5762786865234375e-07
+    },
+    {
+      "case": "song-pos-embd",
+      "architecture": "SongUNetPosEmbd",
+      "device": "cpu",
+      "stateSHA256": "a6205311412da5a8cc33f80ba1755baf8649dee333d63c26049c7efae984386a",
+      "trainableParameters": 144,
+      "roundtripExact": true,
+      "maxOutputAbs": 8.185452315956354e-12,
+      "maxInputGradAbs": 2.8421709430404007e-13,
+      "maxParamGradAbs": 4.172325134277344e-07
+    },
+    {
+      "case": "song-pos-embd",
+      "architecture": "SongUNetPosEmbd",
+      "device": "gpu",
+      "stateSHA256": "a6205311412da5a8cc33f80ba1755baf8649dee333d63c26049c7efae984386a",
+      "trainableParameters": 144,
+      "roundtripExact": true,
+      "maxOutputAbs": 9.094947017729282e-12,
+      "maxInputGradAbs": 3.410605131648481e-13,
+      "maxParamGradAbs": 4.76837158203125e-07
+    },
+    {
+      "case": "song-pos-lt-embd",
+      "architecture": "SongUNetPosLtEmbd",
+      "device": "cpu",
+      "stateSHA256": "0f4f41ded3a9c2863ade600a446e1144a0087110e312974f911254165b6a131b",
+      "trainableParameters": 145,
+      "roundtripExact": true,
+      "maxOutputAbs": 6.366462912410498e-12,
+      "maxInputGradAbs": 1.829647544582258e-13,
+      "maxParamGradAbs": 2.682209014892578e-07
+    },
+    {
+      "case": "song-pos-lt-embd",
+      "architecture": "SongUNetPosLtEmbd",
+      "device": "gpu",
+      "stateSHA256": "0f4f41ded3a9c2863ade600a446e1144a0087110e312974f911254165b6a131b",
+      "trainableParameters": 145,
+      "roundtripExact": true,
+      "maxOutputAbs": 5.960464477539063e-08,
+      "maxInputGradAbs": 1.9895196601282805e-13,
+      "maxParamGradAbs": 2.682209014892578e-07
+    },
+    {
+      "case": "corrdiff-regression-unet",
+      "architecture": "CorrDiffRegressionUNet",
+      "device": "cpu",
+      "stateSHA256": "42995dc6e1e156607774c4ae01bf9fe1a992252955bf9858605e76d418549bbf",
+      "trainableParameters": 138,
+      "roundtripExact": true,
+      "maxOutputAbs": 9.094947017729282e-12,
+      "maxInputGradAbs": 2.8421709430404007e-13,
+      "maxParamGradAbs": 3.394670784473419e-07
+    },
+    {
+      "case": "corrdiff-regression-unet",
+      "architecture": "CorrDiffRegressionUNet",
+      "device": "gpu",
+      "stateSHA256": "42995dc6e1e156607774c4ae01bf9fe1a992252955bf9858605e76d418549bbf",
+      "trainableParameters": 138,
+      "roundtripExact": true,
+      "maxOutputAbs": 9.094947017729282e-12,
+      "maxInputGradAbs": 2.2737367544323206e-13,
+      "maxParamGradAbs": 2.682209014892578e-07
+    },
+    {
+      "case": "stormcast-unet",
+      "architecture": "StormCastUNet",
+      "device": "cpu",
+      "stateSHA256": "549a7841482229c31aa0cec661611f274e37b74adf581f091f048404af557ac3",
+      "trainableParameters": 138,
+      "roundtripExact": true,
+      "maxOutputAbs": 5.4569682106375694e-12,
+      "maxInputGradAbs": 2.8421709430404007e-13,
+      "maxParamGradAbs": 4.172325134277344e-07
+    },
+    {
+      "case": "stormcast-unet",
+      "architecture": "StormCastUNet",
+      "device": "gpu",
+      "stateSHA256": "549a7841482229c31aa0cec661611f274e37b74adf581f091f048404af557ac3",
+      "trainableParameters": 138,
+      "roundtripExact": true,
+      "maxOutputAbs": 7.275957614183426e-12,
+      "maxInputGradAbs": 5.115907697472721e-13,
+      "maxParamGradAbs": 4.172325134277344e-07
+    },
+    {
+      "case": "dhariwal-unet",
+      "architecture": "DhariwalUNet",
+      "device": "cpu",
+      "stateSHA256": "71a50a7ffe12b35cf92eeb4e688416c29bc99c9cf4d30ea20337c0dd0c7269ba",
+      "trainableParameters": 146,
+      "roundtripExact": true,
+      "maxOutputAbs": 0.0,
+      "maxInputGradAbs": 0.0,
+      "maxParamGradAbs": 4.76837158203125e-07
+    },
+    {
+      "case": "dhariwal-unet",
+      "architecture": "DhariwalUNet",
+      "device": "gpu",
+      "stateSHA256": "71a50a7ffe12b35cf92eeb4e688416c29bc99c9cf4d30ea20337c0dd0c7269ba",
+      "trainableParameters": 146,
+      "roundtripExact": true,
+      "maxOutputAbs": 0.0,
+      "maxInputGradAbs": 0.0,
+      "maxParamGradAbs": 2.980232238769531e-07
+    }
+  ]
+}

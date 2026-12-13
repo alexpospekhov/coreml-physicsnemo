@@ -1,0 +1,50 @@
+{
+  "checkpoint_sha256": "23f676d07c245b0bdf08ab1d3c3bcacd74743f5db5bb76235e1582c8779f2b93",
+  "client_sha256": "d131ff083cb03590abb9f959d5849e8b6a9fce17cb4fa2f34e48dcd7a813d793",
+  "asset_files": {
+    "main.hash": "05bc53bf7dd96b2050c61c9e03643ef0f23fa8e0623369953b4e6e8f5770bf25",
+    "main.mlirb": "1b14408ba9be75c1631588bc500d24cedfc3b061c4c16a2a2a39d018dc81a162",
+    "metadata.json": "c8a8a506fe7147c2d4dbb81387b509d78ec6247c24d9d3833788dd998dfc9f33"
+  },
+  "signature": [
+    {
+      "outputs": [
+        {
+          "name": "interpolated",
+          "type": "NDArray (Float32, 1 \u00d7 73 \u00d7 720 \u00d7 1440)"
+        }
+      ],
+      "inputs": [
+        {
+          "type": "NDArray (Float32, 1 \u00d7 155 \u00d7 720 \u00d7 1440)",
+          "name": "state"
+        },
+        {
+          "type": "NDArray (Float32, 1 \u00d7 1)",
+          "name": "modulation"
+        }
+      ],
+      "name": "main"
+    }
+  ],
+  "real_era5_case": "2018-01-01T00Z/06Z -> 03Z",
+  "cases": [
+    {
+      "case": "2018-01-01 00Z/06Z -> 03Z interpolation (t=0.5)",
+      "input_sha256": [
+        "d802955e039c38b77f27373eecebd80ce791125e42e4e7e7d88e1beeb3f21a37",
+        "d99e58435243d9fef9c88273b8d553b4fba4d0baf8009d29eae74fa99e0d9f57"
+      ],
+      "output_sha256": "436de7fd501952971a49ea4da3404b133355ab15d823ab2b181faa3c74add008",
+      "swift_timing_ms": {
+        "load_ms": 1843.780209,
+        "run_ms": 4068.378709
+      },
+      "normalized_mae_vs_pytorch": 2.453009357913535e-06,
+      "normalized_max_abs_vs_pytorch": 0.00020617246627807617,
+      "normalized_relative_l2_vs_pytorch": 4.073428134898575e-06,
+      "t2m_weighted_mae_vs_pytorch_K": 2.280753504794218e-05,
+      "t2m_weighted_mae_vs_era5_K": 0.3153079035756442
+    }
+  ]
+}

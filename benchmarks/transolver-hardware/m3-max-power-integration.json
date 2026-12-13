@@ -1,0 +1,94 @@
+{
+  "domain": "macmon sys_power sensor replay; no external AC measurement",
+  "raw_sha256": "1fa08694b5265ccbcf7d242fe034e710d4e4523b054c866fa5c052d1e54dc92a",
+  "windows": [
+    {
+      "joules": 191.1634661162858,
+      "joules_per_prediction": 1.8034289256253377,
+      "mean_watts": 47.49684961252767,
+      "seconds": 4.024760961532593,
+      "predictions": 106,
+      "policy": "ane",
+      "trial": 0,
+      "previous_mean_estimate_J": 1.8146104177321258
+    },
+    {
+      "joules": 324.24390851261785,
+      "joules_per_prediction": 0.7647261993222119,
+      "mean_watts": 80.97783316945613,
+      "seconds": 4.0041069984436035,
+      "predictions": 424,
+      "policy": "gpu",
+      "trial": 1,
+      "previous_mean_estimate_J": 0.7842650102118804
+    },
+    {
+      "joules": 351.1073043190019,
+      "joules_per_prediction": 0.8222653496932129,
+      "mean_watts": 87.68095158800632,
+      "seconds": 4.004373788833618,
+      "predictions": 427,
+      "policy": "all",
+      "trial": 2,
+      "previous_mean_estimate_J": 0.8139548209116966
+    },
+    {
+      "joules": 391.1525612083095,
+      "joules_per_prediction": 0.922529625491296,
+      "mean_watts": 97.70951127853905,
+      "seconds": 4.00321888923645,
+      "predictions": 424,
+      "policy": "gpu",
+      "trial": 3,
+      "previous_mean_estimate_J": 0.9135873571351908
+    },
+    {
+      "joules": 397.70852504369026,
+      "joules_per_prediction": 0.9469250596278339,
+      "mean_watts": 99.1986762863694,
+      "seconds": 4.009212017059326,
+      "predictions": 420,
+      "policy": "all",
+      "trial": 4,
+      "previous_mean_estimate_J": 0.939901140006869
+    },
+    {
+      "joules": 263.20302457412345,
+      "joules_per_prediction": 2.459841351160032,
+      "mean_watts": 65.46355508663135,
+      "seconds": 4.020603895187378,
+      "predictions": 107,
+      "policy": "ane",
+      "trial": 5,
+      "previous_mean_estimate_J": 2.4052742299889545
+    },
+    {
+      "joules": 315.1976992680147,
+      "joules_per_prediction": 0.7433908001604119,
+      "mean_watts": 78.76516238901115,
+      "seconds": 4.001739978790283,
+      "predictions": 424,
+      "policy": "all",
+      "trial": 6,
+      "previous_mean_estimate_J": 0.7602865852749725
+    },
+    {
+      "joules": 264.29321865055505,
+      "joules_per_prediction": 2.4700300808463087,
+      "mean_watts": 65.7873957023651,
+      "seconds": 4.017383813858032,
+      "predictions": 107,
+      "policy": "ane",
+      "trial": 7,
+      "previous_mean_estimate_J": 2.4056175713881824
+    },
+    {
+      "error": "Window needs a positive count, coverage at both ends, and adequate sampling",
+      "end_missing_seconds": 0.12830018997192383,
+      "start_missing_seconds": 0,
+      "policy": "gpu",
+      "trial": 8,
+      "previous_mean_estimate_J": 0.787615992899364
+    }
+  ]
+}

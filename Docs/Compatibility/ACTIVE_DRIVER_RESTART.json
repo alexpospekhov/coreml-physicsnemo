@@ -1,0 +1,89 @@
+{
+  "dataset_sha256": "1a89e28e73a561dbb7809cec7f78acb39e05fde677624b7f9df30b62e5369f03",
+  "torch": "2.10.0",
+  "steps": 6,
+  "final": {
+    "payload": {
+      "measured": [
+        0.33333334,
+        0.7,
+        0.7058824
+      ],
+      "updates": 6,
+      "velocity": [
+        1.0098265,
+        0.61904436,
+        0.99795973
+      ],
+      "weights": [
+        0.1649248,
+        -0.819543,
+        -0.49754485
+      ]
+    },
+    "phase": "training",
+    "pool": {
+      "datasetID": "1a89e28e73a561dbb7809cec7f78acb39e05fde677624b7f9df30b62e5369f03",
+      "count": 60,
+      "round": 3,
+      "training": [
+        4,
+        2,
+        17,
+        42,
+        8,
+        11,
+        9,
+        45,
+        10,
+        14,
+        0,
+        55,
+        46,
+        7,
+        47,
+        6,
+        3,
+        49,
+        57,
+        54,
+        53,
+        48,
+        52,
+        50
+      ]
+    }
+  },
+  "restart_boundaries": [
+    {
+      "phase": "training",
+      "updates": 1,
+      "pending": null
+    },
+    {
+      "phase": "metrology",
+      "updates": 2,
+      "pending": null
+    },
+    {
+      "phase": "query",
+      "updates": 2,
+      "pending": null
+    },
+    {
+      "phase": "labeling",
+      "updates": 2,
+      "pending": [
+        11,
+        9,
+        45,
+        10,
+        14
+      ]
+    }
+  ],
+  "max_absolute_error": {
+    "weights": 4.470348358154297e-08,
+    "velocity": 1.1920928955078125e-07
+  }
+}

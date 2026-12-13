@@ -1,0 +1,460 @@
+{
+  "mode": "cpu_export_and_inspect",
+  "count": 10,
+  "models": {
+    "Transolver-Surface": {
+      "asset": "surface-swift/Transolver-Surface.aimodel",
+      "checkpoint_sha256": "eb98f399a050a8f8a24919335c61642e4a835bd4044f7e21abec231aa31fd82c",
+      "functions": [
+        {
+          "inputs": [
+            {
+              "name": "fx",
+              "type": "NDArray (Float16, 1 \u00d7 1024 \u00d7 5)"
+            },
+            {
+              "type": "NDArray (Float16, 1 \u00d7 1024 \u00d7 3)",
+              "name": "embedding"
+            }
+          ],
+          "outputs": [
+            {
+              "name": "surface_fields",
+              "type": "NDArray (Float16, 1 \u00d7 1024 \u00d7 4)"
+            }
+          ],
+          "name": "main"
+        }
+      ],
+      "asset_files": {
+        "main.hash": "3e625a7b2be084d8a2eaf80c81cb782281d61e71de04e6ac20eefbbf46470711",
+        "main.mlirb": "fa664db05c66a48fc2824079a8cb36968725755408c0ebe6e74dd6ac76d4a85a",
+        "metadata.json": "f4abf7ceede3db58568f8ac6994a61ea26a784f07c58149e53ca4adc17a7d90e"
+      },
+      "size_mb": 19.84
+    },
+    "Transolver-Volume": {
+      "asset": "volume-swift/Transolver-Volume.aimodel",
+      "checkpoint_sha256": "436804a02c1fe4cc3f70072826df933a39b0e98bc88bd4edf231eeb1d10e55d3",
+      "functions": [
+        {
+          "inputs": [
+            {
+              "name": "fx",
+              "type": "NDArray (Float16, 1 \u00d7 1024 \u00d7 2)"
+            },
+            {
+              "name": "embedding",
+              "type": "NDArray (Float16, 1 \u00d7 1024 \u00d7 7)"
+            }
+          ],
+          "outputs": [
+            {
+              "name": "volume_fields",
+              "type": "NDArray (Float16, 1 \u00d7 1024 \u00d7 5)"
+            }
+          ],
+          "name": "main"
+        }
+      ],
+      "asset_files": {
+        "main.hash": "68974c3b5220098c472d1449b338e75bb1fc229028d86765469764c5dadbd80d",
+        "main.mlirb": "366f8cf432fb2edd7268d25f3ac1509e9ec5f1e85517713afe65800ff3288ac3",
+        "metadata.json": "5c5c31282bd78151bf01fae38899cf237024e05f74e70f8f996db5446c8be02b"
+      },
+      "size_mb": 19.84
+    },
+    "DLWP-CS64": {
+      "asset": "dlwp-weather/DLWP-CS64.aimodel",
+      "checkpoint_sha256": "d5fca730f37fd2b5d439a5cc0a17d728d351b785c6fc865305fb8f945ed8b670",
+      "functions": [
+        {
+          "inputs": [
+            {
+              "name": "weather",
+              "type": "NDArray (Float16, 1 \u00d7 18 \u00d7 6 \u00d7 64 \u00d7 64)"
+            }
+          ],
+          "name": "main",
+          "outputs": [
+            {
+              "name": "forecast",
+              "type": "NDArray (Float16, 1 \u00d7 14 \u00d7 6 \u00d7 64 \u00d7 64)"
+            }
+          ]
+        }
+      ],
+      "asset_files": {
+        "main.hash": "02a7954d4b08147c9e3bbfd785c4847220c1ffa87724ef66494a6349c7733c86",
+        "main.mlirb": "288dfb945116b31b7fb66f6f09373044eb0503c810e3da7b5a0ce01283810adb",
+        "metadata.json": "76214a9ef2e7b0823f508bab7803ac3b3658d4dbc30f57a69daedc78af1525a0"
+      },
+      "size_mb": 5.62
+    },
+    "GeoTransolver-Surface": {
+      "asset": "geotransolver-surface/GeoTransolver-Surface.aimodel",
+      "checkpoint_sha256": "56b2590af5857775f820b2bfecd74ca58476c5223266f253f12593be9ac9db34",
+      "functions": [
+        {
+          "outputs": [
+            {
+              "type": "NDArray (Float32, 1 \u00d7 1024 \u00d7 4)",
+              "name": "fields"
+            }
+          ],
+          "name": "main",
+          "inputs": [
+            {
+              "type": "NDArray (Float32, 1 \u00d7 1024 \u00d7 6)",
+              "name": "local_embedding"
+            },
+            {
+              "type": "NDArray (Float32, 1 \u00d7 1024 \u00d7 3)",
+              "name": "local_positions"
+            },
+            {
+              "name": "geometry",
+              "type": "NDArray (Float32, 1 \u00d7 1024 \u00d7 3)"
+            },
+            {
+              "name": "global_embedding",
+              "type": "NDArray (Float32, 1 \u00d7 1 \u00d7 2)"
+            },
+            {
+              "type": "NDArray (Int32, 1 \u00d7 1024 \u00d7 476)",
+              "name": "ctx_indices"
+            },
+            {
+              "type": "NDArray (Int32, 1 \u00d7 1024 \u00d7 476)",
+              "name": "loc_indices"
+            }
+          ]
+        }
+      ],
+      "asset_files": {
+        "main.hash": "087066dd0b927742f6e05a487d27afa667e381e081e92b36ca6ee0c58573dd7a",
+        "main.mlirb": "d44ed17536c016de90b906db6975d2929bb3a5546034c13a5729c65cca7fb109",
+        "metadata.json": "9d4977af60fcd5721e5087dab7b845f623ba97a1faba1fb1757ce232db5ef2d6"
+      },
+      "size_mb": 118.49
+    },
+    "GeoTransolver-Volume": {
+      "asset": "geotransolver-volume/GeoTransolver-Volume.aimodel",
+      "checkpoint_sha256": "2c7e4c2e4d9e75730279a564abb39f87be1227b4515078e89f43116075f528a3",
+      "functions": [
+        {
+          "name": "main",
+          "outputs": [
+            {
+              "name": "fields",
+              "type": "NDArray (Float32, 1 \u00d7 1024 \u00d7 5)"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "NDArray (Float32, 1 \u00d7 1024 \u00d7 7)",
+              "name": "local_embedding"
+            },
+            {
+              "name": "local_positions",
+              "type": "NDArray (Float32, 1 \u00d7 1024 \u00d7 3)"
+            },
+            {
+              "name": "geometry",
+              "type": "NDArray (Float32, 1 \u00d7 1024 \u00d7 3)"
+            },
+            {
+              "name": "global_embedding",
+              "type": "NDArray (Float32, 1 \u00d7 1 \u00d7 2)"
+            },
+            {
+              "name": "ctx_indices",
+              "type": "NDArray (Int32, 1 \u00d7 1024 \u00d7 476)"
+            },
+            {
+              "name": "loc_indices",
+              "type": "NDArray (Int32, 1 \u00d7 1024 \u00d7 476)"
+            }
+          ]
+        }
+      ],
+      "asset_files": {
+        "main.hash": "21d9d85fbd95e2a4694e28f6b4fbf58ac75b17257196dc8f86a54a236b2881b2",
+        "main.mlirb": "02b0f32eedf98036b1e83e0f557e4dde366a4d42f4094141cf3bee88a120e2a2",
+        "metadata.json": "40084636e95b7774bdbda972e1797295e803ba9d11698f81644f53e7c8c2a1c6"
+      },
+      "size_mb": 118.49
+    },
+    "DoMINO-Surface": {
+      "asset": "domino-surface/DoMINO-Surface.aimodel",
+      "checkpoint_sha256": "ad45e9477a7c0336c07a039ba70db7ddc9a2254d4ff94104d9c297ae7d7b662b",
+      "functions": [
+        {
+          "outputs": [
+            {
+              "name": "fields",
+              "type": "NDArray (Float32, 1 \u00d7 512 \u00d7 4)"
+            }
+          ],
+          "inputs": [
+            {
+              "name": "geometry_coordinates",
+              "type": "NDArray (Float32, 1 \u00d7 512 \u00d7 3)"
+            },
+            {
+              "type": "NDArray (Float32, 1 \u00d7 128 \u00d7 64 \u00d7 64 \u00d7 3)",
+              "name": "surf_grid"
+            },
+            {
+              "name": "sdf_surf_grid",
+              "type": "NDArray (Float32, 1 \u00d7 128 \u00d7 64 \u00d7 64)"
+            },
+            {
+              "name": "surface_min_max",
+              "type": "NDArray (Float32, 1 \u00d7 2 \u00d7 3)"
+            },
+            {
+              "name": "pos_surface_center_of_mass",
+              "type": "NDArray (Float32, 1 \u00d7 512 \u00d7 3)"
+            },
+            {
+              "name": "surface_mesh_centers",
+              "type": "NDArray (Float32, 1 \u00d7 512 \u00d7 3)"
+            },
+            {
+              "type": "NDArray (Float32, 1 \u00d7 512 \u00d7 6 \u00d7 3)",
+              "name": "surface_mesh_neighbors"
+            },
+            {
+              "name": "surface_normals",
+              "type": "NDArray (Float32, 1 \u00d7 512 \u00d7 3)"
+            },
+            {
+              "type": "NDArray (Float32, 1 \u00d7 512 \u00d7 6 \u00d7 3)",
+              "name": "surface_neighbors_normals"
+            },
+            {
+              "name": "surface_areas",
+              "type": "NDArray (Float32, 1 \u00d7 512)"
+            },
+            {
+              "name": "surface_neighbors_areas",
+              "type": "NDArray (Float32, 1 \u00d7 512 \u00d7 6)"
+            },
+            {
+              "type": "NDArray (Float32, 1 \u00d7 2 \u00d7 1)",
+              "name": "global_params_values"
+            },
+            {
+              "name": "global_params_reference",
+              "type": "NDArray (Float32, 1 \u00d7 2 \u00d7 1)"
+            },
+            {
+              "type": "NDArray (Int32, 1 \u00d7 524288 \u00d7 152)",
+              "name": "geo_bq_indices"
+            },
+            {
+              "type": "NDArray (Int32, 1 \u00d7 512 \u00d7 160)",
+              "name": "local_bq_indices"
+            }
+          ],
+          "name": "main"
+        }
+      ],
+      "asset_files": {
+        "main.hash": "05e3df685a38f2e1dc6eeea17b8be51ca0be634228fd847c1e20c51e000c252f",
+        "main.mlirb": "4219dfbe5eef59bb65dbfb1d94f8c4b25d3a273a02e9cc1095f7a45722081849",
+        "metadata.json": "be51b21dd315e53ae89a36ef039c8edf7ef00cd78a7dfe194d663fdc086e5311"
+      },
+      "size_mb": 39.56
+    },
+    "DoMINO-Volume": {
+      "asset": "domino-volume/DoMINO-Volume.aimodel",
+      "checkpoint_sha256": "faf54e217ca7855fa085122fb3a77b3aeae39f0a09a9b14c1652f1a6c9902882",
+      "functions": [
+        {
+          "inputs": [
+            {
+              "name": "geometry_coordinates",
+              "type": "NDArray (Float32, 1 \u00d7 512 \u00d7 3)"
+            },
+            {
+              "name": "grid",
+              "type": "NDArray (Float32, 1 \u00d7 128 \u00d7 64 \u00d7 64 \u00d7 3)"
+            },
+            {
+              "type": "NDArray (Float32, 1 \u00d7 128 \u00d7 64 \u00d7 64)",
+              "name": "sdf_grid"
+            },
+            {
+              "type": "NDArray (Float32, 1 \u00d7 2 \u00d7 3)",
+              "name": "volume_min_max"
+            },
+            {
+              "type": "NDArray (Float32, 1 \u00d7 512 \u00d7 1)",
+              "name": "sdf_nodes"
+            },
+            {
+              "type": "NDArray (Float32, 1 \u00d7 512 \u00d7 3)",
+              "name": "pos_volume_closest"
+            },
+            {
+              "name": "pos_volume_center_of_mass",
+              "type": "NDArray (Float32, 1 \u00d7 512 \u00d7 3)"
+            },
+            {
+              "type": "NDArray (Float32, 1 \u00d7 512 \u00d7 3)",
+              "name": "volume_mesh_centers"
+            },
+            {
+              "type": "NDArray (Float32, 1 \u00d7 512 \u00d7 7 \u00d7 3)",
+              "name": "volume_sphere_samples"
+            },
+            {
+              "name": "global_params_values",
+              "type": "NDArray (Float32, 1 \u00d7 2 \u00d7 1)"
+            },
+            {
+              "type": "NDArray (Float32, 1 \u00d7 2 \u00d7 1)",
+              "name": "global_params_reference"
+            },
+            {
+              "name": "geo_bq_indices",
+              "type": "NDArray (Int32, 1 \u00d7 524288 \u00d7 480)"
+            },
+            {
+              "name": "local_bq_indices",
+              "type": "NDArray (Int32, 1 \u00d7 512 \u00d7 192)"
+            }
+          ],
+          "name": "main",
+          "outputs": [
+            {
+              "name": "fields",
+              "type": "NDArray (Float32, 1 \u00d7 512 \u00d7 5)"
+            }
+          ]
+        }
+      ],
+      "asset_files": {
+        "main.hash": "66e32c979785ff77dc94b44be731bb548b565a698b506cb1d1b07c2850e0cd0b",
+        "main.mlirb": "866bfd270dc66dc7e964653f1bda659ffd7b3cadc105336321745e234bb09397",
+        "metadata.json": "47daf3ef751666275b44f4379669e5fd427498678043b1fa6da7092fb0574d70"
+      },
+      "size_mb": 48.7
+    },
+    "FIGConvNet-DrivAerML-Surface": {
+      "asset": "figconvnet-surface/FIGConvNet-DrivAerML-Surface.aimodel",
+      "checkpoint_sha256": "22c9f41c4c936e434c86ef746a4a8bc8109b135f9756fe1b12e72992f63280df",
+      "functions": [
+        {
+          "name": "main",
+          "inputs": [
+            {
+              "name": "vertices",
+              "type": "NDArray (Float32, 1 \u00d7 1024 \u00d7 3)"
+            },
+            {
+              "type": "NDArray (Int32, 75000 \u00d7 8)",
+              "name": "p2g_0"
+            },
+            {
+              "type": "NDArray (Int32, 75000 \u00d7 8)",
+              "name": "p2g_1"
+            },
+            {
+              "name": "p2g_2",
+              "type": "NDArray (Int32, 75000 \u00d7 8)"
+            },
+            {
+              "name": "g2p_0",
+              "type": "NDArray (Int32, 1024 \u00d7 24)"
+            },
+            {
+              "name": "g2p_1",
+              "type": "NDArray (Int32, 1024 \u00d7 24)"
+            },
+            {
+              "name": "g2p_2",
+              "type": "NDArray (Int32, 1024 \u00d7 24)"
+            }
+          ],
+          "outputs": [
+            {
+              "type": "NDArray (Float32, 1 \u00d7 1024 \u00d7 4)",
+              "name": "fields"
+            },
+            {
+              "name": "drag",
+              "type": "NDArray (Float32, 1 \u00d7 1)"
+            }
+          ]
+        }
+      ],
+      "asset_files": {
+        "main.hash": "12822773df0bdedd88a3f958aa249b4a1be40bc7255e9151e66cb0439f045bab",
+        "main.mlirb": "3ddc78b22226a308b2f004aad82d7f954b41ff47ecc19652f0a49f183befad7d",
+        "metadata.json": "7a7163b3af504283d43faff65b6913dbbdb11b517748926710e8cb741b72506a"
+      },
+      "size_mb": 164.68
+    },
+    "FourCastNet-v1": {
+      "asset": "fourcastnet-v1/FourCastNet-v1.aimodel",
+      "checkpoint_sha256": "995cdfdc3b64330caade5518aff09e0ce8f941b4262f3f8eb792b6fea8b6423a",
+      "functions": [
+        {
+          "inputs": [
+            {
+              "name": "state",
+              "type": "NDArray (Float32, 1 \u00d7 26 \u00d7 720 \u00d7 1440)"
+            }
+          ],
+          "name": "main",
+          "outputs": [
+            {
+              "name": "forecast",
+              "type": "NDArray (Float32, 1 \u00d7 26 \u00d7 720 \u00d7 1440)"
+            }
+          ]
+        }
+      ],
+      "asset_files": {
+        "main.hash": "c5a96aa241ebd3d3e33038bf03196ba4cbbe7daa7595a5d100b45c2aafc65c57",
+        "main.mlirb": "03f2fb0b3175e1ac4d6550fdc29319bc16331cbb7b1eacc81f23cc8b3c951001",
+        "metadata.json": "d26657101d1514d5f752f893efbfc78eceaa378b11e2239e3482b10a8b8fe7d2"
+      },
+      "size_mb": 301.75
+    },
+    "ModAFNO-ERA5-2x2": {
+      "asset": "modafno-era5/ModAFNO-ERA5-2x2.aimodel",
+      "checkpoint_sha256": "23f676d07c245b0bdf08ab1d3c3bcacd74743f5db5bb76235e1582c8779f2b93",
+      "functions": [
+        {
+          "name": "main",
+          "outputs": [
+            {
+              "type": "NDArray (Float32, 1 \u00d7 73 \u00d7 720 \u00d7 1440)",
+              "name": "interpolated"
+            }
+          ],
+          "inputs": [
+            {
+              "name": "state",
+              "type": "NDArray (Float32, 1 \u00d7 155 \u00d7 720 \u00d7 1440)"
+            },
+            {
+              "name": "modulation",
+              "type": "NDArray (Float32, 1 \u00d7 1)"
+            }
+          ]
+        }
+      ],
+      "asset_files": {
+        "main.hash": "4c31d29b46511079cf03d104f405620aecc0ccfc017a731827e89684e9620f7b",
+        "main.mlirb": "bed677c319fb2b5505be2c4a8657a12e9226527aa3a9a41d547df1d56390aa4c",
+        "metadata.json": "b363e33d1578350c0d6a7f8df078fe615bf448ebf049af8685d4a3c2762246a9"
+      },
+      "size_mb": 1054.05
+    }
+  }
+}

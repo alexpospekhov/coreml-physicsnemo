@@ -1,0 +1,80 @@
+{
+  "torch": "2.10.0",
+  "sourceSHA256": "3901e776010498b222f0d68449001f559098be7baaac1253f128c739b96d9039",
+  "atol": 0.005,
+  "rtol": 0.001,
+  "results": [
+    {
+      "output": "surface",
+      "shape": [
+        2,
+        4,
+        32,
+        32
+      ],
+      "maxAbs": 4.231929779052734e-06,
+      "outsideTolerance": 0,
+      "elements": 8192
+    },
+    {
+      "output": "z",
+      "shape": [
+        2,
+        37,
+        32,
+        32
+      ],
+      "maxAbs": 1.7881393432617188e-06,
+      "outsideTolerance": 0,
+      "elements": 75776
+    },
+    {
+      "output": "r",
+      "shape": [
+        2,
+        37,
+        32,
+        32
+      ],
+      "maxAbs": 1.6093254089355469e-06,
+      "outsideTolerance": 0,
+      "elements": 75776
+    },
+    {
+      "output": "u",
+      "shape": [
+        2,
+        37,
+        32,
+        32
+      ],
+      "maxAbs": 1.8477439880371094e-06,
+      "outsideTolerance": 0,
+      "elements": 75776
+    },
+    {
+      "output": "v",
+      "shape": [
+        2,
+        37,
+        32,
+        32
+      ],
+      "maxAbs": 1.7583370208740234e-06,
+      "outsideTolerance": 0,
+      "elements": 75776
+    },
+    {
+      "output": "t",
+      "shape": [
+        2,
+        37,
+        32,
+        32
+      ],
+      "maxAbs": 1.6093254089355469e-06,
+      "outsideTolerance": 0,
+      "elements": 75776
+    }
+  ]
+}

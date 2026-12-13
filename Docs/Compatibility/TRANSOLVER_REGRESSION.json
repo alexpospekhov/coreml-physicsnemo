@@ -1,0 +1,30 @@
+{
+  "clientSHA256": "9259e6f4f2a88a17c63a55ec5cd0ded83abc6ea17344ad5fbf1ffd054bb96e91",
+  "torch": "2.10.0",
+  "atol": 5e-05,
+  "rtol": 0.0002,
+  "results": [
+    {
+      "case": "transolver-mesh",
+      "architecture": "Transolver",
+      "device": "cpu",
+      "stateSHA256": "aa0003aa13bfd994a1f80fd948c5fc45f28bd798e878f3fea84e3fbd89ddedee",
+      "trainableParameters": 44,
+      "roundtripExact": true,
+      "maxOutputAbs": 6.332993507385254e-08,
+      "maxInputGradAbs": 1.1175870895385742e-08,
+      "maxParamGradAbs": 6.198883056640625e-06
+    },
+    {
+      "case": "transolver-mesh",
+      "architecture": "Transolver",
+      "device": "gpu",
+      "stateSHA256": "aa0003aa13bfd994a1f80fd948c5fc45f28bd798e878f3fea84e3fbd89ddedee",
+      "trainableParameters": 44,
+      "roundtripExact": true,
+      "maxOutputAbs": 7.078051567077637e-08,
+      "maxInputGradAbs": 8.381903171539307e-09,
+      "maxParamGradAbs": 5.7220458984375e-06
+    }
+  ]
+}

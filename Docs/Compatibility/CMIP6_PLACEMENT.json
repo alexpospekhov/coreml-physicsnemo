@@ -1,0 +1,45 @@
+{
+  "template": "Core AI",
+  "trace": "observed.trace",
+  "worker_subprocesses": [
+    {
+      "variant": "regression",
+      "pid": 49086,
+      "metal_compute_intervals": 347,
+      "accuracy_against_fresh_mps": {
+        "untraced": {
+          "mae": 0.00511171408454227,
+          "max_abs": 0.0284721702337265
+        },
+        "traced": {
+          "mae": 0.006075187329074289,
+          "max_abs": 0.11890669167041779
+        }
+      }
+    },
+    {
+      "variant": "diffusion",
+      "pid": 49325,
+      "metal_compute_intervals": 302,
+      "accuracy_against_fresh_mps": {
+        "untraced": {
+          "mae": 0.0042813539394971865,
+          "max_abs": 0.08184726536273956
+        },
+        "traced": {
+          "mae": 1.65862437580831e-07,
+          "max_abs": 3.337860107421875e-06
+        }
+      }
+    }
+  ],
+  "ane_intervals_system_wide": 11,
+  "ane_attribution": "No model-attributed ANE execution established",
+  "coreai_profile_signpost_rows": 0,
+  "exports": {
+    "metal-gpu-intervals.xml": "e2a9bd606007724fe461e5ae604956b9dce99a203952a46df500a673deb08379",
+    "ane-hw-intervals.xml": "27a1ebcb3bec048202bb24318f5b6a099e7a38d9627664734795b2e4d1da67c3",
+    "CoreAIProfile.xml": "205fe521717565bfcbda03ea884f9c4a7c1c238d806de87ae11d884246fa8e2e"
+  },
+  "scope": "Actual worker GPU compute observed. Trace does not resolve per-layer allocation. Output drift across runs remains unexplained; no causal attribution to profiling."
+}

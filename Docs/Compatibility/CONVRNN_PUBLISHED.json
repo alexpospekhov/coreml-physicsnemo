@@ -1,0 +1,88 @@
+{
+  "upstream": "7e08f49f0af9af547f5834abbdcb7c486e2a4f32",
+  "clientSHA256": "0933ec64da8c2128729977ea9a9f94baa175781e9dc8ff4d9cd66aa0f4b00764",
+  "torch": "2.10.0",
+  "seed": 0,
+  "atol": 0.0001,
+  "rtol": 1e-05,
+  "rows": [
+    {
+      "family": "One2ManyRNN",
+      "dimension": 2,
+      "file": "conv_rnn_one2many_2d_output.pth",
+      "sha256": "0516ef4b48c7730d7811bee46a856adac97b162d17648c2d58b157dfedc5656a",
+      "inputSHA256": "74fa521bf9f80e37cafad5e8a9a68a005268db8a7980aeb26525d8947a3d04be",
+      "outputShape": [
+        2,
+        1,
+        4,
+        8,
+        8
+      ],
+      "pytorchMaxAbs": 2.2351741790771484e-08,
+      "swiftMaxAbs": {
+        "cpu": 2.2351741790771484e-08,
+        "gpu": 2.9802322387695312e-08
+      }
+    },
+    {
+      "family": "One2ManyRNN",
+      "dimension": 3,
+      "file": "conv_rnn_one2many_3d_output.pth",
+      "sha256": "89a6e67aaef5289db2ea32fcd84a4d72a9ede03db0df5a1b651e53471f956e4f",
+      "inputSHA256": "6c0743023834b1d67678fa3aaa2ced21b9f8f0fd8ff97c2d91d5dbbd86c0a380",
+      "outputShape": [
+        2,
+        1,
+        4,
+        8,
+        8,
+        8
+      ],
+      "pytorchMaxAbs": 8.940696716308594e-08,
+      "swiftMaxAbs": {
+        "cpu": 8.940696716308594e-08,
+        "gpu": 8.940696716308594e-08
+      }
+    },
+    {
+      "family": "Seq2SeqRNN",
+      "dimension": 2,
+      "file": "conv_rnn_seq2seq_2d_output.pth",
+      "sha256": "120f783697c0fedffc8946119d081dbfbe611ece82957e64a54a0e949d13013d",
+      "inputSHA256": "f8a9174c8950b8eb926dde076d448c524de2dd2b0268d19d4fc77d45fe22e5c4",
+      "outputShape": [
+        2,
+        1,
+        8,
+        8,
+        8
+      ],
+      "pytorchMaxAbs": 7.916241884231567e-09,
+      "swiftMaxAbs": {
+        "cpu": 1.4901161193847656e-08,
+        "gpu": 1.30385160446167e-08
+      }
+    },
+    {
+      "family": "Seq2SeqRNN",
+      "dimension": 3,
+      "file": "conv_rnn_seq2seq_3d_output.pth",
+      "sha256": "c095267c9a09ad1ace8e422ffbc31eb552ca70ea1daa7a68cf6a8b825a68ea89",
+      "inputSHA256": "9d723def69933b2d46e8615fb82be4fd0d06956000ed1615c5ab7cf136bf84c9",
+      "outputShape": [
+        2,
+        1,
+        8,
+        8,
+        8,
+        8
+      ],
+      "pytorchMaxAbs": 4.470348358154297e-08,
+      "swiftMaxAbs": {
+        "cpu": 5.960464477539063e-08,
+        "gpu": 4.470348358154297e-08
+      }
+    }
+  ]
+}

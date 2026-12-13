@@ -1,7 +1,7 @@
 ---
 language:
   - en
-license: apache-2.0
+license: openmdw-1.1
 arxiv: "2408.10958"
 tags:
   - coreml
@@ -22,9 +22,13 @@ Native Core ML release of **NVIDIA StormCast CONUS (Apple Neural Engine Port)**,
 - **Primary Scientific Paper**: [StormCast: Convective-Scale Atmospheric Generative Diffusion Modeling](https://arxiv.org/abs/2408.10958)
 - **Original Upstream Codebase**: [NVIDIA/earth2studio](https://github.com/NVIDIA/earth2studio)
 - **Port Maintainer & Optimization**: [Alex Pospekhov](https://huggingface.co/alexpospekhov) ([alexpospekhov/coreml-physicsnemo](https://huggingface.co/alexpospekhov/coreml-physicsnemo))
-- **License**: Apache License 2.0
+- **Checkpoint license**: OpenMDW-1.1
 
 ---
+
+## Checkpoint compatibility
+
+All 16 query/key/value projection matrices match the publisher's high-noise checkpoint after FP16 conversion. The Core ML preview evaluates only a 256 × 256 spatial tile and uses global attention across 4,096 tokens. Its positional embeddings are a flat prefix of the full grid; 3,096,268 of the 3,145,728 position elements differ from a correctly indexed upper-left tile. The original network uses 31 × 31 neighborhoods across a 256 × 448 token grid and includes EDM preconditioning. Preview performance numbers characterize the preview computation. [Numerical audit](../../../Docs/Compatibility/STORMCAST_PREVIEW_AUDIT.json) · [Publisher checkpoint](https://huggingface.co/nvidia/stormcast-conus/blob/bc8dd783f96fe0fa75fcff5bb67f66b549a5299f/StormCastCONUS-high.mdlus)
 
 ## Model Specifications
 - **Parameters**: 265.7M
@@ -101,5 +105,5 @@ out = model.predict({"radar_convective_state": radar, "sigma": sigma, "condition
 ---
 
 ## License & Attribution
-- Original architecture and trained weights: **Apache License 2.0** (NVIDIA Corporation).
+- Original model materials: **OpenMDW-1.1**, NVIDIA Corporation. [OpenMDW license text](https://github.com/OpenMDW/OpenMDW/blob/main/1.1/LICENSE.OpenMDW-1.1)
 - Core ML conversion and Apple Silicon optimizations: **Apache License 2.0** (Alex Pospekhov).

@@ -1,0 +1,32 @@
+{
+  "natten_version": "0.21.5",
+  "reference_source_sha256": "e8bd5f7fa3060806841d7070c73f15d01dca7233193027bf618254e61ab776a5",
+  "masked_attention_calls": 512,
+  "bands_per_block": 32,
+  "query_key_memberships_checked": 268435456,
+  "mask_mismatches": 0,
+  "compiled_mil_sha256": "8cb80d13afc23f0e86b0db8a509e4400915b9f507244f3a4605cd63be8f81bc5",
+  "synthetic_swift_states": [
+    {
+      "step": 0,
+      "count": 2949120,
+      "minimum": -1.2138671875,
+      "maximum": 1.4267578125,
+      "sha256": "c546aaa2933c6215d858d94fd135ed4acdef09ae9f3a189fce90b177c630b98c"
+    },
+    {
+      "step": 1,
+      "count": 2949120,
+      "minimum": -1.85400390625,
+      "maximum": 2.22216796875,
+      "sha256": "4f95ddb8066786124031d1f91de5b33579f46a79e58cb146569634b73470d851"
+    },
+    {
+      "step": 2,
+      "count": 2949120,
+      "minimum": -2.58984375,
+      "maximum": 3.265625,
+      "sha256": "0e7cceccaa4b59643caf3fb27273945e79740ec8bfba2b6d77c65741835a2faf"
+    }
+  ]
+}

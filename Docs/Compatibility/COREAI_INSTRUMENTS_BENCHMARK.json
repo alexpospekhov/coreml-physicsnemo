@@ -1,0 +1,585 @@
+{
+  "hardware": "Apple M3 Max (48 GB Unified Memory)",
+  "os_sdk": "macOS 27.3 beta 1 / Xcode 27.3 beta 1 / Core AI",
+  "template": "Core AI (CoreAIProfile + ane-hw-intervals + metal-gpu-intervals)",
+  "catalog_sha256": "35df353ff5985ee17230c28df10d5dafdfd60ad3aae0f15d1c29a031ddb91277",
+  "models": [
+    {
+      "model": "DLWP-CS64",
+      "swift_timing": {
+        "first_run_ms": 27.510291000000002,
+        "inputs": [
+          {
+            "name": "weather",
+            "scalarType": "float16",
+            "shape": [
+              1,
+              18,
+              6,
+              64,
+              64
+            ]
+          }
+        ],
+        "load_ms": 408.431709,
+        "model": "DLWP-CS64",
+        "outputs": [
+          {
+            "name": "forecast",
+            "scalarType": "float16",
+            "shape": [
+              1,
+              14,
+              6,
+              64,
+              64
+            ]
+          }
+        ],
+        "timed_runs": 8,
+        "warm_mean_ms": 8.316296750000001,
+        "warm_min_ms": 7.816750000000001,
+        "warm_p50_ms": 8.375625000000001,
+        "warm_p95_ms": 8.674000000000001,
+        "warmup_runs": 2
+      },
+      "instruments_coreai": {
+        "compile_asset_ms": 352.47,
+        "load_specialized_ms": 369.19,
+        "xctrace_run_function_count": 11,
+        "xctrace_first_inference_ms": 27.4,
+        "xctrace_warm_median_ms": 8.42,
+        "ane_interval_count": 0,
+        "ane_total_ms": 0.0,
+        "gpu_compute_total_ms": 68.65,
+        "measured_hardware_placement": "GPU"
+      }
+    },
+    {
+      "model": "Transolver-Surface",
+      "swift_timing": {
+        "first_run_ms": 28.605041000000003,
+        "inputs": [
+          {
+            "name": "fx",
+            "scalarType": "float16",
+            "shape": [
+              1,
+              1024,
+              5
+            ]
+          },
+          {
+            "name": "embedding",
+            "scalarType": "float16",
+            "shape": [
+              1,
+              1024,
+              3
+            ]
+          }
+        ],
+        "load_ms": 685.0399580000001,
+        "model": "Transolver-Surface",
+        "outputs": [
+          {
+            "name": "surface_fields",
+            "scalarType": "float16",
+            "shape": [
+              1,
+              1024,
+              4
+            ]
+          }
+        ],
+        "timed_runs": 8,
+        "warm_mean_ms": 9.086385375,
+        "warm_min_ms": 8.930958,
+        "warm_p50_ms": 9.068166000000002,
+        "warm_p95_ms": 9.234083,
+        "warmup_runs": 2
+      },
+      "instruments_coreai": {
+        "compile_asset_ms": 625.55,
+        "load_specialized_ms": 643.61,
+        "xctrace_run_function_count": 11,
+        "xctrace_first_inference_ms": 28.37,
+        "xctrace_warm_median_ms": 8.95,
+        "ane_interval_count": 0,
+        "ane_total_ms": 0.0,
+        "gpu_compute_total_ms": 98.33,
+        "measured_hardware_placement": "GPU"
+      }
+    },
+    {
+      "model": "DoMINO-Surface",
+      "swift_timing": {
+        "first_run_ms": 2419.263458,
+        "inputs": [
+          {
+            "name": "geometry_coordinates",
+            "scalarType": "float32",
+            "shape": [
+              1,
+              512,
+              3
+            ]
+          },
+          {
+            "name": "surf_grid",
+            "scalarType": "float32",
+            "shape": [
+              1,
+              128,
+              64,
+              64,
+              3
+            ]
+          },
+          {
+            "name": "sdf_surf_grid",
+            "scalarType": "float32",
+            "shape": [
+              1,
+              128,
+              64,
+              64
+            ]
+          },
+          {
+            "name": "surface_min_max",
+            "scalarType": "float32",
+            "shape": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "name": "pos_surface_center_of_mass",
+            "scalarType": "float32",
+            "shape": [
+              1,
+              512,
+              3
+            ]
+          },
+          {
+            "name": "surface_mesh_centers",
+            "scalarType": "float32",
+            "shape": [
+              1,
+              512,
+              3
+            ]
+          },
+          {
+            "name": "surface_mesh_neighbors",
+            "scalarType": "float32",
+            "shape": [
+              1,
+              512,
+              6,
+              3
+            ]
+          },
+          {
+            "name": "surface_normals",
+            "scalarType": "float32",
+            "shape": [
+              1,
+              512,
+              3
+            ]
+          },
+          {
+            "name": "surface_neighbors_normals",
+            "scalarType": "float32",
+            "shape": [
+              1,
+              512,
+              6,
+              3
+            ]
+          },
+          {
+            "name": "surface_areas",
+            "scalarType": "float32",
+            "shape": [
+              1,
+              512
+            ]
+          },
+          {
+            "name": "surface_neighbors_areas",
+            "scalarType": "float32",
+            "shape": [
+              1,
+              512,
+              6
+            ]
+          },
+          {
+            "name": "global_params_values",
+            "scalarType": "float32",
+            "shape": [
+              1,
+              2,
+              1
+            ]
+          },
+          {
+            "name": "global_params_reference",
+            "scalarType": "float32",
+            "shape": [
+              1,
+              2,
+              1
+            ]
+          },
+          {
+            "name": "geo_bq_indices",
+            "scalarType": "int32",
+            "shape": [
+              1,
+              524288,
+              152
+            ]
+          },
+          {
+            "name": "local_bq_indices",
+            "scalarType": "int32",
+            "shape": [
+              1,
+              512,
+              160
+            ]
+          }
+        ],
+        "load_ms": 1341.08,
+        "model": "DoMINO-Surface",
+        "outputs": [
+          {
+            "name": "fields",
+            "scalarType": "float32",
+            "shape": [
+              1,
+              512,
+              4
+            ]
+          }
+        ],
+        "timed_runs": 8,
+        "warm_mean_ms": 185.729890625,
+        "warm_min_ms": 179.466125,
+        "warm_p50_ms": 183.26379200000002,
+        "warm_p95_ms": 194.160625,
+        "warmup_runs": 2
+      },
+      "instruments_coreai": {
+        "compile_asset_ms": 1260.0,
+        "load_specialized_ms": 1260.0,
+        "xctrace_run_function_count": 11,
+        "xctrace_first_inference_ms": 2380.0,
+        "xctrace_warm_median_ms": 157.1,
+        "ane_interval_count": 0,
+        "ane_total_ms": 0.0,
+        "gpu_compute_total_ms": 1680.0,
+        "measured_hardware_placement": "GPU"
+      }
+    },
+    {
+      "model": "GeoTransolver-Surface",
+      "swift_timing": {
+        "first_run_ms": 2097.151375,
+        "inputs": [
+          {
+            "name": "local_embedding",
+            "scalarType": "float32",
+            "shape": [
+              1,
+              1024,
+              6
+            ]
+          },
+          {
+            "name": "local_positions",
+            "scalarType": "float32",
+            "shape": [
+              1,
+              1024,
+              3
+            ]
+          },
+          {
+            "name": "geometry",
+            "scalarType": "float32",
+            "shape": [
+              1,
+              1024,
+              3
+            ]
+          },
+          {
+            "name": "global_embedding",
+            "scalarType": "float32",
+            "shape": [
+              1,
+              1,
+              2
+            ]
+          },
+          {
+            "name": "ctx_indices",
+            "scalarType": "int32",
+            "shape": [
+              1,
+              1024,
+              476
+            ]
+          },
+          {
+            "name": "loc_indices",
+            "scalarType": "int32",
+            "shape": [
+              1,
+              1024,
+              476
+            ]
+          }
+        ],
+        "load_ms": 1308.74975,
+        "model": "GeoTransolver-Surface",
+        "outputs": [
+          {
+            "name": "fields",
+            "scalarType": "float32",
+            "shape": [
+              1,
+              1024,
+              4
+            ]
+          }
+        ],
+        "timed_runs": 6,
+        "warm_mean_ms": 15.624333333333334,
+        "warm_min_ms": 15.271625000000002,
+        "warm_p50_ms": 15.728833000000002,
+        "warm_p95_ms": 15.735542,
+        "warmup_runs": 2
+      },
+      "instruments_coreai": {
+        "compile_asset_ms": 1220.0,
+        "load_specialized_ms": 1230.0,
+        "xctrace_run_function_count": 9,
+        "xctrace_first_inference_ms": 2100.0,
+        "xctrace_warm_median_ms": 15.07,
+        "ane_interval_count": 0,
+        "ane_total_ms": 0.0,
+        "gpu_compute_total_ms": 147.5,
+        "measured_hardware_placement": "GPU"
+      }
+    },
+    {
+      "model": "FIGConvNet-DrivAerML-Surface",
+      "swift_timing": {
+        "first_run_ms": 7083.692791,
+        "inputs": [
+          {
+            "name": "vertices",
+            "scalarType": "float32",
+            "shape": [
+              1,
+              1024,
+              3
+            ]
+          },
+          {
+            "name": "p2g_0",
+            "scalarType": "int32",
+            "shape": [
+              75000,
+              8
+            ]
+          },
+          {
+            "name": "p2g_1",
+            "scalarType": "int32",
+            "shape": [
+              75000,
+              8
+            ]
+          },
+          {
+            "name": "p2g_2",
+            "scalarType": "int32",
+            "shape": [
+              75000,
+              8
+            ]
+          },
+          {
+            "name": "g2p_0",
+            "scalarType": "int32",
+            "shape": [
+              1024,
+              24
+            ]
+          },
+          {
+            "name": "g2p_1",
+            "scalarType": "int32",
+            "shape": [
+              1024,
+              24
+            ]
+          },
+          {
+            "name": "g2p_2",
+            "scalarType": "int32",
+            "shape": [
+              1024,
+              24
+            ]
+          }
+        ],
+        "load_ms": 3108.466417,
+        "model": "FIGConvNet-DrivAerML-Surface",
+        "outputs": [
+          {
+            "name": "fields",
+            "scalarType": "float32",
+            "shape": [
+              1,
+              1024,
+              4
+            ]
+          },
+          {
+            "name": "drag",
+            "scalarType": "float32",
+            "shape": [
+              1,
+              1
+            ]
+          }
+        ],
+        "timed_runs": 5,
+        "warm_mean_ms": 66.0679918,
+        "warm_min_ms": 65.187458,
+        "warm_p50_ms": 65.649209,
+        "warm_p95_ms": 66.839917,
+        "warmup_runs": 2
+      },
+      "instruments_coreai": {
+        "compile_asset_ms": 2890.0,
+        "load_specialized_ms": 2910.0,
+        "xctrace_run_function_count": 8,
+        "xctrace_first_inference_ms": 7080.0,
+        "xctrace_warm_median_ms": 63.19,
+        "ane_interval_count": 0,
+        "ane_total_ms": 0.0,
+        "gpu_compute_total_ms": 538.59,
+        "measured_hardware_placement": "GPU"
+      }
+    },
+    {
+      "model": "FourCastNet-v1",
+      "swift_timing": {
+        "first_run_ms": 907.7723330000001,
+        "inputs": [
+          {
+            "name": "state",
+            "scalarType": "float32",
+            "shape": [
+              1,
+              26,
+              720,
+              1440
+            ]
+          }
+        ],
+        "load_ms": 1071.801917,
+        "model": "FourCastNet-v1",
+        "outputs": [
+          {
+            "name": "forecast",
+            "scalarType": "float32",
+            "shape": [
+              1,
+              26,
+              720,
+              1440
+            ]
+          }
+        ],
+        "timed_runs": 5,
+        "warm_mean_ms": 295.4208082,
+        "warm_min_ms": 293.90758300000005,
+        "warm_p50_ms": 295.41,
+        "warm_p95_ms": 296.36487500000004,
+        "warmup_runs": 2
+      },
+      "instruments_coreai": {
+        "compile_asset_ms": 882.35,
+        "load_specialized_ms": 894.56,
+        "xctrace_run_function_count": 8,
+        "xctrace_first_inference_ms": 907.5,
+        "xctrace_warm_median_ms": 295.32,
+        "ane_interval_count": 0,
+        "ane_total_ms": 0.0,
+        "gpu_compute_total_ms": 2340.0,
+        "measured_hardware_placement": "GPU"
+      }
+    },
+    {
+      "model": "StormCast-v1-UNet",
+      "swift_timing": {
+        "first_run_ms": 2617.911083,
+        "inputs": [
+          {
+            "name": "weather",
+            "scalarType": "float32",
+            "shape": [
+              1,
+              127,
+              512,
+              640
+            ]
+          }
+        ],
+        "load_ms": 1907.9167080000002,
+        "model": "StormCast-v1-UNet",
+        "outputs": [
+          {
+            "name": "estimate",
+            "scalarType": "float32",
+            "shape": [
+              1,
+              99,
+              512,
+              640
+            ]
+          }
+        ],
+        "timed_runs": 5,
+        "warm_mean_ms": 653.5890248000001,
+        "warm_min_ms": 639.5685830000001,
+        "warm_p50_ms": 648.2912080000001,
+        "warm_p95_ms": 654.510667,
+        "warmup_runs": 2
+      },
+      "instruments_coreai": {
+        "compile_asset_ms": 1730.0,
+        "load_specialized_ms": 1750.0,
+        "xctrace_run_function_count": 8,
+        "xctrace_first_inference_ms": 2620.0,
+        "xctrace_warm_median_ms": 648.21,
+        "ane_interval_count": 0,
+        "ane_total_ms": 0.0,
+        "gpu_compute_total_ms": 5110.0,
+        "measured_hardware_placement": "GPU"
+      }
+    }
+  ]
+}

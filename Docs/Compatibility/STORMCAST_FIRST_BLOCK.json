@@ -1,0 +1,89 @@
+{
+  "checkpoint_sha256": "b7e545f7368c2fca3be7db34fd210c1691f4dc65c43d4aaf79f9c951986a2ce3",
+  "input_sha256": [
+    "25887ceddbaa63179a80dc47db39c7923d34c0b9846bced4cf146a86213e5ea1",
+    "eca63b9ef4ba8348e577a4ffffe42d42d362420bf0291e868b91372e3705a355"
+  ],
+  "broadcast_trace_example": true,
+  "probe_token_ids": [
+    0,
+    447,
+    448,
+    57568,
+    114687
+  ],
+  "precision": "FP32",
+  "synthetic": true,
+  "stages": [
+    {
+      "stage": "edm",
+      "count": 4,
+      "max_abs": 0.0,
+      "mae": 0.0,
+      "relative_l2": 0.0
+    },
+    {
+      "stage": "conditioning_embedding",
+      "count": 768,
+      "max_abs": 3.814697265625e-06,
+      "mae": 2.57655254169246e-08,
+      "relative_l2": 1.0886000936181473e-07
+    },
+    {
+      "stage": "patch_projection",
+      "count": 3840,
+      "max_abs": 0.0,
+      "mae": 0.0,
+      "relative_l2": 0.0
+    },
+    {
+      "stage": "tokens_with_position",
+      "count": 3840,
+      "max_abs": 0.0,
+      "mae": 0.0,
+      "relative_l2": 0.0
+    },
+    {
+      "stage": "normalized_tokens",
+      "count": 3840,
+      "max_abs": 1.9073486328125e-06,
+      "mae": 2.8726007409810942e-08,
+      "relative_l2": 6.97609371617535e-08
+    },
+    {
+      "stage": "attention_input",
+      "count": 3840,
+      "max_abs": 3.0517578125e-05,
+      "mae": 8.230941602960229e-07,
+      "relative_l2": 1.4088023441955353e-07
+    },
+    {
+      "stage": "attention_output",
+      "count": 3840,
+      "max_abs": 0.011608123779296875,
+      "mae": 0.0004381992194491128,
+      "relative_l2": 2.6027319801936386e-06
+    },
+    {
+      "stage": "attention_residual",
+      "count": 3840,
+      "max_abs": 0.3876953125,
+      "mae": 0.004340868870106836,
+      "relative_l2": 2.6790510520139525e-06
+    },
+    {
+      "stage": "mlp_output",
+      "count": 3840,
+      "max_abs": 0.0069580078125,
+      "mae": 0.00033981425610060494,
+      "relative_l2": 2.1176651247973e-06
+    },
+    {
+      "stage": "block_output",
+      "count": 3840,
+      "max_abs": 0.3916015625,
+      "mae": 0.008083528776963552,
+      "relative_l2": 2.4910937924924316e-06
+    }
+  ]
+}

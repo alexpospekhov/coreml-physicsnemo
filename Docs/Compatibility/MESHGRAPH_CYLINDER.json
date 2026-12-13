@@ -1,0 +1,74 @@
+{
+  "url": "https://storage.googleapis.com/dm-meshgraphnets/cylinder_flow/test.tfrecord?generation=1622065371731707",
+  "records": [
+    {
+      "index": 0,
+      "offset": 0,
+      "size": 13912169,
+      "sha256": "c3c0cbab09a44cd02d9d8f43ae58bfe048530cb4ea3831371d2ba1bb032f893d"
+    }
+  ],
+  "trainPrefixSHA256": "e0d289151b16be0b11bf62c742b3c6ec8cac809c22fc7d2a701dffaf9e334d80",
+  "checkpointSHA256": "5391bb826448871608722f4e58d476a3205bcb39582a2a42e6a6ea29c5b0f710",
+  "convertedSHA256": "42297f503f1a02db8b3d99c3e5575ce8f02b55991b9d81da1d5ae618c6212a02",
+  "stats": {
+    "statistics": {
+      "edge_mean": [
+        -1.8337848600724627e-12,
+        1.9015786666652656e-13,
+        0.019958416000008583
+      ],
+      "edge_std": [
+        0.01587940752506256,
+        0.014747538603842258,
+        0.008444361388683319
+      ],
+      "velocity_mean": [
+        0.5875462889671326,
+        0.0005992300575599074
+      ],
+      "velocity_std": [
+        0.5751425623893738,
+        0.1460590809583664
+      ],
+      "velocity_diff_mean": [
+        -0.0006315537611953914,
+        2.45198248194356e-06
+      ],
+      "velocity_diff_std": [
+        0.02176310308277607,
+        0.020586203783750534
+      ],
+      "pressure_mean": [
+        0.02848142944276333
+      ],
+      "pressure_std": [
+        0.3340202569961548
+      ]
+    },
+    "trainingPrefixSHA256": "e0d289151b16be0b11bf62c742b3c6ec8cac809c22fc7d2a701dffaf9e334d80",
+    "seed": 1493,
+    "samples": 400,
+    "timeSteps": 300,
+    "noiseStd": 0.02,
+    "reduction": "equal trajectory weight",
+    "provenance": "reconstructed from published recipe; original training RNG state and exact normalizers unavailable"
+  },
+  "rolloutSHA256": {
+    "swift": "baf722a110a059bbe779eab7672a53f98c731625fe95b34e31568bfa48f81384",
+    "pytorch": "e75d6d8d00480939bcd9f2c2889f07aa7be1cbf560e4912f561f775f62e401d9"
+  },
+  "metaSHA256": "2a3e39429a55a0cf47355717cc07f4b292629daeb48a89abd518ea0402033e96",
+  "calibration": "Approximate reconstruction of training normalizers; original seed unavailable",
+  "fixtureSteps": [
+    1,
+    4,
+    16
+  ],
+  "initialFrames": [
+    0,
+    299
+  ],
+  "dt": 0.01,
+  "scoreSHA256": "c76fdb2c19e8fa870c7630becd8d7aa6ae5d192fab500e4a33d8874e9669998e"
+}

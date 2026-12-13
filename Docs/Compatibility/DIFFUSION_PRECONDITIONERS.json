@@ -1,0 +1,67 @@
+{
+  "shape": [
+    4,
+    3,
+    5
+  ],
+  "times": [
+    0.012500000186264515,
+    0.18000000715255737,
+    0.44999998807907104,
+    0.9599999785423279
+  ],
+  "torch": "2.10.0",
+  "source_sha256": "1380c5c27f9345f3ac61a5f081f94048215cd9402a98c11b283d43cccdeef8c7",
+  "atol": 2e-06,
+  "rtol": 2e-06,
+  "checks": [
+    {
+      "family": ".edm()",
+      "maximum_absolute_error": {
+        "input": 0.0,
+        "labels": 0.0,
+        "output": 0.0
+      }
+    },
+    {
+      "family": ".edm(sigmaData: [0.25, 0.6, 1.2])",
+      "maximum_absolute_error": {
+        "input": 0.0,
+        "labels": 0.0,
+        "output": 0.0
+      }
+    },
+    {
+      "family": ".vp()",
+      "maximum_absolute_error": {
+        "input": 0.0,
+        "labels": 0.0,
+        "output": 0.0
+      }
+    },
+    {
+      "family": ".ve",
+      "maximum_absolute_error": {
+        "input": 0.0,
+        "labels": 0.0,
+        "output": 0.0
+      }
+    },
+    {
+      "family": ".iddpm()",
+      "maximum_absolute_error": {
+        "input": 0.0,
+        "labels": 0.0,
+        "output": 0.0
+      }
+    },
+    {
+      "family": ".iddpm(c1: 0.025, c2: 0.1, levels: 16)",
+      "maximum_absolute_error": {
+        "input": 0.0,
+        "labels": 0.0,
+        "output": 0.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "upstream": "7e08f49f0af9af547f5834abbdcb7c486e2a4f32",
+  "sparseProduct": "SciPy CSR multiplication in place of the optional MKL multiply",
+  "cylinderRecordSHA256": "c3c0cbab09a44cd02d9d8f43ae58bfe048530cb4ea3831371d2ba1bb032f893d",
+  "clientSHA256": "45f066ba06918ae4768a9ba743423c0caf5a62122d0c93496d5ab77bcc46b8a5",
+  "invalidRejected": 3,
+  "cases": [
+    {
+      "case": "tie-float32",
+      "dtype": "float32",
+      "levels": 3,
+      "nodes": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "directedEdges": [
+        6,
+        2,
+        0,
+        0
+      ],
+      "retainedIDsExact": true,
+      "edgesExactAsSets": true,
+      "inputSHA256": "b808e754a40bcdb462eb806f656da7c5960ab125d197163207a59e3b4d95ec35"
+    },
+    {
+      "case": "tie-float64",
+      "dtype": "float64",
+      "levels": 3,
+      "nodes": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "directedEdges": [
+        6,
+        2,
+        0,
+        0
+      ],
+      "retainedIDsExact": true,
+      "edgesExactAsSets": true,
+      "inputSHA256": "f5eca7b943fc0551235d5ad32e89209e2865f61b2d069d00324ecf14ee2f1aea"
+    },
+    {
+      "case": "base-only",
+      "dtype": "float64",
+      "levels": 0,
+      "nodes": [
+        4
+      ],
+      "directedEdges": [
+        6
+      ],
+      "retainedIDsExact": true,
+      "edgesExactAsSets": true,
+      "inputSHA256": "1e604a58a637e84a5ecf20a4c0f21ec9c9652173b5b800293c1fd65a01dd4a61"
+    },
+    {
+      "case": "singleton",
+      "dtype": "float64",
+      "levels": 3,
+      "nodes": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "directedEdges": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "retainedIDsExact": true,
+      "edgesExactAsSets": true,
+      "inputSHA256": "9f9a29a103af7293c0ae72990d132cd18b288f34a429089bd0eac52669557b08"
+    },
+    {
+      "case": "isolates",
+      "dtype": "float32",
+      "levels": 2,
+      "nodes": [
+        5,
+        5,
+        5
+      ],
+      "directedEdges": [
+        0,
+        0,
+        0
+      ],
+      "retainedIDsExact": true,
+      "edgesExactAsSets": true,
+      "inputSHA256": "06bff8e1f9cea1e473b6e426e7821c265071871a2268fba3d437cbb988a89e3c"
+    },
+    {
+      "case": "directed-overlap",
+      "dtype": "float64",
+      "levels": 3,
+      "nodes": [
+        8,
+        6,
+        5,
+        5
+      ],
+      "directedEdges": [
+        9,
+        3,
+        1,
+        1
+      ],
+      "retainedIDsExact": true,
+      "edgesExactAsSets": true,
+      "inputSHA256": "dc61c9e85b01daa13db3e3f5ebdfc40a80bc350767762c202eb2f95e589da548"
+    },
+    {
+      "case": "parallel-and-loops",
+      "dtype": "float64",
+      "levels": 3,
+      "nodes": [
+        7,
+        4,
+        4,
+        4
+      ],
+      "directedEdges": [
+        8,
+        0,
+        0,
+        0
+      ],
+      "retainedIDsExact": true,
+      "edgesExactAsSets": true,
+      "inputSHA256": "7325528a3a22e7bf3f6731534e3a6b370ad82c68ffe3bc505e342b6ef7efdc13"
+    },
+    {
+      "case": "deepmind-cylinder-test-0",
+      "dtype": "float32",
+      "levels": 3,
+      "nodes": [
+        1923,
+        954,
+        472,
+        233
+      ],
+      "directedEdges": [
+        11070,
+        7984,
+        5770,
+        4424
+      ],
+      "retainedIDsExact": true,
+      "edgesExactAsSets": true,
+      "inputSHA256": "b25b4d7eabfae22e7dfc5e8b7daa0332b95e3fb3760b33cf51c6468f2655176c"
+    }
+  ]
+}

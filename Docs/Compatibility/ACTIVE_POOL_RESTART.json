@@ -1,0 +1,90 @@
+{
+  "seed": 1494,
+  "dataset_sha256": "1a89e28e73a561dbb7809cec7f78acb39e05fde677624b7f9df30b62e5369f03",
+  "initial": [
+    4,
+    2,
+    17
+  ],
+  "selected": [
+    [
+      14,
+      12,
+      9,
+      42,
+      8,
+      13,
+      20
+    ],
+    [
+      44,
+      15,
+      43,
+      16,
+      18,
+      45,
+      19
+    ],
+    [
+      21,
+      31,
+      24,
+      30,
+      39,
+      33,
+      38
+    ]
+  ],
+  "checkpoint": {
+    "count": 60,
+    "round": 0,
+    "pending": [
+      9,
+      42,
+      8,
+      13,
+      20
+    ],
+    "datasetID": "1a89e28e73a561dbb7809cec7f78acb39e05fde677624b7f9df30b62e5369f03",
+    "training": [
+      4,
+      2,
+      17,
+      14,
+      12
+    ]
+  },
+  "resumed_training_ids": [
+    4,
+    2,
+    17,
+    14,
+    12,
+    9,
+    42,
+    8,
+    13,
+    20,
+    44,
+    15,
+    43,
+    16,
+    18,
+    45,
+    19,
+    21,
+    31,
+    24,
+    30,
+    39,
+    33,
+    38
+  ],
+  "total_samples": 60,
+  "learner": "fixed analytical logits changing with round",
+  "torch": "2.10.0",
+  "source_sha256": {
+    "moon_data.py": "eee7636ddc91053d86bc0e3325f01c66a1d9ca49e1c164397544a0526cd3e794",
+    "moon_strategies.py": "14c1db4dba4bfd95456a4a118be9ec05f3f822b1f26877461554f81183c459bb"
+  }
+}

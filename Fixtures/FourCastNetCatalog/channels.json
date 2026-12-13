@@ -1,0 +1,158 @@
+[
+  {
+    "name": "u10m",
+    "unit": "m s**-1",
+    "mean": -0.06756036138782899,
+    "standardDeviation": 5.594341140284911
+  },
+  {
+    "name": "v10m",
+    "unit": "m s**-1",
+    "mean": 0.24915628135204315,
+    "standardDeviation": 4.779899822073856
+  },
+  {
+    "name": "t2m",
+    "unit": "K",
+    "mean": 278.6951497395833,
+    "standardDeviation": 21.84637519804189
+  },
+  {
+    "name": "sp",
+    "unit": "Pa",
+    "mean": 96636.34114583333,
+    "standardDeviation": 9676.210690830028
+  },
+  {
+    "name": "msl",
+    "unit": "Pa",
+    "mean": 100954.25651041667,
+    "standardDeviation": 1366.3954100723065
+  },
+  {
+    "name": "t850",
+    "unit": "K",
+    "mean": 274.6840362548828,
+    "standardDeviation": 15.974689411771724
+  },
+  {
+    "name": "u1000",
+    "unit": "m s**-1",
+    "mean": -0.059581019605199494,
+    "standardDeviation": 6.185138392995833
+  },
+  {
+    "name": "v1000",
+    "unit": "m s**-1",
+    "mean": 0.25401342163483304,
+    "standardDeviation": 5.319001232747834
+  },
+  {
+    "name": "z1000",
+    "unit": "m**2 s**-2",
+    "mean": 729.7279764811198,
+    "standardDeviation": 1108.0512219282405
+  },
+  {
+    "name": "u850",
+    "unit": "m s**-1",
+    "mean": 1.4080812732378643,
+    "standardDeviation": 8.214279448070466
+  },
+  {
+    "name": "v850",
+    "unit": "m s**-1",
+    "mean": 0.22344646354516348,
+    "standardDeviation": 6.228684048365692
+  },
+  {
+    "name": "z850",
+    "unit": "m**2 s**-2",
+    "mean": 13756.299641927084,
+    "standardDeviation": 1523.214624295167
+  },
+  {
+    "name": "u500",
+    "unit": "m s**-1",
+    "mean": 6.535325924555461,
+    "standardDeviation": 11.861129208823181
+  },
+  {
+    "name": "v500",
+    "unit": "m s**-1",
+    "mean": -0.03871206846088171,
+    "standardDeviation": 9.21365156839543
+  },
+  {
+    "name": "z500",
+    "unit": "m**2 s**-2",
+    "mean": 54154.115885416664,
+    "standardDeviation": 3407.959311181204
+  },
+  {
+    "name": "t500",
+    "unit": "K",
+    "mean": 210.9263153076172,
+    "standardDeviation": 11.830188673658673
+  },
+  {
+    "name": "z50",
+    "unit": "m**2 s**-2",
+    "mean": 199539.47395833334,
+    "standardDeviation": 5827.154308350976
+  },
+  {
+    "name": "r500",
+    "unit": "%",
+    "mean": 50.33429845174154,
+    "standardDeviation": 33.382298732297386
+  },
+  {
+    "name": "r850",
+    "unit": "%",
+    "mean": 68.76951217651367,
+    "standardDeviation": 26.48162838357383
+  },
+  {
+    "name": "tcwv",
+    "unit": "kg m**-2",
+    "mean": 18.52815341949463,
+    "standardDeviation": 16.413804219420022
+  },
+  {
+    "name": "u100m",
+    "unit": "m s**-1",
+    "mean": -0.02155209705233574,
+    "standardDeviation": 7.0276036280723675
+  },
+  {
+    "name": "v100m",
+    "unit": "m s**-1",
+    "mean": 0.2716977037489414,
+    "standardDeviation": 6.1246884844185026
+  },
+  {
+    "name": "u250",
+    "unit": "m s**-1",
+    "mean": 13.359652360280355,
+    "standardDeviation": 17.54932377192603
+  },
+  {
+    "name": "v250",
+    "unit": "m s**-1",
+    "mean": -0.0713153372829159,
+    "standardDeviation": 13.366316594005186
+  },
+  {
+    "name": "z250",
+    "unit": "m**2 s**-2",
+    "mean": 101293.35286458333,
+    "standardDeviation": 5559.584606784935
+  },
+  {
+    "name": "t250",
+    "unit": "K",
+    "mean": 222.98310343424478,
+    "standardDeviation": 8.334234939121114
+  }
+]

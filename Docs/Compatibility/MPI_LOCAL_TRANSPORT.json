@@ -1,0 +1,42 @@
+{
+  "ranks": 3,
+  "hosts": 1,
+  "transport": "MPI default",
+  "architecture": "arm64",
+  "mpi": "mpiexec (Open MPI) 5.0.11",
+  "torch": "2.10.0",
+  "partitions": [
+    4,
+    4,
+    3
+  ],
+  "operator": "periodic one-dimensional discrete Laplacian with learned coefficient",
+  "atol": 3e-07,
+  "reference_max_absolute_errors": {
+    "1": {
+      "coefficient": 0.0,
+      "momentum": 0.0,
+      "prediction": 0.0,
+      "inputGradient": 7.450580596923828e-09
+    },
+    "3": {
+      "coefficient": 0.0,
+      "momentum": 4.470348358154297e-08,
+      "prediction": 0.0,
+      "inputGradient": 3.725290298461914e-09
+    }
+  },
+  "restart_exact": true,
+  "injected_rank_loss": {
+    "rank": 1,
+    "in_progress_update": 2,
+    "launcher_exit": 73,
+    "committed_update": 1,
+    "checkpoint_bytes_unchanged": true,
+    "fresh_job_final_state_exact": true
+  },
+  "rank_zero_only_storage": true,
+  "missing_file_error_collective": true,
+  "collective_shape_failure_recovered": true,
+  "empty_partitions_checked": true
+}

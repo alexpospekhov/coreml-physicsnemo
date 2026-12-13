@@ -1,0 +1,88 @@
+{
+  "manifestSHA256": "6881a72f3108e481b39becacded830858e1e0cb077dfae593ced29b97431e7f2",
+  "clientSHA256": "1277d7a66fb67d69dbf9a0870ff75857887e52fa02f0ada09cf5f9541e8cf419",
+  "atol": 2e-06,
+  "rtol": 2e-05,
+  "results": [
+    {
+      "case": "2d-mlp",
+      "device": "cpu",
+      "stateSHA256": "b872a145f90a1ca0a32f06eb8730bb8a3ecf8c1d011a92571357e09ff3e0fd7d",
+      "roundtripExact": true,
+      "maxOutputAbs": 4.689582056016661e-13,
+      "maxInputGradAbs": 1.3322676295501878e-15,
+      "maxParamGradAbs": 8.940696716308594e-08,
+      "parameterTensors": 36
+    },
+    {
+      "case": "2d-mlp",
+      "device": "gpu",
+      "stateSHA256": "b872a145f90a1ca0a32f06eb8730bb8a3ecf8c1d011a92571357e09ff3e0fd7d",
+      "roundtripExact": true,
+      "maxOutputAbs": 2.8421709430404007e-13,
+      "maxInputGradAbs": 1.3322676295501878e-15,
+      "maxParamGradAbs": 1.1920928955078125e-07,
+      "parameterTensors": 36
+    },
+    {
+      "case": "2d-exp_mlp",
+      "device": "cpu",
+      "stateSHA256": "1682fad278ca6d347366995d16ad84bf71c4384e7527aaeeddee71ed0f1b3843",
+      "roundtripExact": true,
+      "maxOutputAbs": 2.60770320892334e-08,
+      "maxInputGradAbs": 6.984919309616089e-10,
+      "maxParamGradAbs": 2.682209014892578e-07,
+      "parameterTensors": 41
+    },
+    {
+      "case": "2d-exp_mlp",
+      "device": "gpu",
+      "stateSHA256": "1682fad278ca6d347366995d16ad84bf71c4384e7527aaeeddee71ed0f1b3843",
+      "roundtripExact": true,
+      "maxOutputAbs": 2.9802322387695312e-08,
+      "maxInputGradAbs": 9.313225746154785e-10,
+      "maxParamGradAbs": 5.960464477539063e-08,
+      "parameterTensors": 41
+    },
+    {
+      "case": "3d-mlp",
+      "device": "cpu",
+      "stateSHA256": "0b8016088c091e4a3a3c9f031e9230d15cf567b3ff4764bc2e1998944b21d801",
+      "roundtripExact": true,
+      "maxOutputAbs": 3.410605131648481e-13,
+      "maxInputGradAbs": 1.1102230246251565e-15,
+      "maxParamGradAbs": 3.5762786865234375e-07,
+      "parameterTensors": 36
+    },
+    {
+      "case": "3d-mlp",
+      "device": "gpu",
+      "stateSHA256": "0b8016088c091e4a3a3c9f031e9230d15cf567b3ff4764bc2e1998944b21d801",
+      "roundtripExact": true,
+      "maxOutputAbs": 3.410605131648481e-13,
+      "maxInputGradAbs": 1.3322676295501878e-15,
+      "maxParamGradAbs": 8.940696716308594e-08,
+      "parameterTensors": 36
+    },
+    {
+      "case": "3d-exp_mlp",
+      "device": "cpu",
+      "stateSHA256": "09f31593cf5fe994bb2a998e91b49f3864cbcd9064662f7cefcc8d5e9ff85283",
+      "roundtripExact": true,
+      "maxOutputAbs": 2.2351741790771484e-08,
+      "maxInputGradAbs": 4.94765117764473e-10,
+      "maxParamGradAbs": 2.384185791015625e-07,
+      "parameterTensors": 41
+    },
+    {
+      "case": "3d-exp_mlp",
+      "device": "gpu",
+      "stateSHA256": "09f31593cf5fe994bb2a998e91b49f3864cbcd9064662f7cefcc8d5e9ff85283",
+      "roundtripExact": true,
+      "maxOutputAbs": 7.450580596923828e-09,
+      "maxInputGradAbs": 1.7462298274040222e-10,
+      "maxParamGradAbs": 5.960464477539063e-08,
+      "parameterTensors": 41
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "checkpoint_sha256": "4af6b789d53bb5213bb486b48ea649c58cdf45a7da8e2c8120794af4008423de",
+  "sigma": 0.5,
+  "annual_phase": [0.0, 1.0],
+  "perturbation_std": 1e-06,
+  "perturbation_seed": 0,
+  "inactive_channels_40_to_98_mae": 0.0,
+  "pytorch_mps_repeat_vs_mps": {
+    "mae": 0.0,
+    "max_abs": 0.0,
+    "relative_l2": 0.0
+  },
+  "pytorch_mps_perturbed_1e6_vs_mps": {
+    "mae": 0.098877,
+    "max_abs": 5.503534,
+    "relative_l2": 0.951653
+  },
+  "swift_coreai_sep_mod_vs_mps": {
+    "mae": 0.09540923054428276,
+    "max_abs": 5.179449558258057,
+    "relative_l2": 0.9226155551409947
+  }
+}

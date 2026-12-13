@@ -1,0 +1,70 @@
+{
+  "source": {
+    "url": "https://storage.googleapis.com/dm-meshgraphnets/cylinder_flow/test.tfrecord?generation=1622065371731707",
+    "records": [
+      {
+        "index": 0,
+        "offset": 0,
+        "size": 13912169,
+        "sha256": "c3c0cbab09a44cd02d9d8f43ae58bfe048530cb4ea3831371d2ba1bb032f893d"
+      }
+    ]
+  },
+  "weights": "initialized with torch.manual_seed(1493)",
+  "configuration": {
+    "input_dim_nodes": 6,
+    "input_dim_edges": 3,
+    "output_dim": 3,
+    "bistride_pos_dim": 2,
+    "num_mesh_levels": 3
+  },
+  "originalSHA256": "3a75beb8b97d79c74eafeb3e5b6172e5459e834cea69467a2c6b93094243a4c2",
+  "stateSHA256": "c21d572b77f9dc8af5999b888b64293821ca8b3c7db1db0b7f315a919bcd13ed",
+  "upstreamSparseMultiply": "scipy-csr",
+  "nodesPerLevel": [
+    1923,
+    954,
+    472,
+    233
+  ],
+  "edgesPerLevel": [
+    11070,
+    7984,
+    5770,
+    4424
+  ],
+  "hierarchyExactAsSets": true,
+  "strictStateEqual": true,
+  "atol": 4e-05,
+  "rtol": 0.0002,
+  "normalizedFeaturesFrom": "fece34424e030d4f49fc07615f63d459d48a4a2543525f2fbfd4ae19832bf410",
+  "torch": "2.10.0",
+  "meshClientSHA256": "45f066ba06918ae4768a9ba743423c0caf5a62122d0c93496d5ab77bcc46b8a5",
+  "networkClientSHA256": "165c8bb5699bb6bfa923284004e6293ded795d0322af08cc29778722296bb5fb",
+  "comparisons": [
+    {
+      "frame": 0,
+      "device": "cpu",
+      "maxAbs": 1.5497207641601562e-06,
+      "inputSHA256": "cb8dd9f8ec73d2cb6fa48f93ba930e831c786c64f002c67695b2f9c75ff69530"
+    },
+    {
+      "frame": 0,
+      "device": "gpu",
+      "maxAbs": 1.9073486328125e-06,
+      "inputSHA256": "cb8dd9f8ec73d2cb6fa48f93ba930e831c786c64f002c67695b2f9c75ff69530"
+    },
+    {
+      "frame": 299,
+      "device": "cpu",
+      "maxAbs": 1.5497207641601562e-06,
+      "inputSHA256": "05b2e6801c89165450e6c996182eb0287c5d1f2502714799f8fe7a332062be15"
+    },
+    {
+      "frame": 299,
+      "device": "gpu",
+      "maxAbs": 1.430511474609375e-06,
+      "inputSHA256": "05b2e6801c89165450e6c996182eb0287c5d1f2502714799f8fe7a332062be15"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "source": "https://nsf-ncar-era5.s3.amazonaws.com/e5.oper.an.sfc/201001/e5.oper.an.sfc.128_167_2t.ll025sc.2010010100_2010013123.nc",
+  "etag": "\"dd6e6ad91abb33a07c01fb2ab8e856ff-135\"",
+  "valid_time": "2010-01-02T12:00:00+00:00",
+  "shape": [
+    721,
+    1440
+  ],
+  "unit": "K",
+  "variable": "t2m",
+  "min_K": 221.22576904296875,
+  "max_K": 315.62615966796875,
+  "sha256": "00bb1f9588d17f7cbf2466c3d847276c3c91cbed1f4a48c7959d4e769346ab43",
+  "scope": "Verification reanalysis only. A complete corresponding CMIP6 initialization and preprocessing are required before scoring."
+}

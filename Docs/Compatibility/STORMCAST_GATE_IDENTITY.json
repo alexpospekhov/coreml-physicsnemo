@@ -1,0 +1,34 @@
+{
+  "checkpoint_sha256": "b7e545f7368c2fca3be7db34fd210c1691f4dc65c43d4aaf79f9c951986a2ce3",
+  "sigma": 8.0,
+  "vectors": [
+    "attention_shift",
+    "attention_scale",
+    "attention_gate",
+    "mlp_shift",
+    "mlp_scale",
+    "mlp_gate"
+  ],
+  "pytorch": {
+    "elements": 3838,
+    "mae_to_each_vector": [
+      0.31617864966392517,
+      0.70157390832901,
+      3.2059293886277374e-08,
+      0.3143562376499176,
+      0.7349677681922913,
+      0.7509226202964783
+    ]
+  },
+  "swift_coreai": {
+    "elements": 3838,
+    "mae_to_each_vector": [
+      2.2177701453074405e-08,
+      0.6484733819961548,
+      0.31617864966392517,
+      0.06716480106115341,
+      0.6345381736755371,
+      0.731123149394989
+    ]
+  }
+}

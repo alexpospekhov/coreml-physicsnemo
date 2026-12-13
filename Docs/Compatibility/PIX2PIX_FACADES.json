@@ -1,0 +1,120 @@
+{
+  "upstream": "7e08f49f0af9af547f5834abbdcb7c486e2a4f32",
+  "publisherRecipe": "2a7afba2895d52556dd5dfe07e8555ef657ced6f",
+  "modelURL": "https://efrosgans.eecs.berkeley.edu/pix2pix/models-pytorch/facades_label2photo.pth",
+  "archiveURL": "https://efrosgans.eecs.berkeley.edu/pix2pix/datasets/facades.tar.gz",
+  "checkpointSHA256": "f0f0d1cc1400b5d38f1f712ded5e90e438ffe03ceb6289374ec2dcfa146e05a6",
+  "datasetSHA256": "2f6b361ffb980763db3a7462bbe271c3a0f2ce6d8643f8534024e56681cf2f2a",
+  "convertedSHA256": "5c015841c4ddbe0cd438b74b522415d0a52c8fe6ef6e0c5d7369941be1b994f5",
+  "config": {
+    "family": "unet",
+    "inputChannels": 3,
+    "outputChannels": 3,
+    "dimension": 2,
+    "width": 64,
+    "downsampling": 8,
+    "upsampling": 8,
+    "residualBlocks": 0,
+    "activation": "relu",
+    "padding": "reflect",
+    "normalization": {
+      "kind": "batch",
+      "affine": true,
+      "trackRunning": true,
+      "epsilon": 1e-05,
+      "momentum": 0.1
+    },
+    "dropout": true
+  },
+  "trainedParameters": 54413955,
+  "strictWeightsExact": true,
+  "split": "test",
+  "direction": "B to A, RGB semantic facade labels to paired facade photos",
+  "preprocessing": "right 256 columns, RGB / 127.5 - 1, NCHW",
+  "evaluationMode": true,
+  "maeUnits": "RGB code levels on a 0\u2013255 scale before quantization; equal weight per component and pixel",
+  "torch": "2.10.0",
+  "atol": 0.0003,
+  "rtol": 0.0006,
+  "clientSHA256": "7dd097c920f7013fa35e67cea0f263c57e97880df6acf02a964d6706388e9277",
+  "cases": [
+    {
+      "member": "facades/test/1.jpg",
+      "memberSHA256": "f098b4a8d14db7df2a306513083786859ee6bcf29b2114f673fee59f3181d3ae",
+      "inputSHA256": "98bb638ffb992422f1f5f5e6a9eb969dfd5781762460be576f69d2464b57239a",
+      "shape": [
+        1,
+        3,
+        256,
+        256
+      ],
+      "torchVsPhotoMAE": 36.60849000865085,
+      "pristineSkipVsPyTorchMAE": 0.0,
+      "pristineSkipVsPhotoMAE": 36.60849000865085,
+      "devices": {
+        "cpu": {
+          "maxAbsNormalized": 7.152557373046875e-06,
+          "swiftVsPyTorchMAE": 4.1498276578642856e-05,
+          "swiftVsPhotoMAE": 36.60849565283847
+        },
+        "gpu": {
+          "maxAbsNormalized": 7.68899917602539e-06,
+          "swiftVsPyTorchMAE": 2.716803357727393e-05,
+          "swiftVsPhotoMAE": 36.6084897554759
+        }
+      }
+    },
+    {
+      "member": "facades/test/53.jpg",
+      "memberSHA256": "2a9fa688723cd0ca778320284faf29bc62e865464d8d08dfc73539b201a72b9f",
+      "inputSHA256": "c6e3082f1c52a1a96014540e04ed48a3cf771afd0e266f6c35cd0b86526b19ce",
+      "shape": [
+        1,
+        3,
+        256,
+        256
+      ],
+      "torchVsPhotoMAE": 29.7812958626926,
+      "pristineSkipVsPyTorchMAE": 0.0,
+      "pristineSkipVsPhotoMAE": 29.7812958626926,
+      "devices": {
+        "cpu": {
+          "maxAbsNormalized": 4.231929779052734e-06,
+          "swiftVsPyTorchMAE": 3.276156660291917e-05,
+          "swiftVsPhotoMAE": 29.781291839985087
+        },
+        "gpu": {
+          "maxAbsNormalized": 2.522021532058716e-06,
+          "swiftVsPyTorchMAE": 2.3024556545792052e-05,
+          "swiftVsPhotoMAE": 29.781295942029672
+        }
+      }
+    },
+    {
+      "member": "facades/test/101.jpg",
+      "memberSHA256": "d1a2fc36dcd2c620aa54593ee70e950d691a37509edb302acd5f874d5aa474af",
+      "inputSHA256": "bef5db704b86694bfdacc17af8b6a70f26b3910c5926278c3c5844a73f3ed6f0",
+      "shape": [
+        1,
+        3,
+        256,
+        256
+      ],
+      "torchVsPhotoMAE": 41.76637104784727,
+      "pristineSkipVsPyTorchMAE": 0.0,
+      "pristineSkipVsPhotoMAE": 41.76637104784727,
+      "devices": {
+        "cpu": {
+          "maxAbsNormalized": 2.1588057279586792e-05,
+          "swiftVsPyTorchMAE": 7.411528023148345e-05,
+          "swiftVsPhotoMAE": 41.76634524973613
+        },
+        "gpu": {
+          "maxAbsNormalized": 7.599592208862305e-06,
+          "swiftVsPyTorchMAE": 4.026369928911144e-05,
+          "swiftVsPhotoMAE": 41.766362730057196
+        }
+      }
+    }
+  ]
+}

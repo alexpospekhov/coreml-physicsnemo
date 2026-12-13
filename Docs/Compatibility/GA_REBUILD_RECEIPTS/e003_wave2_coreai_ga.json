@@ -1,0 +1,488 @@
+{
+  "mode": "cpu_export_and_inspect",
+  "count": 14,
+  "models": {
+    "CorrDiff-CMIP6-Regression": {
+      "asset": "cmip6-regression-v3/CorrDiff-CMIP6-Regression.aimodel",
+      "checkpoint_sha256": "eb65a2a0e3030ba54b2f67faf394cf8beb8f092c5d1280355853f707810d6070",
+      "functions": [
+        {
+          "name": "main",
+          "outputs": [
+            {
+              "type": "NDArray (Float32, 1 \u00d7 75 \u00d7 768 \u00d7 1536)",
+              "name": "estimate"
+            }
+          ],
+          "inputs": [
+            {
+              "name": "weather",
+              "type": "NDArray (Float32, 1 \u00d7 231 \u00d7 768 \u00d7 1536)"
+            }
+          ]
+        }
+      ],
+      "asset_files": {
+        "main.hash": "66c4d501016a865128cdc0ce7fc911feb8e343312655b71faefd530caedb519d",
+        "main.mlirb": "067280e26a799788b6d555eece992d8b19e9eaafb43cb1cc1e9fefc077d6ab0f",
+        "metadata.json": "22710b3012a396c956eed944e8c151924510c2a0a6385e569216a73788eea448"
+      },
+      "size_mb": 334.65
+    },
+    "CorrDiff-CMIP6-Diffusion": {
+      "asset": "cmip6-diffusion-v3/CorrDiff-CMIP6-Diffusion.aimodel",
+      "checkpoint_sha256": "07fe6e5029d8c1cac3dfe2b5dedade6e1538369327094b28ddc07844ae4c8e80",
+      "functions": [
+        {
+          "name": "main",
+          "inputs": [
+            {
+              "name": "state",
+              "type": "NDArray (Float32, 1 \u00d7 75 \u00d7 768 \u00d7 1536)"
+            },
+            {
+              "type": "NDArray (Float32, 1)",
+              "name": "sigma"
+            },
+            {
+              "name": "condition",
+              "type": "NDArray (Float32, 1 \u00d7 306 \u00d7 768 \u00d7 1536)"
+            }
+          ],
+          "outputs": [
+            {
+              "name": "estimate",
+              "type": "NDArray (Float32, 1 \u00d7 75 \u00d7 768 \u00d7 1536)"
+            }
+          ]
+        }
+      ],
+      "asset_files": {
+        "main.hash": "52a8ddd587a98c9c3d32d49b9d97a64286c1d0d78c4b2e58baaf20c3f9b1c964",
+        "main.mlirb": "be715271530ae359ac8207823c3ca57b189e71b9e859d66b1e926a241ec3809e",
+        "metadata.json": "bc3a0e3e9c5515ce010c43831b36108dc251ff2e33a3a398c5b996269dca8b73"
+      },
+      "size_mb": 335.01
+    },
+    "CorrDiff-REA6-Regression": {
+      "asset": "rea6-regression-01/CorrDiff-REA6-Regression.aimodel",
+      "checkpoint_sha256": "e4302c6e36dd40af1a353c236b2b857800f7a6252dc6e1e83a59576879db766e",
+      "functions": [
+        {
+          "outputs": [
+            {
+              "type": "NDArray (Float32, 1 \u00d7 45 \u00d7 256 \u00d7 256)",
+              "name": "estimate"
+            }
+          ],
+          "inputs": [
+            {
+              "name": "weather",
+              "type": "NDArray (Float32, 1 \u00d7 59 \u00d7 256 \u00d7 256)"
+            },
+            {
+              "name": "time",
+              "type": "NDArray (Float32, 1)"
+            }
+          ],
+          "name": "main"
+        }
+      ],
+      "asset_files": {
+        "main.hash": "7fa978aa7c48744af20dca654dba776371d308d9d15a9d6939ad99f2382850ed",
+        "main.mlirb": "1869764d47a975d42252714f0723277673b859368f524034293661aa180772e2",
+        "metadata.json": "a20e2165bd6faa41b483f55c4929fcd98fee4c0641db08ecfc90f769da36c4e8"
+      },
+      "size_mb": 407.53
+    },
+    "CorrDiff-REA6-Diffusion": {
+      "asset": "rea6-diffusion-01/CorrDiff-REA6-Diffusion.aimodel",
+      "checkpoint_sha256": "ee6fcd02b438f99dc7a4caea32e287060b2c3bac1410c15e51621429b0a44e1d",
+      "functions": [
+        {
+          "inputs": [
+            {
+              "name": "state",
+              "type": "NDArray (Float32, 1 \u00d7 45 \u00d7 256 \u00d7 256)"
+            },
+            {
+              "name": "sigma",
+              "type": "NDArray (Float32, 1)"
+            },
+            {
+              "type": "NDArray (Float32, 1 \u00d7 59 \u00d7 256 \u00d7 256)",
+              "name": "condition"
+            }
+          ],
+          "name": "main",
+          "outputs": [
+            {
+              "type": "NDArray (Float32, 1 \u00d7 45 \u00d7 256 \u00d7 256)",
+              "name": "denoised"
+            }
+          ]
+        }
+      ],
+      "asset_files": {
+        "main.hash": "6f330eaed218c1a015fef84dd6f02d314e17c9d32775a83f619b02381bc5845f",
+        "main.mlirb": "5736431a3bb67033400d109a2ee3cbfc1bb196ba14beaa76a9404349963ed7d5",
+        "metadata.json": "d6286e88ea294ae3c57c62e2c13fd8ce44f7942fe0f35a29bfffd9800f0eb7cf"
+      },
+      "size_mb": 711.85
+    },
+    "CorrDiff-REA2-Regression": {
+      "asset": "rea2-regression/CorrDiff-REA2-Regression.aimodel",
+      "checkpoint_sha256": "b3dbcbe7695dfd5a565d45c3312d61d7812363fff09bbcd03e8e395f54cdcc49",
+      "functions": [
+        {
+          "inputs": [
+            {
+              "name": "weather",
+              "type": "NDArray (Float32, 1 \u00d7 57 \u00d7 256 \u00d7 256)"
+            },
+            {
+              "name": "time",
+              "type": "NDArray (Float32, 1)"
+            }
+          ],
+          "outputs": [
+            {
+              "name": "estimate",
+              "type": "NDArray (Float32, 1 \u00d7 22 \u00d7 256 \u00d7 256)"
+            }
+          ],
+          "name": "main"
+        }
+      ],
+      "asset_files": {
+        "main.hash": "ab3629b2d6c25cee2da43b4b332b48aa8bd010c1bc0ccf7519f2f1a45117c51d",
+        "main.mlirb": "44ce653f08f565bf5c19960199984bd49b76adbbe8fa7f9feae591f1c47a8d6f",
+        "metadata.json": "b35c43adacd34994ce135187dd5ace6a6e3b42a105caab3af0eddf2488d4cbf0"
+      },
+      "size_mb": 407.19
+    },
+    "CorrDiff-REA2-Diffusion": {
+      "asset": "rea2-diffusion/CorrDiff-REA2-Diffusion.aimodel",
+      "checkpoint_sha256": "db802bc678d67db9db668ff7143c9b34d9a3b7f97993a4cb415eb6e2867d46ea",
+      "functions": [
+        {
+          "outputs": [
+            {
+              "name": "denoised",
+              "type": "NDArray (Float32, 1 \u00d7 22 \u00d7 256 \u00d7 256)"
+            }
+          ],
+          "name": "main",
+          "inputs": [
+            {
+              "type": "NDArray (Float32, 1 \u00d7 22 \u00d7 256 \u00d7 256)",
+              "name": "state"
+            },
+            {
+              "name": "sigma",
+              "type": "NDArray (Float32, 1)"
+            },
+            {
+              "name": "condition",
+              "type": "NDArray (Float32, 1 \u00d7 57 \u00d7 256 \u00d7 256)"
+            }
+          ]
+        }
+      ],
+      "asset_files": {
+        "main.hash": "1fc2dac8bd1dbbe6c8ff9e4b76f56e1477662d1d3ce20840cf44ace142bf5bed",
+        "main.mlirb": "b06056b255595f5f96a444cfffb029a6ef80e3623ec0778a2e08d62122272b7e",
+        "metadata.json": "ee30e14f3c3ff5d3cf30a618bb669505fd1ea9726bea5f4574d13e0319ba4e2e"
+      },
+      "size_mb": 711.26
+    },
+    "CorrDiff-ERA5-HRRR": {
+      "asset": "corrdiff-era5-hrrr/CorrDiff-ERA5-HRRR.aimodel",
+      "checkpoint_sha256": "bee5280f927e5991e2159a246e57267e5a2b311a1dbfc4db2ad5e2ba38a819c6",
+      "functions": [
+        {
+          "name": "main",
+          "inputs": [
+            {
+              "name": "x",
+              "type": "NDArray (Float32, 1 \u00d7 129 \u00d7 256 \u00d7 256)"
+            },
+            {
+              "type": "NDArray (Float32, 1)",
+              "name": "t"
+            },
+            {
+              "type": "NDArray (Float32, 1 \u00d7 4)",
+              "name": "condition"
+            }
+          ],
+          "outputs": [
+            {
+              "type": "NDArray (Float32, 1 \u00d7 99 \u00d7 256 \u00d7 256)",
+              "name": "y"
+            }
+          ]
+        }
+      ],
+      "asset_files": {
+        "main.hash": "9c3eea32685611eaad3ddf00832c3b4a741d665ab77ca7f9090bed2852fe0a07",
+        "main.mlirb": "d3ab25088307152e0874b4d3d1dccaa450983d8a260f319027e475887ff4d5aa",
+        "metadata.json": "3eaaac2b587c85cfe7f20e16c0a7e1dc7bdb0547572a7b844385a1bb415d2b86"
+      },
+      "size_mb": 2722.54
+    },
+    "CorrDiff-ERA5-HRRR-Distil": {
+      "asset": "corrdiff-era5-hrrr-distil/CorrDiff-ERA5-HRRR-Distil.aimodel",
+      "checkpoint_sha256": "688184d7d0449069da3a92e69b2e50b61bd65a77cc7f4a68f1e0b962b27f78ff",
+      "functions": [
+        {
+          "name": "main",
+          "inputs": [
+            {
+              "name": "noise",
+              "type": "NDArray (Float32, 1 \u00d7 99 \u00d7 256 \u00d7 256)"
+            },
+            {
+              "type": "NDArray (Float32, 1 \u00d7 30 \u00d7 256 \u00d7 256)",
+              "name": "cond_concat"
+            },
+            {
+              "type": "NDArray (Float32, 1 \u00d7 4)",
+              "name": "cond_vec"
+            }
+          ],
+          "outputs": [
+            {
+              "name": "sample",
+              "type": "NDArray (Float32, 1 \u00d7 99 \u00d7 256 \u00d7 256)"
+            }
+          ]
+        }
+      ],
+      "asset_files": {
+        "main.hash": "c21f124d73da9859f714a7a7f58f0b60e2b71b10fbd6b5676411370572b990fa",
+        "main.mlirb": "551752bf58ac54634899026b9504e40c7ad15529ec2246758b76954d724190f6",
+        "metadata.json": "09d3376fc27ef1265d5fda49289d18f59e32c6323a3a6364546e37341fa89854"
+      },
+      "size_mb": 2781.65
+    },
+    "StormCast-v1-UNet": {
+      "asset": "stormcast-v1-unet/StormCast-v1-UNet.aimodel",
+      "checkpoint_sha256": "2c737abecbe921bc532cfa9189873c5a3e8dd45cf5c6739e028f845d7a7a7f1e",
+      "functions": [
+        {
+          "outputs": [
+            {
+              "name": "estimate",
+              "type": "NDArray (Float32, 1 \u00d7 99 \u00d7 512 \u00d7 640)"
+            }
+          ],
+          "name": "main",
+          "inputs": [
+            {
+              "type": "NDArray (Float32, 1 \u00d7 127 \u00d7 512 \u00d7 640)",
+              "name": "weather"
+            }
+          ]
+        }
+      ],
+      "asset_files": {
+        "main.hash": "a5f8f145aa5de2391f1e137505474804c83b07af643ff3371a3e96a6759f47d7",
+        "main.mlirb": "685a8ad0d9744f1d4f198f8953ca1daf56b364f247e75329bdc6c727f43ec416",
+        "metadata.json": "4b9f1dbd3f9b18e18106b76973b466d13c6b664cdf4685be1ef7788de7cdb481"
+      },
+      "size_mb": 315.05
+    },
+    "StormCast-v1-EDM": {
+      "asset": "stormcast-v1-edm/StormCast-v1-EDM.aimodel",
+      "checkpoint_sha256": "28b1c4694279c6e01a1380d5b1f7ff4cc670974c4fed225787b125ee345d95e1",
+      "functions": [
+        {
+          "name": "main",
+          "outputs": [
+            {
+              "type": "NDArray (Float32, 1 \u00d7 99 \u00d7 512 \u00d7 640)",
+              "name": "denoised"
+            }
+          ],
+          "inputs": [
+            {
+              "name": "state",
+              "type": "NDArray (Float32, 1 \u00d7 99 \u00d7 512 \u00d7 640)"
+            },
+            {
+              "name": "condition",
+              "type": "NDArray (Float32, 1 \u00d7 200 \u00d7 512 \u00d7 640)"
+            },
+            {
+              "name": "sigma",
+              "type": "NDArray (Float32, 1)"
+            }
+          ]
+        }
+      ],
+      "asset_files": {
+        "main.hash": "acb1e323ae1fa98325ea4f3d58020b79943c88f84ac774ccad4059f5401c1994",
+        "main.mlirb": "fee4f7d2617026541b91cb31a5153b8ae31e3e05ffb10f227e4c85d96523a1d0",
+        "metadata.json": "5917636d121bc7b7ffccaccebfb86be4ffa68c35b94b543b1762b6eefff3c784"
+      },
+      "size_mb": 484.94
+    },
+    "StormCast-CONUS-high": {
+      "asset": "stormcast-metal-separated/StormCast-CONUS-high.aimodel",
+      "checkpoint_sha256": "b7e545f7368c2fca3be7db34fd210c1691f4dc65c43d4aaf79f9c951986a2ce3",
+      "functions": [
+        {
+          "name": "main",
+          "inputs": [
+            {
+              "name": "state",
+              "type": "NDArray (Float32, 1 \u00d7 99 \u00d7 1024 \u00d7 1792)"
+            },
+            {
+              "name": "sigma",
+              "type": "NDArray (Float32, 1)"
+            },
+            {
+              "type": "NDArray (Float32, 1 \u00d7 129 \u00d7 1024 \u00d7 1792)",
+              "name": "weather"
+            },
+            {
+              "name": "clock",
+              "type": "NDArray (Float32, 1 \u00d7 2)"
+            }
+          ],
+          "outputs": [
+            {
+              "type": "NDArray (Float32, 1 \u00d7 99 \u00d7 1024 \u00d7 1792)",
+              "name": "denoised"
+            }
+          ]
+        }
+      ],
+      "asset_files": {
+        "main.hash": "c3106d5a78dfab26f75ea3ff983741efb5db4c0430f5e7bbb1ec1164cd3cfe73",
+        "main.mlirb": "e4274a8e84b675a378a0db565384b20712d48be4a71ff01fe1d8e3becc47df87",
+        "metadata.json": "d200de5850e5ce13ec74e6413c1a10b0a5572f6a43023ba7a7db8de0d574fc3f"
+      },
+      "size_mb": 1063.1
+    },
+    "StormCast-CONUS-pz-low": {
+      "asset": "stormcast-pz-low/StormCast-CONUS-pz-low.aimodel",
+      "checkpoint_sha256": "c21febe0799f52d222b25b9086a5f6673807954a28eb9ae31befbb8f4dcb7980",
+      "functions": [
+        {
+          "outputs": [
+            {
+              "name": "denoised",
+              "type": "NDArray (Float32, 1 \u00d7 99 \u00d7 1024 \u00d7 1792)"
+            }
+          ],
+          "inputs": [
+            {
+              "type": "NDArray (Float32, 1 \u00d7 99 \u00d7 1024 \u00d7 1792)",
+              "name": "state"
+            },
+            {
+              "name": "sigma",
+              "type": "NDArray (Float32, 1)"
+            },
+            {
+              "type": "NDArray (Float32, 1 \u00d7 129 \u00d7 1024 \u00d7 1792)",
+              "name": "weather"
+            },
+            {
+              "type": "NDArray (Float32, 1 \u00d7 2)",
+              "name": "clock"
+            }
+          ],
+          "name": "main"
+        }
+      ],
+      "asset_files": {
+        "main.hash": "3b3bc27f5dd7b5d19e63f3be33479c2d5d1de5c271f325692e769b11aa440cc3",
+        "main.mlirb": "cfc6dbd08a4b035155fbd0e348a50df193159f2b0bdc2dce21eeda7d4c50c136",
+        "metadata.json": "1d0214bcc6431027240ae8c98e2042f0de54110aece3cc63bced9f5b35d5e174"
+      },
+      "size_mb": 1063.1
+    },
+    "StormCast-CONUS-tq-low": {
+      "asset": "stormcast-tq-low/StormCast-CONUS-tq-low.aimodel",
+      "checkpoint_sha256": "1f48a6f65591493ca2a975993b2460d7aa6b0f37b4dfebcd9da65dc1b64fd0fe",
+      "functions": [
+        {
+          "outputs": [
+            {
+              "type": "NDArray (Float32, 1 \u00d7 99 \u00d7 1024 \u00d7 1792)",
+              "name": "denoised"
+            }
+          ],
+          "inputs": [
+            {
+              "name": "state",
+              "type": "NDArray (Float32, 1 \u00d7 99 \u00d7 1024 \u00d7 1792)"
+            },
+            {
+              "type": "NDArray (Float32, 1)",
+              "name": "sigma"
+            },
+            {
+              "type": "NDArray (Float32, 1 \u00d7 129 \u00d7 1024 \u00d7 1792)",
+              "name": "weather"
+            },
+            {
+              "name": "clock",
+              "type": "NDArray (Float32, 1 \u00d7 2)"
+            }
+          ],
+          "name": "main"
+        }
+      ],
+      "asset_files": {
+        "main.hash": "365bae452dbe31bed92ab4ad1bf8ed6f445a3cc7f8cc28e9669d6079c9e1b7d5",
+        "main.mlirb": "8f536e628aa2c39570b2903911215d788b729558acdf0095fcf6aeddfdfc7938",
+        "metadata.json": "a0fe2a7ba124dfa8c7f4248b0504902956597fbb3ff511a8c919f4d21b700d76"
+      },
+      "size_mb": 1063.1
+    },
+    "StormCast-CONUS-uv-low": {
+      "asset": "stormcast-uv-low/StormCast-CONUS-uv-low.aimodel",
+      "checkpoint_sha256": "4af6b789d53bb5213bb486b48ea649c58cdf45a7da8e2c8120794af4008423de",
+      "functions": [
+        {
+          "name": "main",
+          "inputs": [
+            {
+              "name": "state",
+              "type": "NDArray (Float32, 1 \u00d7 99 \u00d7 1024 \u00d7 1792)"
+            },
+            {
+              "name": "sigma",
+              "type": "NDArray (Float32, 1)"
+            },
+            {
+              "name": "weather",
+              "type": "NDArray (Float32, 1 \u00d7 129 \u00d7 1024 \u00d7 1792)"
+            },
+            {
+              "name": "clock",
+              "type": "NDArray (Float32, 1 \u00d7 2)"
+            }
+          ],
+          "outputs": [
+            {
+              "name": "denoised",
+              "type": "NDArray (Float32, 1 \u00d7 99 \u00d7 1024 \u00d7 1792)"
+            }
+          ]
+        }
+      ],
+      "asset_files": {
+        "main.hash": "eccae533685f8416194875a5b088f62492bbc2a463e1eb9a2442a141f4bda1d0",
+        "main.mlirb": "b354a2ac1fff3cdb673ecf065266e72399d11c612eb1f4521848b481c0d94a08",
+        "metadata.json": "aab631bb2d0d70b46af261bcab3fe9e1f0f1fb61498ec2d384308a2445ade596"
+      },
+      "size_mb": 1063.1
+    }
+  }
+}

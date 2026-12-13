@@ -1,0 +1,190 @@
+{
+  "checkpoint_sha256": "eb98f399a050a8f8a24919335c61642e4a835bd4044f7e21abec231aa31fd82c",
+  "case_sha256": "592e75283ec3e784238c4d28f22677e678278e55f7cf80f899b34cb26b81a2a5",
+  "input_fp16_sha256": [
+    "6ec44dc3b6ebb3195caddfa4d7df32295ba99af0bdb78fa6e2372149c22ae99e",
+    "f004baaa60773d024c5036c79cb22c96222a17b213dde4ce85d746ca764c0f16"
+  ],
+  "batch": 1,
+  "points": 1024,
+  "precision": "fp16",
+  "weights_sha256": "0d18223968dc4e2dc79ddd821460b70640ea414795c4219896c2b385942f7cdb",
+  "chip": "Apple M3 Max",
+  "macos": "27.3",
+  "worker_sha256": "93023bd9258821c75deff6c64b29879a8373f2137d2ca6b0a6e4f2f76c6f0bbe",
+  "compiled_graph_sha256": "0812fc17ef9bf790c37eb49ad1c25b74c41ef05cd026a9b2a3ede239dc75c482",
+  "power_trace_sha256": "2ec16dc7f4abec844adbc6fe12128e9e598573a3f9aa7607c6f2191c7c0b79dd",
+  "energy_domain": "macmon sys_power, gross system sensor, linear interpolation",
+  "trials": [
+    {
+      "policy": "ane",
+      "start_epoch": 1795041176.778942,
+      "end_epoch": 1795041180.783414,
+      "predictions": 106,
+      "power_samples": 19,
+      "median_ms": 37.72400000161724,
+      "mean_ms": 37.77667806667214,
+      "mean_W": {
+        "cpu_power": 7.487741473684211,
+        "gpu_power": 0.6266338421052632,
+        "ane_power": 3.416062947368421,
+        "sys_power": 31.534195842105262
+      },
+      "system_J_per_prediction": 1.152466027369054,
+      "max_abs_vs_reference": 0.42717278
+    },
+    {
+      "policy": "gpu",
+      "start_epoch": 1795041181.0048919,
+      "end_epoch": 1795041185.009039,
+      "predictions": 441,
+      "power_samples": 19,
+      "median_ms": 9.00316666229628,
+      "mean_ms": 9.07874546475606,
+      "mean_W": {
+        "cpu_power": 8.154505842105262,
+        "gpu_power": 33.22642652631579,
+        "ane_power": 0.6525414736842106,
+        "sys_power": 78.27247426315789
+      },
+      "system_J_per_prediction": 0.6877632807144305,
+      "max_abs_vs_reference": 0.6295681
+    },
+    {
+      "policy": "all",
+      "start_epoch": 1795041185.258621,
+      "end_epoch": 1795041189.266195,
+      "predictions": 440,
+      "power_samples": 19,
+      "median_ms": 9.037333336891606,
+      "mean_ms": 9.107117329569354,
+      "mean_W": {
+        "cpu_power": 11.187768368421052,
+        "gpu_power": 33.57949136842105,
+        "ane_power": 0.640613894736842,
+        "sys_power": 105.74814378947369
+      },
+      "system_J_per_prediction": 0.9638330362017499,
+      "max_abs_vs_reference": 0.6295681
+    },
+    {
+      "policy": "gpu",
+      "start_epoch": 1795041189.4915,
+      "end_epoch": 1795041193.493483,
+      "predictions": 438,
+      "power_samples": 19,
+      "median_ms": 8.978791669505881,
+      "mean_ms": 9.13597450525974,
+      "mean_W": {
+        "cpu_power": 8.936288789473684,
+        "gpu_power": 33.63322194736842,
+        "ane_power": 0.6520190526315789,
+        "sys_power": 106.09153342105263
+      },
+      "system_J_per_prediction": 0.9724200173963657,
+      "max_abs_vs_reference": 0.6295681
+    },
+    {
+      "policy": "all",
+      "start_epoch": 1795041193.748944,
+      "end_epoch": 1795041197.75251,
+      "predictions": 438,
+      "power_samples": 19,
+      "median_ms": 9.092624997720122,
+      "mean_ms": 9.139499238836548,
+      "mean_W": {
+        "cpu_power": 11.488993789473684,
+        "gpu_power": 34.493872789473684,
+        "ane_power": 0.6346284210526316,
+        "sys_power": 111.24290278947369
+      },
+      "system_J_per_prediction": 1.0137616990601728,
+      "max_abs_vs_reference": 0.6295681
+    },
+    {
+      "policy": "ane",
+      "start_epoch": 1795041197.954204,
+      "end_epoch": 1795041201.967529,
+      "predictions": 106,
+      "power_samples": 19,
+      "median_ms": 37.764645832794486,
+      "mean_ms": 37.8604154876776,
+      "mean_W": {
+        "cpu_power": 4.914938052631579,
+        "gpu_power": 0.7877361578947368,
+        "ane_power": 3.398699842105263,
+        "sys_power": 66.87242752631579
+      },
+      "system_J_per_prediction": 2.6851069168500916,
+      "max_abs_vs_reference": 0.42717278
+    },
+    {
+      "policy": "all",
+      "start_epoch": 1795041202.228095,
+      "end_epoch": 1795041206.235563,
+      "predictions": 419,
+      "power_samples": 19,
+      "median_ms": 9.229625000443775,
+      "mean_ms": 9.563699980010224,
+      "mean_W": {
+        "cpu_power": 5.749340421052631,
+        "gpu_power": 33.00852357894737,
+        "ane_power": 0.6060132105263157,
+        "sys_power": 76.35069642105263
+      },
+      "system_J_per_prediction": 0.7086476825077288,
+      "max_abs_vs_reference": 0.6295681
+    },
+    {
+      "policy": "ane",
+      "start_epoch": 1795041206.43709,
+      "end_epoch": 1795041210.450892,
+      "predictions": 106,
+      "power_samples": 19,
+      "median_ms": 37.788999998156214,
+      "mean_ms": 37.8649355347388,
+      "mean_W": {
+        "cpu_power": 8.355975842105263,
+        "gpu_power": 0.7635684736842105,
+        "ane_power": 3.380676052631579,
+        "sys_power": 62.28825657894737
+      },
+      "system_J_per_prediction": 2.430803479107566,
+      "max_abs_vs_reference": 0.42717278
+    },
+    {
+      "policy": "gpu",
+      "start_epoch": 1795041210.7105289,
+      "end_epoch": 1795041214.719054,
+      "predictions": 443,
+      "power_samples": 19,
+      "median_ms": 9.022458332765382,
+      "mean_ms": 9.047789221182628,
+      "mean_W": {
+        "cpu_power": 7.117223052631579,
+        "gpu_power": 34.68945147368421,
+        "ane_power": 0.6348278421052632,
+        "sys_power": 80.27837494736842
+      },
+      "system_J_per_prediction": 0.7212687961889771,
+      "max_abs_vs_reference": 0.6295681
+    }
+  ],
+  "aggregates": {
+    "ane": {
+      "median_ms": 37.764645832794486,
+      "system_J_per_prediction": 2.430803479107566,
+      "max_abs_vs_reference": 0.42717278
+    },
+    "gpu": {
+      "median_ms": 9.00316666229628,
+      "system_J_per_prediction": 0.7212687961889771,
+      "max_abs_vs_reference": 0.6295681
+    },
+    "all": {
+      "median_ms": 9.092624997720122,
+      "system_J_per_prediction": 0.9638330362017499,
+      "max_abs_vs_reference": 0.6295681
+    }
+  }
+}

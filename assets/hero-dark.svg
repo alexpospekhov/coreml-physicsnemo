@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="1200" height="390" role="img">
+  <title>PhysicsNeMo on Apple Silicon</title>
+  <desc>All 32 NVIDIA PhysicsNeMo 2.1.1 architectures in Swift + MLX and 26 checkpoints in Core AI.</desc>
+  <rect x="1" y="1" width="1198" height="388" rx="18" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="48.0" y="34.0" width="268.0" height="32.0" rx="16.0" fill="#12261e" stroke="#3fb950" stroke-width="1.2"/>
+  <text x="182.0" y="55.4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#3fb950" text-anchor="middle">32/32 SWIFT + MLX MODELS</text>
+  <rect x="330.0" y="34.0" width="254.0" height="32.0" rx="16.0" fill="#122138" stroke="#58a6ff" stroke-width="1.2"/>
+  <text x="457.0" y="55.4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#58a6ff" text-anchor="middle">26 CORE AI CHECKPOINTS</text>
+  <rect x="598.0" y="34.0" width="254.0" height="32.0" rx="16.0" fill="#2b2111" stroke="#d29922" stroke-width="1.2"/>
+  <text x="725.0" y="55.4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600" fill="#d29922" text-anchor="middle">APPLE M3 MAX 48 GB UMA</text>
+  <text x="48.0" y="126.0" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" fill="#e6edf3" text-anchor="start">PhysicsNeMo on Apple Silicon</text>
+  <text x="48.0" y="164.0" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="20" font-weight="400" fill="#8b949e" text-anchor="start">All 32 NVIDIA PhysicsNeMo 2.1.1 architectures in Swift + MLX and 26 checkpoints in Core AI.</text>
+  <rect x="48" y="192" width="354" height="120" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="48" y="192" width="6" height="120" rx="3" fill="#3fb950"/>
+  <text x="70.0" y="224.0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#3fb950" text-anchor="start">SWIFT + MLX FRAMEWORK</text>
+  <text x="70.0" y="264.0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="25" font-weight="700" fill="#e6edf3" text-anchor="start">32 / 32 (0 unmapped)</text>
+  <text x="70.0" y="294.0" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#8b949e" text-anchor="start">Forward + VJP · safetensors</text>
+  <rect x="422" y="192" width="354" height="120" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="422" y="192" width="6" height="120" rx="3" fill="#58a6ff"/>
+  <text x="444.0" y="224.0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#58a6ff" text-anchor="start">CORE AI METAL GPU</text>
+  <text x="444.0" y="264.0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="25" font-weight="700" fill="#e6edf3" text-anchor="start">8.4 - 295.3 ms</text>
+  <text x="444.0" y="294.0" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#8b949e" text-anchor="start">DLWP · Transolver · FourCastNet</text>
+  <rect x="796" y="192" width="354" height="120" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="796" y="192" width="6" height="120" rx="3" fill="#d29922"/>
+  <text x="818.0" y="224.0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#d29922" text-anchor="start">707.6M CORRDIFF DIT</text>
+  <text x="818.0" y="264.0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="25" font-weight="700" fill="#e6edf3" text-anchor="start">5.28e-07 MAE</text>
+  <text x="818.0" y="294.0" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#8b949e" text-anchor="start">Custom natten2d_rope Metal</text>
+  <rect x="48" y="330" width="1104" height="36" rx="10" fill="#1c2128" stroke="#30363d" stroke-width="1"/>
+  <circle cx="72" cy="348" r="6" fill="#58a6ff"/>
+  <text x="86.0" y="354.0" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="start">Core AI Metal GPU: 100% GPU (0 ANE intervals, xctrace)</text>
+  <circle cx="554" cy="348" r="6" fill="#3fb950"/>
+  <text x="568.0" y="354.0" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="start">Swift 6.4 SDK: CoreAISession</text>
+  <circle cx="872" cy="348" r="6" fill="#d29922"/>
+  <text x="886.0" y="354.0" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#e6edf3" text-anchor="start">4 upstream bugs (#2300-2302)</text>
+</svg>

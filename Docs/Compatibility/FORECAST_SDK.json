@@ -1,0 +1,14 @@
+{
+  "launch": "Swift interpreter, SDK and client sources together",
+  "catalog_sha256": "ea460d9d457b0fbb78a48848b2b644d3cebfefc2f4f918f1f950295bb9f7e17f",
+  "input_sha256": "cdaa7739d689f568147782d9898415cf6ab2536608984cb0f40ea097c6983e26",
+  "output_sha256": "04cdc3470a859d92c8599169f5b123c381860c49066facf8bbf0571b3587081d",
+  "repeat_sha256": "04cdc3470a859d92c8599169f5b123c381860c49066facf8bbf0571b3587081d",
+  "time": "2018-01-01T06:00Z",
+  "variable": "t2m",
+  "unit": "K",
+  "sites": 1036800,
+  "max_difference_from_python_coreml_K": 0.170654296875,
+  "mae_from_python_coreml_K": 0.013861539773643017,
+  "compiled_cache_entries": 1
+}

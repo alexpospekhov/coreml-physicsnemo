@@ -1,0 +1,20 @@
+{
+  "source_checkpoint_sha256": "b7e545f7368c2fca3be7db34fd210c1691f4dc65c43d4aaf79f9c951986a2ce3",
+  "matched_qkv_values": 28311552,
+  "token_grid": [
+    256,
+    448
+  ],
+  "source_local_kernel": [
+    31,
+    31
+  ],
+  "preview_token_grid": [
+    64,
+    64
+  ],
+  "global_softmax_ops": 16,
+  "preview_position_equals_flat_prefix": true,
+  "preview_position_difference_count_vs_upper_left": 3096268,
+  "compiled_mil_sha256": "da6ff0cb044d5ab3e28e1336c9341b6bc5e71ae6dbda5140490c4f6180a841a6"
+}

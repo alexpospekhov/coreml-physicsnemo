@@ -1,0 +1,97 @@
+{
+  "client_sha256": "5cdd16bed7a4cc474357ab55fa3da02dde73ad366815e7db547a482c6e4f84a3",
+  "cases": [
+    {
+      "kind": "regression",
+      "preference": "gpu",
+      "reference_sha256": "d2680050c3e65454d94528d912b5ebd4a0993518b7f7b093bc8d44c2cb45920c",
+      "output_sha256": [
+        "66b5a703d1f8a483ddf830d1455fffef7de13bffd4994b284669d003c9b6d2c8",
+        "66b5a703d1f8a483ddf830d1455fffef7de13bffd4994b284669d003c9b6d2c8"
+      ],
+      "vs_frozen_cpu": [
+        {
+          "mae": 4.0394526825506724e-07,
+          "max_abs": 1.2218952178955078e-05
+        },
+        {
+          "mae": 4.0394526825506724e-07,
+          "max_abs": 1.2218952178955078e-05
+        }
+      ],
+      "repeat_delta": {
+        "mae": 0.0,
+        "max_abs": 0.0
+      }
+    },
+    {
+      "kind": "regression",
+      "preference": "ane",
+      "reference_sha256": "d2680050c3e65454d94528d912b5ebd4a0993518b7f7b093bc8d44c2cb45920c",
+      "output_sha256": [
+        "1fe41bd8f4cca15a4292917f772cdcb9cd4a4876d085f7298236e3ecf1c84676",
+        "66b5a703d1f8a483ddf830d1455fffef7de13bffd4994b284669d003c9b6d2c8"
+      ],
+      "vs_frozen_cpu": [
+        {
+          "mae": 0.012564994842677745,
+          "max_abs": 0.1775524616241455
+        },
+        {
+          "mae": 4.0394526825506724e-07,
+          "max_abs": 1.2218952178955078e-05
+        }
+      ],
+      "repeat_delta": {
+        "mae": 0.012564987981341055,
+        "max_abs": 0.1775517463684082
+      }
+    },
+    {
+      "kind": "diffusion",
+      "preference": "gpu",
+      "reference_sha256": "77a609eaa6a184ee21658e60ab92db4642925b5e84f858c44db31ee7f2236d06",
+      "output_sha256": [
+        "e56e5820860e334b6f16f0d36656c3ea2a917f93ae393d1f3e01439c8bd4929d",
+        "e8d7051577c8c8edd9a1f7348b436774f3eca45f7e1e589d1f622a554f10c374"
+      ],
+      "vs_frozen_cpu": [
+        {
+          "mae": 0.003925064740327425,
+          "max_abs": 0.06562456488609314
+        },
+        {
+          "mae": 3.132963193651431e-07,
+          "max_abs": 6.973743438720703e-06
+        }
+      ],
+      "repeat_delta": {
+        "mae": 0.003925054984725462,
+        "max_abs": 0.06562387943267822
+      }
+    },
+    {
+      "kind": "diffusion",
+      "preference": "ane",
+      "reference_sha256": "77a609eaa6a184ee21658e60ab92db4642925b5e84f858c44db31ee7f2236d06",
+      "output_sha256": [
+        "8a3baf7e508c8f605c73d92544ba62e57aa5ed6eb4ef5d32c3385c52e446efec",
+        "3ac40eaeb238e8fe8ec3464ec6e5c757cfe71ba32c6fd0075f9af01a353cc267"
+      ],
+      "vs_frozen_cpu": [
+        {
+          "mae": 0.005759149685274541,
+          "max_abs": 0.10291171073913574
+        },
+        {
+          "mae": 0.00032227452515094687,
+          "max_abs": 0.0034372806549072266
+        }
+      ],
+      "repeat_delta": {
+        "mae": 0.005760035618224688,
+        "max_abs": 0.10378706455230713
+      }
+    }
+  ]
+}

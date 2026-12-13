@@ -1,0 +1,40 @@
+{
+  "shape": [
+    3,
+    4
+  ],
+  "torch": "2.10.0",
+  "atol": 1e-06,
+  "checks": [
+    {
+      "members": 2,
+      "biased": false,
+      "max_abs": 0.0
+    },
+    {
+      "members": 2,
+      "biased": true,
+      "max_abs": 0.0
+    },
+    {
+      "members": 5,
+      "biased": false,
+      "max_abs": 5.960464477539063e-08
+    },
+    {
+      "members": 5,
+      "biased": true,
+      "max_abs": 2.9802322387695312e-08
+    },
+    {
+      "members": 17,
+      "biased": false,
+      "max_abs": 2.9802322387695312e-08
+    },
+    {
+      "members": 17,
+      "biased": true,
+      "max_abs": 5.960464477539063e-08
+    }
+  ]
+}

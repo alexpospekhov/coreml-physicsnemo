@@ -1,0 +1,205 @@
+{
+  "atol": 2e-06,
+  "cases": {
+    "dense": {
+      "inputGradient": {
+        "shape": [
+          4
+        ],
+        "values": [
+          0.34375,
+          0.21875,
+          0.8125,
+          -1.8125
+        ]
+      },
+      "loss": {
+        "shape": [],
+        "values": [
+          2.00390625
+        ]
+      },
+      "output": {
+        "shape": [
+          2,
+          2
+        ],
+        "values": [
+          0.25,
+          -0.1875,
+          0.125,
+          -1.375
+        ]
+      }
+    },
+    "first_derivative": {
+      "inputGradient": {
+        "shape": [
+          4
+        ],
+        "values": [
+          -3.0,
+          1.5,
+          7.5,
+          -4.5
+        ]
+      },
+      "loss": {
+        "shape": [],
+        "values": [
+          7.3125
+        ]
+      },
+      "output": {
+        "shape": [
+          4
+        ],
+        "values": [
+          0.75,
+          0.1875,
+          4.6875,
+          1.6875
+        ]
+      }
+    },
+    "neighbor_aggregation": {
+      "inputGradient": {
+        "shape": [
+          4
+        ],
+        "values": [
+          1.0,
+          -1.0,
+          4.5,
+          -4.5
+        ]
+      },
+      "loss": {
+        "shape": [],
+        "values": [
+          4.125
+        ]
+      },
+      "output": {
+        "shape": [
+          4
+        ],
+        "values": [
+          -0.25,
+          0.25,
+          0.0,
+          2.0
+        ]
+      }
+    },
+    "repeated_index_sum": {
+      "inputGradient": {
+        "shape": [
+          4
+        ],
+        "values": [
+          -1.0,
+          3.0,
+          3.0,
+          -1.5
+        ]
+      },
+      "loss": {
+        "shape": [],
+        "values": [
+          3.0625
+        ]
+      },
+      "output": {
+        "shape": [
+          4
+        ],
+        "values": [
+          -0.5,
+          -0.75,
+          1.5,
+          0.0
+        ]
+      }
+    },
+    "rfft": {
+      "inputGradient": {
+        "shape": [
+          4
+        ],
+        "values": [
+          -0.5,
+          0.0,
+          6.5,
+          -4.0
+        ]
+      },
+      "loss": {
+        "shape": [],
+        "values": [
+          5.6875
+        ]
+      },
+      "output": {
+        "shape": [
+          3,
+          2
+        ],
+        "values": [
+          0.25,
+          0.0,
+          -1.75,
+          -1.0,
+          1.25,
+          0.0
+        ]
+      }
+    }
+  },
+  "destinations": [
+    0,
+    2,
+    2,
+    1
+  ],
+  "dtype": "float32",
+  "edgeDestinations": [
+    1,
+    1,
+    3,
+    1,
+    0
+  ],
+  "edgeSources": [
+    0,
+    1,
+    2,
+    2,
+    3
+  ],
+  "input": {
+    "shape": [
+      4
+    ],
+    "values": [
+      -0.5,
+      0.25,
+      1.25,
+      -0.75
+    ]
+  },
+  "rtol": 2e-05,
+  "source": "torch 2.10.0 cpu",
+  "weights": {
+    "shape": [
+      2,
+      2
+    ],
+    "values": [
+      0.5,
+      -0.25,
+      1.0,
+      0.75
+    ]
+  }
+}

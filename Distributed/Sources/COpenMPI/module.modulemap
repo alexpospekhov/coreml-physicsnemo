@@ -1,0 +1,5 @@
+module COpenMPI [system] {
+    header "shim.h"
+    link "mpi"
+    export *
+}

@@ -1,0 +1,60 @@
+{
+  "checkpoint_sha256": "f0f0d1cc1400b5d38f1f712ded5e90e438ffe03ceb6289374ec2dcfa146e05a6",
+  "archive_sha256": "2f6b361ffb980763db3a7462bbe271c3a0f2ce6d8643f8534024e56681cf2f2a",
+  "model": "Pix2Pix-Facades.aimodel",
+  "split": "test",
+  "torch": "2.10.0",
+  "parameters": 54413955,
+  "client_sha256": "59c764e6f1bbdf277d8ae00e5dfdfdc5ef01b223c723d67b62e4c8e1a6bedb66",
+  "asset_files": {
+    "main.hash": "9ff6f79594a98c56c1aaa1f6afd28efcacb75264a324e23662ba2fdd8a15db89",
+    "main.mlirb": "06fc3da98d353293bf82ab4fd63c8a5cb5cdd60455ddbc18b75be05deb4505d7",
+    "metadata.json": "857522b97ccf19ce132ec3118f2f61242c739723feba5f2e26d15ed93abd6cba"
+  },
+  "signature": [
+    {
+      "outputs": [
+        {
+          "type": "NDArray (Float16, 1 \u00d7 3 \u00d7 256 \u00d7 256)",
+          "name": "facade"
+        }
+      ],
+      "name": "main",
+      "inputs": [
+        {
+          "name": "labels",
+          "type": "NDArray (Float16, 1 \u00d7 3 \u00d7 256 \u00d7 256)"
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "member": "facades/test/1.jpg",
+      "input_sha256": "98bb638ffb992422f1f5f5e6a9eb969dfd5781762460be576f69d2464b57239a",
+      "output_sha256": "72444c08fadde5e951cf62fe10588f653eba58223f4006748293d1bf1972f887",
+      "max_abs": 0.015643656253814697,
+      "mae_vs_pytorch_rgb": 0.04635154064532965,
+      "mae_vs_photo_rgb": 36.616601179470614,
+      "pytorch_mae_vs_photo_rgb": 36.60849000865085
+    },
+    {
+      "member": "facades/test/53.jpg",
+      "input_sha256": "c6e3082f1c52a1a96014540e04ed48a3cf771afd0e266f6c35cd0b86526b19ce",
+      "output_sha256": "e354a2ae6120e14b63754b1432105d57e84ac71effe15555c7c24b1e1a515ec4",
+      "max_abs": 0.005233675241470337,
+      "mae_vs_pytorch_rgb": 0.040685829359434766,
+      "mae_vs_photo_rgb": 29.7751279201669,
+      "pytorch_mae_vs_photo_rgb": 29.7812958626926
+    },
+    {
+      "member": "facades/test/101.jpg",
+      "input_sha256": "bef5db704b86694bfdacc17af8b6a70f26b3910c5926278c3c5844a73f3ed6f0",
+      "output_sha256": "0f40312dfbc685a932ef31273998f2656bed5072626aee50eae6b17f6d5887cf",
+      "max_abs": 0.022345691919326782,
+      "mae_vs_pytorch_rgb": 0.06845712191444142,
+      "mae_vs_photo_rgb": 41.76030824556559,
+      "pytorch_mae_vs_photo_rgb": 41.76637104784727
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "clientSHA256": "73fdd6df8b1549241ce34136a35845a3f57f8318e974eee7dac62d62dcfa672d",
+  "manifestSHA256": "8b296eb70f03a458ea5d07fbfba1d90426415d33b8d4e63216852b40bb95d6e7",
+  "rows": [
+    {
+      "case": "base-regular",
+      "maxAbs": {
+        "vertices": 0.0,
+        "gridPositions": 5.960464477539063e-08,
+        "meshNodeFeatures": 5.960464477539063e-08,
+        "mesh": 1.1920928955078125e-07,
+        "gridToMesh": 1.7881393432617188e-07,
+        "meshToGrid": 1.7881393432617188e-07
+      },
+      "maskExact": true,
+      "directedPairsExact": true,
+      "numericallyAmbiguous": 4,
+      "changedByReferenceTiePolicy": 0
+    },
+    {
+      "case": "regular-multimesh",
+      "maxAbs": {
+        "vertices": 5.960464477539063e-08,
+        "gridPositions": 5.960464477539063e-08,
+        "meshNodeFeatures": 1.3828277587890625e-05,
+        "mesh": 2.2724270820617676e-07,
+        "gridToMesh": 9.294599294662476e-07,
+        "meshToGrid": 7.599592208862305e-07
+      },
+      "maskExact": true,
+      "directedPairsExact": true,
+      "numericallyAmbiguous": 36,
+      "changedByReferenceTiePolicy": 9
+    },
+    {
+      "case": "regular-finest",
+      "maxAbs": {
+        "vertices": 5.960464477539063e-08,
+        "gridPositions": 5.960464477539063e-08,
+        "meshNodeFeatures": 1.3828277587890625e-05,
+        "mesh": 7.450580596923828e-07,
+        "gridToMesh": 9.294599294662476e-07,
+        "meshToGrid": 7.599592208862305e-07
+      },
+      "maskExact": true,
+      "directedPairsExact": true,
+      "numericallyAmbiguous": 36,
+      "changedByReferenceTiePolicy": 9
+    },
+    {
+      "case": "nonuniform",
+      "maxAbs": {
+        "vertices": 1.1920928955078125e-07,
+        "gridPositions": 5.960464477539063e-08,
+        "meshNodeFeatures": 3.0506402254104614e-05,
+        "mesh": 2.8405338525772095e-07,
+        "gridToMesh": 1.817941665649414e-06,
+        "meshToGrid": 1.6689300537109375e-06
+      },
+      "maskExact": true,
+      "directedPairsExact": true,
+      "numericallyAmbiguous": 0,
+      "changedByReferenceTiePolicy": 0
+    },
+    {
+      "case": "nonuniform-finest",
+      "maxAbs": {
+        "vertices": 1.1920928955078125e-07,
+        "gridPositions": 5.960464477539063e-08,
+        "meshNodeFeatures": 3.0506402254104614e-05,
+        "mesh": 1.817941665649414e-06,
+        "gridToMesh": 1.817941665649414e-06,
+        "meshToGrid": 1.6689300537109375e-06
+      },
+      "maskExact": true,
+      "directedPairsExact": true,
+      "numericallyAmbiguous": 0,
+      "changedByReferenceTiePolicy": 0
+    },
+    {
+      "case": "era5-every-10-degrees",
+      "maxAbs": {
+        "vertices": 1.1920928955078125e-07,
+        "gridPositions": 5.960464477539063e-08,
+        "meshNodeFeatures": 3.0506402254104614e-05,
+        "mesh": 2.8405338525772095e-07,
+        "gridToMesh": 4.820525646209717e-06,
+        "meshToGrid": 3.03611159324646e-06
+      },
+      "maskExact": true,
+      "directedPairsExact": true,
+      "numericallyAmbiguous": 48,
+      "changedByReferenceTiePolicy": 8
+    }
+  ]
+}

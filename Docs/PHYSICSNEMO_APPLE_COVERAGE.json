@@ -1,0 +1,548 @@
+{
+  "physicsnemoCommit": "7e08f49f0af9af547f5834abbdcb7c486e2a4f32",
+  "registry": {
+    "AFNO": "physicsnemo.models.afno:AFNO",
+    "DistributedAFNO": "physicsnemo.models.afno:DistributedAFNO",
+    "ModAFNO": "physicsnemo.models.afno:ModAFNO",
+    "SongUNet": "physicsnemo.models.diffusion_unets:SongUNet",
+    "SongUNetPosEmbd": "physicsnemo.models.diffusion_unets:SongUNetPosEmbd",
+    "SongUNetPosLtEmbd": "physicsnemo.models.diffusion_unets:SongUNetPosLtEmbd",
+    "DhariwalUNet": "physicsnemo.models.diffusion_unets:DhariwalUNet",
+    "CorrDiffRegressionUNet": "physicsnemo.models.diffusion_unets:CorrDiffRegressionUNet",
+    "StormCastUNet": "physicsnemo.models.diffusion_unets:StormCastUNet",
+    "DLWP": "physicsnemo.models.dlwp:DLWP",
+    "HEALPixRecUNet": "physicsnemo.models.dlwp_healpix:HEALPixRecUNet",
+    "HEALPixUNet": "physicsnemo.models.dlwp_healpix:HEALPixUNet",
+    "DPOTNet": "physicsnemo.models.dpot:DPOTNet",
+    "Fengwu": "physicsnemo.models.fengwu:Fengwu",
+    "FIGConvUNet": "physicsnemo.models.figconvnet:FIGConvUNet",
+    "FNO": "physicsnemo.models.fno:FNO",
+    "GraphCastNet": "physicsnemo.models.graphcast:GraphCastNet",
+    "MeshGraphNet": "physicsnemo.models.meshgraphnet:MeshGraphNet",
+    "BiStrideMeshGraphNet": "physicsnemo.models.meshgraphnet:BiStrideMeshGraphNet",
+    "MeshGraphKAN": "physicsnemo.models.meshgraphnet:MeshGraphKAN",
+    "HybridMeshGraphNet": "physicsnemo.models.meshgraphnet:HybridMeshGraphNet",
+    "FullyConnected": "physicsnemo.models.mlp:FullyConnected",
+    "Pangu": "physicsnemo.models.pangu:Pangu",
+    "Pix2Pix": "physicsnemo.models.pix2pix:Pix2Pix",
+    "Pix2PixUnet": "physicsnemo.models.pix2pix:Pix2PixUnet",
+    "One2ManyRNN": "physicsnemo.models.rnn:One2ManyRNN",
+    "Seq2SeqRNN": "physicsnemo.models.rnn:Seq2SeqRNN",
+    "SRResNet": "physicsnemo.models.srrn:SRResNet",
+    "SwinRNN": "physicsnemo.models.swinvrnn:SwinRNN",
+    "TopoDiff": "physicsnemo.models.topodiff:TopoDiff",
+    "Transolver": "physicsnemo.models.transolver:Transolver",
+    "VFGN": "physicsnemo.models.vfgn:VFGNLearnedSimulator"
+  },
+  "stableModelDirectories": [
+    "afno",
+    "diffusion_unets",
+    "dit",
+    "dlwp",
+    "dlwp_healpix",
+    "domino",
+    "dpot",
+    "fengwu",
+    "figconvnet",
+    "fno",
+    "graphcast",
+    "mesh_reduced",
+    "meshgraphnet",
+    "mlp",
+    "pangu",
+    "pix2pix",
+    "rnn",
+    "srrn",
+    "swinvrnn",
+    "topodiff",
+    "transolver",
+    "unet",
+    "vfgn"
+  ],
+  "experimentalModelDirectories": [
+    "diffusion",
+    "diffusion_unets",
+    "flare",
+    "geotransolver",
+    "globe",
+    "healda"
+  ],
+  "previewGit": "b22236f989ea37289fcda26033f7d1eafed7d8f9",
+  "previewHub": "5d8b3ad4f2af18e46a4dc46221eeb56ba2516e7b",
+  "packages": [
+    {
+      "name": "DoMINO",
+      "previewPackage": "models/aerodynamics/DoMINO-10M-DrivAerML/NVIDIA_DoMINO_10M_DrivAerML.mlpackage",
+      "swift": "SwiftPackage/Sources/AppleSiliconPhysics/NVIDIA_DoMINO_10M_DrivAerML.swift",
+      "inputs": {
+        "geometry_coordinates": [
+          1,
+          256,
+          3
+        ],
+        "surf_grid": [
+          1,
+          128,
+          64,
+          64,
+          3
+        ],
+        "sdf_surf_grid": [
+          1,
+          128,
+          64,
+          64
+        ],
+        "global_params_values": [
+          1,
+          2
+        ],
+        "global_params_reference": [
+          1,
+          2
+        ],
+        "pos_surface_center_of_mass": [
+          1,
+          128,
+          3
+        ],
+        "surface_mesh_centers": [
+          1,
+          128,
+          3
+        ],
+        "surface_mesh_neighbors": [
+          1,
+          128,
+          7,
+          3
+        ],
+        "surface_normals": [
+          1,
+          128,
+          3
+        ],
+        "surface_neighbors_normals": [
+          1,
+          128,
+          7,
+          3
+        ],
+        "surface_areas": [
+          1,
+          128
+        ],
+        "surface_neighbors_areas": [
+          1,
+          128,
+          7
+        ]
+      },
+      "outputs": {
+        "surface_aerodynamic_fields": [
+          1,
+          128,
+          4
+        ]
+      },
+      "files": {
+        "Manifest.json": {
+          "bytes": 617,
+          "sha256": "7c2f96bf08f3f6842c1fa4345ee37a44b6602e3873b17ede007852648eef6736"
+        },
+        "Data/com.apple.CoreML/model.mlmodel": {
+          "bytes": 405750,
+          "sha256": "006c47dfe5250b695085b0d4dfff9809b972875a315f332cb23a5132e51356a2"
+        },
+        "Data/com.apple.CoreML/weights/weight.bin": {
+          "bytes": 498506240,
+          "sha256": "eb975f20535360221a771183f3e5d6f711f58eec6ba2c9f0ba29313652994529"
+        }
+      },
+      "upstream": "nvidia/domino_drivaerml",
+      "revision": "35b1bf1edafdaa2600d16182825890cd51c07427",
+      "checkpoint": "domino_drivaerml_surface_checkpoint/DoMINO.0.501.mdlus",
+      "checkpointSHA256": "ad45e9477a7c0336c07a039ba70db7ddc9a2254d4ff94104d9c297ae7d7b662b",
+      "weightProbe": {
+        "tested": 156,
+        "matched": 107,
+        "unmatched": [
+          "geo_rep_volume.geo_conv_out.0.mlp.layers.0.weight",
+          "geo_rep_volume.geo_conv_out.0.mlp.layers.2.weight",
+          "geo_rep_volume.geo_conv_out.1.mlp.layers.0.weight",
+          "geo_rep_volume.geo_conv_out.1.mlp.layers.2.weight",
+          "geo_rep_volume.geo_conv_out.2.mlp.layers.0.weight",
+          "geo_rep_volume.geo_conv_out.2.mlp.layers.2.weight",
+          "geo_rep_volume.geo_conv_out.3.mlp.layers.0.weight",
+          "geo_rep_volume.geo_conv_out.3.mlp.layers.2.weight",
+          "geo_rep_volume.geo_processor_sdf.0.conv1.weight",
+          "geo_rep_volume.geo_processor_sdf.0.conv2.weight",
+          "geo_rep_volume.geo_processor_sdf.0.conv3.weight",
+          "geo_rep_volume.geo_processor_sdf.0.conv3_1.weight",
+          "geo_rep_volume.geo_processor_sdf.0.conv4.weight",
+          "geo_rep_volume.geo_processor_sdf.0.conv5.weight",
+          "geo_rep_volume.geo_processor_sdf.0.conv6.weight",
+          "geo_rep_volume.geo_processor_sdf.0.conv7.weight",
+          "geo_rep_volume.geo_processor_sdf.0.conv8.weight",
+          "geo_rep_volume.geo_processors.0.0.conv1.weight",
+          "geo_rep_volume.geo_processors.0.0.conv2.weight",
+          "geo_rep_volume.geo_processors.0.0.conv3.weight",
+          "geo_rep_volume.geo_processors.0.0.conv3_1.weight",
+          "geo_rep_volume.geo_processors.0.0.conv4.weight",
+          "geo_rep_volume.geo_processors.0.0.conv5.weight",
+          "geo_rep_volume.geo_processors.0.0.conv6.weight",
+          "geo_rep_volume.geo_processors.1.0.conv1.weight",
+          "geo_rep_volume.geo_processors.1.0.conv2.weight",
+          "geo_rep_volume.geo_processors.1.0.conv3.weight",
+          "geo_rep_volume.geo_processors.1.0.conv3_1.weight",
+          "geo_rep_volume.geo_processors.1.0.conv4.weight",
+          "geo_rep_volume.geo_processors.1.0.conv5.weight",
+          "geo_rep_volume.geo_processors.1.0.conv6.weight",
+          "geo_rep_volume.geo_processors.2.0.conv1.weight",
+          "geo_rep_volume.geo_processors.2.0.conv2.weight",
+          "geo_rep_volume.geo_processors.2.0.conv3.weight",
+          "geo_rep_volume.geo_processors.2.0.conv3_1.weight",
+          "geo_rep_volume.geo_processors.2.0.conv4.weight",
+          "geo_rep_volume.geo_processors.2.0.conv5.weight",
+          "geo_rep_volume.geo_processors.2.0.conv6.weight",
+          "geo_rep_volume.geo_processors.3.0.conv1.weight",
+          "geo_rep_volume.geo_processors.3.0.conv2.weight",
+          "geo_rep_volume.geo_processors.3.0.conv3.weight",
+          "geo_rep_volume.geo_processors.3.0.conv3_1.weight",
+          "geo_rep_volume.geo_processors.3.0.conv4.weight",
+          "geo_rep_volume.geo_processors.3.0.conv5.weight",
+          "geo_rep_volume.geo_processors.3.0.conv6.weight",
+          "volume_local_geo_encodings.local_geo_encodings.0.local_point_conv.layers.0.weight",
+          "volume_local_geo_encodings.local_geo_encodings.0.local_point_conv.layers.2.weight",
+          "volume_local_geo_encodings.local_geo_encodings.1.local_point_conv.layers.0.weight",
+          "volume_local_geo_encodings.local_geo_encodings.1.local_point_conv.layers.2.weight"
+        ]
+      }
+    },
+    {
+      "name": "FIGConvUNet",
+      "previewPackage": "models/aerodynamics/FIGConvUNet-6.5M-DrivAerML/NVIDIA_FIGConvUNet_6.5M_DrivAerML.mlpackage",
+      "swift": "SwiftPackage/Sources/AppleSiliconPhysics/NVIDIA_FIGConvUNet_6.5M_DrivAerML.swift",
+      "inputs": {
+        "surface_vertices": [
+          1,
+          256,
+          3
+        ]
+      },
+      "outputs": {
+        "surface_aerodynamic_fields": [
+          1,
+          256,
+          4
+        ],
+        "drag_coefficient": [
+          1,
+          1
+        ]
+      },
+      "files": {
+        "Manifest.json": {
+          "bytes": 617,
+          "sha256": "3cdc44ad82566bc1aaca520cb9864f6f8c1075d33ce9d2951efe61d76ad1b693"
+        },
+        "Data/com.apple.CoreML/model.mlmodel": {
+          "bytes": 745061,
+          "sha256": "7d295a5ee51b773c252ea677a702db28e10760007b383e98d96efc1b6c56640c"
+        },
+        "Data/com.apple.CoreML/weights/weight.bin": {
+          "bytes": 547411008,
+          "sha256": "750c9dd21f7bc91e9e133bec0effb6c24f837f794166ae30fc0fd3171dcb5339"
+        }
+      },
+      "upstream": "nvidia/figconvnet_drivaerml_surface",
+      "revision": "49afb15f873c31134896f2e81fa8a3bff9c54790",
+      "checkpoint": "model_00999.pth",
+      "checkpointSHA256": "22c9f41c4c936e434c86ef746a4a8bc8109b135f9756fe1b12e72992f63280df",
+      "weightProbe": {
+        "tested": 85,
+        "matched": 85,
+        "unmatched": []
+      }
+    },
+    {
+      "name": "GeoTransolver",
+      "previewPackage": "models/aerodynamics/GeoTransolver-29M-DrivAerML/NVIDIA_GeoTransolver_29M_DrivAerML.mlpackage",
+      "swift": "SwiftPackage/Sources/AppleSiliconPhysics/NVIDIA_GeoTransolver_29M_DrivAerML.swift",
+      "inputs": {
+        "local_features": [
+          1,
+          1024,
+          6
+        ],
+        "geometry_coords": [
+          1,
+          1024,
+          3
+        ],
+        "global_embedding": [
+          1,
+          1,
+          2
+        ]
+      },
+      "outputs": {
+        "surface_aerodynamic_fields": [
+          1,
+          1024,
+          4
+        ]
+      },
+      "files": {
+        "Manifest.json": {
+          "bytes": 617,
+          "sha256": "15164ee29a85d8b35e64f51a985db99c3cc0312ff0b02442ccb687cab5a63863"
+        },
+        "Data/com.apple.CoreML/model.mlmodel": {
+          "bytes": 522673,
+          "sha256": "068aeb49e36423f3dda1e199fc6fd0556873318609f80e4b6e24402162a116c2"
+        },
+        "Data/com.apple.CoreML/weights/weight.bin": {
+          "bytes": 59017792,
+          "sha256": "9dff0d519933d5932b3fb8ab77fc04337b6e5c0b52cdd421e6973beb02f7d65d"
+        }
+      },
+      "upstream": "nvidia/geotransolver_drivaerml",
+      "revision": "626c1158e14f6994382924055aa871f863ff8a8c",
+      "checkpoint": "geotransolver_drivaerml_surface_checkpoint/GeoTransolver.0.501.mdlus",
+      "checkpointSHA256": "56b2590af5857775f820b2bfecd74ca58476c5223266f253f12593be9ac9db34",
+      "weightProbe": {
+        "tested": 245,
+        "matched": 245,
+        "unmatched": []
+      }
+    },
+    {
+      "name": "Transolver",
+      "previewPackage": "models/aerodynamics/Transolver-9.8M-DrivAerML/NVIDIA_Transolver_9.8M_DrivAerML.mlpackage",
+      "swift": "SwiftPackage/Sources/AppleSiliconPhysics/NVIDIA_Transolver_9.8M_DrivAerML.swift",
+      "inputs": {
+        "fx": [
+          1,
+          1024,
+          5
+        ],
+        "embedding": [
+          1,
+          1024,
+          3
+        ]
+      },
+      "outputs": {
+        "surface_fields": [
+          1,
+          1024,
+          4
+        ]
+      },
+      "files": {
+        "Manifest.json": {
+          "bytes": 617,
+          "sha256": "b0fa6be18002b6aabd7cfd8096b4b05a0a68ef82000978305bcd1c319ae30de8"
+        },
+        "Data/com.apple.CoreML/model.mlmodel": {
+          "bytes": 316851,
+          "sha256": "cdcf90ee9e91378bac2767b2f0df9541d64bd1bff527caa1a93b0e9308f749cc"
+        },
+        "Data/com.apple.CoreML/weights/weight.bin": {
+          "bytes": 19553536,
+          "sha256": "0d18223968dc4e2dc79ddd821460b70640ea414795c4219896c2b385942f7cdb"
+        }
+      },
+      "upstream": "nvidia/transolver_drivaerml",
+      "revision": "96477aeb86d24c26ccf0797bca1b3851268017d0",
+      "checkpoint": "transolver_drivaerml_surface_checkpoint/Transolver.0.501.mdlus",
+      "checkpointSHA256": "eb98f399a050a8f8a24919335c61642e4a835bd4044f7e21abec231aa31fd82c",
+      "weightProbe": {
+        "tested": 143,
+        "matched": 143,
+        "unmatched": []
+      }
+    },
+    {
+      "name": "CorrDiff diffusion",
+      "checkpointSHA256": "ee6fcd02b438f99dc7a4caea32e287060b2c3bac1410c15e51621429b0a44e1d",
+      "previewPackage": "models/climate/CorrDiff-Diffusion/NVIDIA_CorrDiff_174M_Diffusion.mlpackage",
+      "swift": "SwiftPackage/Sources/AppleSiliconPhysics/NVIDIA_CorrDiff_174M_Diffusion.swift",
+      "inputs": {
+        "noisy_latent_fields": [
+          1,
+          45,
+          256,
+          256
+        ],
+        "sigma_noise_level": [
+          1
+        ],
+        "atmospheric_condition_inputs": [
+          1,
+          59,
+          256,
+          256
+        ]
+      },
+      "outputs": {
+        "denoised_physical_fields": [
+          1,
+          45,
+          256,
+          256
+        ]
+      },
+      "files": {
+        "Manifest.json": {
+          "bytes": 617,
+          "sha256": "c997efe6de40c8402aaafc2fea8ea2ebaf02d3209a06e3d4849c43e0dd36ae18"
+        },
+        "Data/com.apple.CoreML/model.mlmodel": {
+          "bytes": 292278,
+          "sha256": "21515338445efeb0361dc715b72e143f8ec49cb232cc12a94535230dcc95c284"
+        },
+        "Data/com.apple.CoreML/weights/weight.bin": {
+          "bytes": 352316392,
+          "sha256": "25fe7bda6c3d7907ecce2bba0e819f1f3a1ac784dfe3a41e7537234f3ad8fd2a"
+        }
+      },
+      "candidateReference": "https://github.com/NVIDIA/earth2studio/blob/f8af4030cfd43ec79bf4c0cf6c23463a87bfef97/earth2studio/models/dx/corrdiff.py",
+      "checkpointIdentity": "unverified"
+    },
+    {
+      "name": "CorrDiff regression",
+      "checkpointSHA256": "e4302c6e36dd40af1a353c236b2b857800f7a6252dc6e1e83a59576879db766e",
+      "previewPackage": "models/climate/CorrDiff-Regression/NVIDIA_CorrDiff_98M_Regression.mlpackage",
+      "swift": "SwiftPackage/Sources/AppleSiliconPhysics/NVIDIA_CorrDiff_98M_Regression.swift",
+      "inputs": {
+        "atmospheric_sar_inputs": [
+          1,
+          59,
+          256,
+          256
+        ],
+        "time_step": [
+          1
+        ]
+      },
+      "outputs": {
+        "high_res_physical_fields": [
+          1,
+          45,
+          256,
+          256
+        ]
+      },
+      "files": {
+        "Manifest.json": {
+          "bytes": 617,
+          "sha256": "f980703de586610fd3b21e396f92c991c5917e8220010b55e6f0725e689a6fdb"
+        },
+        "Data/com.apple.CoreML/model.mlmodel": {
+          "bytes": 285064,
+          "sha256": "def30ab8543d6d6d72cfe889b937bf5d695e5f871353ae0507f0cac1f33e26e2"
+        },
+        "Data/com.apple.CoreML/weights/weight.bin": {
+          "bytes": 200157466,
+          "sha256": "4e23a8b07e55fde8f534d1d2284af6625ca8c96b8e6fc1ee30f39a5f8f37c69f"
+        }
+      },
+      "candidateReference": "https://github.com/NVIDIA/earth2studio/blob/f8af4030cfd43ec79bf4c0cf6c23463a87bfef97/earth2studio/models/dx/corrdiff.py",
+      "checkpointIdentity": "unverified"
+    },
+    {
+      "name": "FourCastNet",
+      "previewPackage": "models/climate/FourCastNet-v2-AFNO/NVIDIA_FourCastNet_75M_AFNO.mlpackage",
+      "swift": "SwiftPackage/Sources/AppleSiliconPhysics/NVIDIA_FourCastNet_75M_AFNO.swift",
+      "inputs": {
+        "global_atmospheric_state": [
+          1,
+          26,
+          720,
+          1440
+        ]
+      },
+      "outputs": {
+        "forecast_atmospheric_state": [
+          1,
+          26,
+          720,
+          1440
+        ]
+      },
+      "files": {
+        "Manifest.json": {
+          "bytes": 617,
+          "sha256": "9a43fff23fd087b242f943ad8f4c230e8fd1c1e0d7db5f4b4b435aac8d374f79"
+        },
+        "Data/com.apple.CoreML/model.mlmodel": {
+          "bytes": 450441,
+          "sha256": "9303de579a09c465edc51d22c23fff90bba4e6c268fde48c54731f869fe3b2e3"
+        },
+        "Data/com.apple.CoreML/weights/weight.bin": {
+          "bytes": 150756544,
+          "sha256": "b07c946579bc483def669bc45cf34750f321612d614bde8339689cc3838a2634"
+        }
+      },
+      "candidateReference": "https://github.com/NVIDIA/earth2studio/blob/f8af4030cfd43ec79bf4c0cf6c23463a87bfef97/earth2studio/models/px/fcn.py",
+      "upstream": "nvidia/fourcastnet1",
+      "revision": "c67a63995f6c8e0e557eb3d791f32f437e9b02d5",
+      "checkpoint": "fcn.mdlus",
+      "checkpointSHA256": "995cdfdc3b64330caade5518aff09e0ce8f941b4262f3f8eb792b6fea8b6423a",
+      "weightProbe": {
+        "tested": 148,
+        "matched": 148,
+        "wholeContiguous": 100,
+        "asRealImaginaryPlanes": 48,
+        "receipt": "Docs/Compatibility/FOURCASTNET_WEIGHTS.json"
+      }
+    },
+    {
+      "name": "StormCast",
+      "checkpointSHA256": "b7e545f7368c2fca3be7db34fd210c1691f4dc65c43d4aaf79f9c951986a2ce3",
+      "previewPackage": "models/climate/StormCast-CONUS/NVIDIA_StormCast_265M_CONUS.mlpackage",
+      "swift": "SwiftPackage/Sources/AppleSiliconPhysics/NVIDIA_StormCast_265M_CONUS.swift",
+      "inputs": {
+        "radar_convective_state": [
+          1,
+          228,
+          256,
+          256
+        ],
+        "sigma": [
+          1
+        ],
+        "condition": [
+          1,
+          2
+        ]
+      },
+      "outputs": {
+        "forecast_storm_state": [
+          1,
+          99,
+          256,
+          256
+        ]
+      },
+      "files": {
+        "Manifest.json": {
+          "bytes": 617,
+          "sha256": "e1ae0629819f8d046d8a63398961da6eca89a3d7b464f4972937de417146f270"
+        },
+        "Data/com.apple.CoreML/model.mlmodel": {
+          "bytes": 211736,
+          "sha256": "20d052974b23211dd770a986c24cb5f2e60f8cdf87cee802f9b3ab3da53a082a"
+        },
+        "Data/com.apple.CoreML/weights/weight.bin": {
+          "bytes": 361541920,
+          "sha256": "28b0484b61c3350320dc11ddc7e7d4748035ef322bcaeda4937322f30dd2e4b4"
+        }
+      },
+      "candidateReference": "https://github.com/NVIDIA/earth2studio/blob/f8af4030cfd43ec79bf4c0cf6c23463a87bfef97/earth2studio/models/px/stormcastconus.py",
+      "checkpointIdentity": "unverified"
+    }
+  ]
+}

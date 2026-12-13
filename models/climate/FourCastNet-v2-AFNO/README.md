@@ -27,6 +27,8 @@ Native Core ML release of **NVIDIA FourCastNet v2 AFNO (Apple Neural Engine Port
 
 ---
 
+**Validation on ERA5.** The pinned public preview uses a narrower Fourier window than the NVIDIA FourCastNet v1 checkpoint. On 2018-01-01 00 UTC its +6 h 2 m temperature MAE was 39.44 K. The local full-window correction measured 0.470 K, and the native Swift MLX implementation measured 0.468 K. [Reproduction and corrected candidate](../../../Fixtures/AFNO/README.md)
+
 ## Model Specifications
 - **Parameters**: 75.3M
 - **Domain**: Climate & Meteorology

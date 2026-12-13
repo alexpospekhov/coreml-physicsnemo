@@ -1,0 +1,78 @@
+{
+  "url": "https://storage.googleapis.com/dm-meshgraphnets/deforming_plate/test.tfrecord?generation=1622065270971019",
+  "recordSHA256": "b99afffd3a87d66545fbb80b39a6616253526b47caf7b764dcb98d9098ac3ecb",
+  "metaSHA256": "41be3cd0a9f2ac587ccaba7f4ef4d0830a0323b3dc6ecc1fd389b42d06513ab1",
+  "split": "test",
+  "record": 0,
+  "tetrahedra": 4018,
+  "radius": 0.03,
+  "weights": "initialized",
+  "seed": 1493,
+  "torch": "2.10.0",
+  "configuration": {
+    "input_dim_nodes": 3,
+    "input_dim_edges": 8,
+    "output_dim": 4,
+    "processor_size": 15,
+    "hidden_dim_processor": 128
+  },
+  "modelSHA256": "36fc0d4d83424cf7d770e100f2d6e5fffb2dc5544bbd992a88ac9d8f95cfba50",
+  "statistics": "fixed control values; no physical-accuracy test",
+  "atol": 3e-05,
+  "rtol": 0.0002,
+  "cases": [
+    {
+      "frame": 0,
+      "nodes": 1305,
+      "meshEdges": 12934,
+      "worldEdges": 18924,
+      "packedSHA256": "64aa6cafb2c237ea53b3222dec5937a7e63c373e79127e2134c81c5aaffe8eed",
+      "rawSHA256": "42562066ef069bf5bacea74c3c8ee8684a3208afd8e62ddc3d6fef748f787aa3",
+      "outputSHA256": "d370bed9cfaa3db5eac4cbf4d9defdec612dc4ddd159d3ac45057a2d410547db",
+      "packedMaxAbs": 8.642673492431641e-07,
+      "mesh_edgesMaxAbs": 5.960464477539063e-08,
+      "world_edgesMaxAbs": 8.940696716308594e-08,
+      "nativeConnectivityExact": true,
+      "rawMaxAbs": 9.238719940185547e-07
+    },
+    {
+      "frame": 199,
+      "nodes": 1305,
+      "meshEdges": 12934,
+      "worldEdges": 17358,
+      "packedSHA256": "ad4abd976c54cc0b0ce6a4e1cb98454e7f4fe93ded859d27752f4651c5a858c1",
+      "rawSHA256": "eba402c32b64833427ce8c36a2081dca9fc9a63e3a1d4bbb583d3aeee8e2cd72",
+      "outputSHA256": "0c3b3ae266a8158bad106d66b3b847ef373b7441130955247abfbbe2ab7fcc32",
+      "packedMaxAbs": 1.087784767150879e-06,
+      "mesh_edgesMaxAbs": 5.960464477539063e-08,
+      "world_edgesMaxAbs": 5.960464477539063e-08,
+      "nativeConnectivityExact": true,
+      "rawMaxAbs": 9.08970832824707e-07
+    },
+    {
+      "frame": 399,
+      "nodes": 1305,
+      "meshEdges": 12934,
+      "worldEdges": 18952,
+      "packedSHA256": "2b9e9a4f9fabeac09d6b3ee671b42ae103a7d34dbea0255ca54660646f568fd7",
+      "rawSHA256": "6f0f62322c00410c0d6e9f29316ec3b60f7efc165572d12279b5d7969b1976de",
+      "outputSHA256": "d503eb0d46a048c16e40cb5475b4cc67d68c319778dedb21e7927929f9218205",
+      "packedMaxAbs": 8.940696716308594e-07,
+      "mesh_edgesMaxAbs": 5.960464477539063e-08,
+      "world_edgesMaxAbs": 8.940696716308594e-08,
+      "nativeConnectivityExact": true,
+      "rawMaxAbs": 8.642673492431641e-07
+    }
+  ],
+  "radiusControls": {
+    "at-radius": 10,
+    "coincident": 2,
+    "empty": 0
+  },
+  "clientSHA256": "8e67e7434a92bae3edca6dcfb6e1212ecbaf705762894831fe9cbae649ae91e9",
+  "plainMGNRegression": {
+    "configurationDeviceComparisons": 10,
+    "inputGradientMaxAbs": 1.1175870895385742e-08,
+    "parameterGradientMaxAbs": 1.4901161193847656e-07
+  }
+}

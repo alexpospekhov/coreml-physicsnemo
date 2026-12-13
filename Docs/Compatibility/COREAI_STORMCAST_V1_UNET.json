@@ -1,0 +1,75 @@
+{
+  "kind": "unet",
+  "checkpoint_sha256": "2c737abecbe921bc532cfa9189873c5a3e8dd45cf5c6739e028f845d7a7a7f1e",
+  "client_sha256": "d131ff083cb03590abb9f959d5849e8b6a9fce17cb4fa2f34e48dcd7a813d793",
+  "parameters": 78588387,
+  "config": {
+    "img_resolution": [
+      512,
+      640
+    ],
+    "img_in_channels": 127,
+    "img_out_channels": 99,
+    "use_fp16": false,
+    "sigma_min": 0,
+    "sigma_max": "Infinity",
+    "sigma_data": 0.5,
+    "model_type": "SongUNet",
+    "embedding_type": "zero",
+    "channel_mult": [
+      1,
+      2,
+      2,
+      2,
+      2
+    ],
+    "attn_resolutions": [],
+    "additive_pos_embed": false
+  },
+  "asset_files": {
+    "main.hash": "d78dbc6119267f68f5275bb056367ee770bbf0a99cf25c17d9445760149c9cf6",
+    "main.mlirb": "9c3c6aed89b6b36113e71a3fab240003b54fdfd51bd3df767d166182adb68f9b",
+    "metadata.json": "3ed752d8776cc24e1079e2a32a7e9f7b038090a2fb96ff3e0e7fb805bc31e015"
+  },
+  "signature": [
+    {
+      "outputs": [
+        {
+          "name": "estimate",
+          "type": "NDArray (Float32, 1 \u00d7 99 \u00d7 512 \u00d7 640)"
+        }
+      ],
+      "name": "main",
+      "inputs": [
+        {
+          "name": "weather",
+          "type": "NDArray (Float32, 1 \u00d7 127 \u00d7 512 \u00d7 640)"
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "kind": "unet",
+      "shape": [
+        1,
+        99,
+        512,
+        640
+      ],
+      "sigma": null,
+      "synthetic_normalized": true,
+      "input_sha256": {
+        "weather": "94ff06ca131663c664efa8d8a29fd066cd521dafd618e0fb3ab553107fa5b888"
+      },
+      "output_sha256": "70f93414497dfba03b6f4fe586403350c40d390eb6473efbdea5794220fc9ba0",
+      "swift_timing_ms": {
+        "load_ms": 1927.290708,
+        "run_ms": 1746.245167
+      },
+      "mae": 2.0376372278767136e-07,
+      "max_abs": 6.67572021484375e-06,
+      "relative_l2": 4.4152926879245745e-07
+    }
+  ]
+}

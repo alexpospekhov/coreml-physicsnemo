@@ -1,0 +1,146 @@
+{
+  "upstream": "7e08f49f0af9af547f5834abbdcb7c486e2a4f32",
+  "torch": "2.10.0",
+  "cases": [
+    {
+      "name": "2d-mlp",
+      "seed": 1493,
+      "config": {
+        "inp_shape": [
+          6,
+          8
+        ],
+        "patch_size": 2,
+        "in_channels": 2,
+        "out_channels": 2,
+        "in_timesteps": 3,
+        "out_timesteps": 2,
+        "num_blocks": 2,
+        "embed_dim": 8,
+        "out_layer_dim": 4,
+        "depth": 2,
+        "modes": 2,
+        "mlp_ratio": 1.5,
+        "normalize": false,
+        "time_agg": "mlp"
+      },
+      "parameterTensors": 36,
+      "inputSHA256": "e325cb1201230561c5c611a4a334f3bdf592d3c27d1ae4309f58e8bbf8de2d2c",
+      "stateSHA256": "b872a145f90a1ca0a32f06eb8730bb8a3ecf8c1d011a92571357e09ff3e0fd7d",
+      "referenceSHA256": "52a5d577f91c04bda880a2ded12e922514751798cc3dd2d91826256d6557048d",
+      "intermediateSHA256": "196067bfbaedf684b3f56da3f479b431252e172bc6f4eb17182f26abde65b096",
+      "temporalMaxAbsoluteErrors": {
+        "output": 7.450580596923828e-09,
+        "inputGradient": 1.4901161193847656e-08,
+        "weightGradient": 1.862645149230957e-09
+      }
+    },
+    {
+      "name": "2d-exp_mlp",
+      "seed": 1494,
+      "config": {
+        "inp_shape": [
+          6,
+          8
+        ],
+        "patch_size": 2,
+        "in_channels": 2,
+        "out_channels": 2,
+        "in_timesteps": 3,
+        "out_timesteps": 2,
+        "num_blocks": 2,
+        "embed_dim": 8,
+        "out_layer_dim": 4,
+        "depth": 2,
+        "modes": 2,
+        "mlp_ratio": 1.5,
+        "normalize": true,
+        "time_agg": "exp_mlp"
+      },
+      "parameterTensors": 41,
+      "inputSHA256": "627297274b091b376690a36d188c05cf65c4aba3eafbcc2ff8925455f531b075",
+      "stateSHA256": "1682fad278ca6d347366995d16ad84bf71c4384e7527aaeeddee71ed0f1b3843",
+      "referenceSHA256": "b96178a327ffed8ca130e8f0cc847c6e549600fcc2f902762d858f2789774ca2",
+      "intermediateSHA256": "2673a2a9d4e461ab016abaef69784dc6179d59d1bdfe14252bca0bd37c4ccc80",
+      "temporalMaxAbsoluteErrors": {
+        "output": 7.450580596923828e-09,
+        "inputGradient": 5.587935447692871e-09,
+        "weightGradient": 1.862645149230957e-09,
+        "gammaGradient": 1.7462298274040222e-10
+      }
+    },
+    {
+      "name": "3d-mlp",
+      "seed": 1495,
+      "config": {
+        "inp_shape": [
+          6,
+          8,
+          4
+        ],
+        "patch_size": 2,
+        "in_channels": 2,
+        "out_channels": 2,
+        "in_timesteps": 3,
+        "out_timesteps": 2,
+        "num_blocks": 2,
+        "embed_dim": 8,
+        "out_layer_dim": 4,
+        "depth": 2,
+        "modes": 2,
+        "mlp_ratio": 1.5,
+        "normalize": false,
+        "time_agg": "mlp",
+        "temporal_modes": 2
+      },
+      "parameterTensors": 36,
+      "inputSHA256": "57d071ac9809c230f9d4c202032abc23cd7f1848e6c6e5a1441a3c683979ef43",
+      "stateSHA256": "0b8016088c091e4a3a3c9f031e9230d15cf567b3ff4764bc2e1998944b21d801",
+      "referenceSHA256": "01b9908036d6f8011bdc4551362eff68350e560092b3e23bf93042895e8803c8",
+      "intermediateSHA256": "728f28f2e0e89343db4bd30536ca5aa656f323267aa58c2e04a95a11da1e9012",
+      "temporalMaxAbsoluteErrors": {
+        "output": 7.450580596923828e-09,
+        "inputGradient": 7.450580596923828e-09,
+        "weightGradient": 5.587935447692871e-09
+      }
+    },
+    {
+      "name": "3d-exp_mlp",
+      "seed": 1496,
+      "config": {
+        "inp_shape": [
+          6,
+          8,
+          4
+        ],
+        "patch_size": 2,
+        "in_channels": 2,
+        "out_channels": 2,
+        "in_timesteps": 3,
+        "out_timesteps": 2,
+        "num_blocks": 2,
+        "embed_dim": 8,
+        "out_layer_dim": 4,
+        "depth": 2,
+        "modes": 2,
+        "mlp_ratio": 1.5,
+        "normalize": true,
+        "time_agg": "exp_mlp",
+        "temporal_modes": 2
+      },
+      "parameterTensors": 41,
+      "inputSHA256": "774a04c9a3021e5c2f8f699e5e78d387935757ada8eb5883a4a0a239a6154edb",
+      "stateSHA256": "09f31593cf5fe994bb2a998e91b49f3864cbcd9064662f7cefcc8d5e9ff85283",
+      "referenceSHA256": "b3da8e6f4b784411309ceb15e7ce40232b48e4258fc5d93fed7d5d989448d349",
+      "intermediateSHA256": "89a6f0e73d4861598072d963b07203b9551d454cdebeee015f64fae3ea43da7b",
+      "temporalMaxAbsoluteErrors": {
+        "output": 4.6566128730773926e-09,
+        "inputGradient": 3.725290298461914e-09,
+        "weightGradient": 2.7939677238464355e-09,
+        "gammaGradient": 2.3283064365386963e-10
+      }
+    }
+  ],
+  "atol": 2e-06,
+  "rtol": 2e-05
+}

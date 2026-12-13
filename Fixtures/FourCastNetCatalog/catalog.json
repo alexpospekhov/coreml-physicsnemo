@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "artifacts": [
+    {
+      "selector": {
+        "model": "FourCastNet-v1",
+        "task": "six-hour-forecast",
+        "checkpointSHA256": "995cdfdc3b64330caade5518aff09e0ce8f941b4262f3f8eb792b6fea8b6423a",
+        "signature": "global-26x720x1440-fullband-fp16",
+        "backend": "coreml"
+      },
+      "package": "FourCastNet-v1-fullband.mlpackage",
+      "files": [
+        {
+          "path": "Manifest.json",
+          "sha256": "9a43fff23fd087b242f943ad8f4c230e8fd1c1e0d7db5f4b4b435aac8d374f79"
+        },
+        {
+          "path": "Data/com.apple.CoreML/model.mlmodel",
+          "sha256": "d339cb10f1ff44462e4c6b804cfc6a6c189f10885a5bc5286b4b102dd83bf886"
+        },
+        {
+          "path": "Data/com.apple.CoreML/weights/weight.bin",
+          "sha256": "b07c946579bc483def669bc45cf34750f321612d614bde8339689cc3838a2634"
+        }
+      ],
+      "resources": {
+        "normalization": {
+          "path": "channels.json",
+          "sha256": "658c49229dacb9e916c623067ff9c9583b567287a6f1c4a1dc2337b58e82d4b5"
+        }
+      }
+    }
+  ]
+}

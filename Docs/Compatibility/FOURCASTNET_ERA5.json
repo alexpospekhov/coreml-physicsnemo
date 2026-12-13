@@ -1,0 +1,727 @@
+{
+  "modelRepo": "nvidia/fourcastnet1",
+  "nvidiaRevision": "c67a63995f6c8e0e557eb3d791f32f437e9b02d5",
+  "data": {
+    "timesUTC": [
+      "2018-01-01T00:00:00Z",
+      "2018-01-01T06:00:00Z",
+      "2018-01-01T12:00:00Z"
+    ],
+    "channels": [
+      "u10m",
+      "v10m",
+      "t2m",
+      "sp",
+      "msl",
+      "t850",
+      "u1000",
+      "v1000",
+      "z1000",
+      "u850",
+      "v850",
+      "z850",
+      "u500",
+      "v500",
+      "z500",
+      "t500",
+      "z50",
+      "r500",
+      "r850",
+      "tcwv",
+      "u100m",
+      "v100m",
+      "u250",
+      "v250",
+      "z250",
+      "t250"
+    ],
+    "shape": [
+      26,
+      720,
+      1440
+    ],
+    "latitude": "90 to -89.75, step -0.25",
+    "longitude": "0 to 359.75, step 0.25",
+    "split": "2018\u20132019 evaluation period in NVIDIA model card",
+    "sources": [
+      {
+        "url": "https://nsf-ncar-era5.s3.amazonaws.com/e5.oper.an.sfc/201801/e5.oper.an.sfc.128_165_10u.ll025sc.2018010100_2018013123.nc",
+        "etag": "\"87b550964ba6dbeb6c22e6299ca9bb82-183\"",
+        "parameter": "128_165_10u",
+        "variable": "/VAR_10U",
+        "units": "m s**-1",
+        "fields": [
+          {
+            "name": "u10m",
+            "hour": 0,
+            "sha256": "f8b882537287a2e19bb1dbe0fb778bd0b97f90678d4361b329bb8135ede7376b"
+          },
+          {
+            "name": "u10m",
+            "hour": 6,
+            "sha256": "9028a9b6d71f552fd81d12c387ef5c42a70af18c6dcdb55b6d39752b4295ce09"
+          },
+          {
+            "name": "u10m",
+            "hour": 12,
+            "sha256": "f1ab17c66a931f2dedb69d0c5f449d0b2cc2c978aea44ae20e43942efc907f87"
+          }
+        ]
+      },
+      {
+        "url": "https://nsf-ncar-era5.s3.amazonaws.com/e5.oper.an.sfc/201801/e5.oper.an.sfc.128_166_10v.ll025sc.2018010100_2018013123.nc",
+        "etag": "\"43016a89dd15ade70092491069164b94-186\"",
+        "parameter": "128_166_10v",
+        "variable": "/VAR_10V",
+        "units": "m s**-1",
+        "fields": [
+          {
+            "name": "v10m",
+            "hour": 0,
+            "sha256": "f315ebb89b1065d6c821be2c5c82728cee6ddb6841f6afe8b4bc52325202f931"
+          },
+          {
+            "name": "v10m",
+            "hour": 6,
+            "sha256": "c56b48b7dad5882b71f31860648590421f444801cca83738b2f7e5d839048d91"
+          },
+          {
+            "name": "v10m",
+            "hour": 12,
+            "sha256": "8a3c32c3d08cfc5e02ade3eb4f19931024d7282fdb831490d6a707315fd3060b"
+          }
+        ]
+      },
+      {
+        "url": "https://nsf-ncar-era5.s3.amazonaws.com/e5.oper.an.sfc/201801/e5.oper.an.sfc.128_167_2t.ll025sc.2018010100_2018013123.nc",
+        "etag": "\"5ca8d9bd7575cfad07a24ec5c3006c7b-135\"",
+        "parameter": "128_167_2t",
+        "variable": "/VAR_2T",
+        "units": "K",
+        "fields": [
+          {
+            "name": "t2m",
+            "hour": 0,
+            "sha256": "c8cdfd072e4465f3ed8895c8a6f87b4450b91285b221232ea894876c710af7df"
+          },
+          {
+            "name": "t2m",
+            "hour": 6,
+            "sha256": "678676538d9adbdf2b6da9eb3d591de10b67d691e0690e2bf854538f47159c0a"
+          },
+          {
+            "name": "t2m",
+            "hour": 12,
+            "sha256": "6ef611881e521925f0625433626c92889968341ea28b33433b80e31997ef7104"
+          }
+        ]
+      },
+      {
+        "url": "https://nsf-ncar-era5.s3.amazonaws.com/e5.oper.an.sfc/201801/e5.oper.an.sfc.128_134_sp.ll025sc.2018010100_2018013123.nc",
+        "etag": "\"0c04f6dd0093a0e5084216fda17ab4fc-126\"",
+        "parameter": "128_134_sp",
+        "variable": "/SP",
+        "units": "Pa",
+        "fields": [
+          {
+            "name": "sp",
+            "hour": 0,
+            "sha256": "40e977fb99d8e364405392e5dbe64d8bba19fd1caaf62bb7aa3e24610497621e"
+          },
+          {
+            "name": "sp",
+            "hour": 6,
+            "sha256": "349f3586ef5ebd8b116f9ea2e99e904d5290d9b63b46c5af110d591e5cb90ea6"
+          },
+          {
+            "name": "sp",
+            "hour": 12,
+            "sha256": "7f127956f6f77a46ceb221d7d7ed083dafe1123154812c9411ddff44e718ecf4"
+          }
+        ]
+      },
+      {
+        "url": "https://nsf-ncar-era5.s3.amazonaws.com/e5.oper.an.sfc/201801/e5.oper.an.sfc.128_151_msl.ll025sc.2018010100_2018013123.nc",
+        "etag": "\"5e42a2980333db2be6d6c3d35a0a0e53-121\"",
+        "parameter": "128_151_msl",
+        "variable": "/MSL",
+        "units": "Pa",
+        "fields": [
+          {
+            "name": "msl",
+            "hour": 0,
+            "sha256": "ad6bae0729ab4c7f907bec24646baf95cead00e9116c7de4082b14dc24722eea"
+          },
+          {
+            "name": "msl",
+            "hour": 6,
+            "sha256": "6c51915ac6459f39cdf10079a7f781879b185d42ddafd51b85550e668300a0a0"
+          },
+          {
+            "name": "msl",
+            "hour": 12,
+            "sha256": "3d878ec88ce77cf56d8cd07dc9d4d5f737666d1b9bcf689728f3a0aa837a5651"
+          }
+        ]
+      },
+      {
+        "url": "https://nsf-ncar-era5.s3.amazonaws.com/e5.oper.an.sfc/201801/e5.oper.an.sfc.128_137_tcwv.ll025sc.2018010100_2018013123.nc",
+        "etag": "\"482b9a425b7f8e1b7a56629db9200e50-144\"",
+        "parameter": "128_137_tcwv",
+        "variable": "/TCWV",
+        "units": "kg m**-2",
+        "fields": [
+          {
+            "name": "tcwv",
+            "hour": 0,
+            "sha256": "c50a4e0a83ee2a7ee87bb95a5866aeeb7f3ab27d533d42784f10fa0549e12346"
+          },
+          {
+            "name": "tcwv",
+            "hour": 6,
+            "sha256": "ea9f6546add1cee5f716a125a8ee6e4bfe8449cccafbde0ce3645445203f73e0"
+          },
+          {
+            "name": "tcwv",
+            "hour": 12,
+            "sha256": "f3c6c591d3c080b2aa1ccc93e98b8705e6b01c1a505185cb807fa155ce0345da"
+          }
+        ]
+      },
+      {
+        "url": "https://nsf-ncar-era5.s3.amazonaws.com/e5.oper.an.sfc/201801/e5.oper.an.sfc.228_246_100u.ll025sc.2018010100_2018013123.nc",
+        "etag": "\"f1b1d048e0213ca05df49d1c9c79d150-184\"",
+        "parameter": "228_246_100u",
+        "variable": "/VAR_100U",
+        "units": "m s**-1",
+        "fields": [
+          {
+            "name": "u100m",
+            "hour": 0,
+            "sha256": "e284ca1aa3c769a069b106719a81ed9b0662632079729c585681ab441519c88e"
+          },
+          {
+            "name": "u100m",
+            "hour": 6,
+            "sha256": "2c5266b524d78023fea8bff66642d0493e9e4a54730ca73952b0648d000fd37d"
+          },
+          {
+            "name": "u100m",
+            "hour": 12,
+            "sha256": "98269fb3045f3ba4fcc63474775233d86f8f40308a9fe888d2958ce220511969"
+          }
+        ]
+      },
+      {
+        "url": "https://nsf-ncar-era5.s3.amazonaws.com/e5.oper.an.sfc/201801/e5.oper.an.sfc.228_247_100v.ll025sc.2018010100_2018013123.nc",
+        "etag": "\"4a0dfb6ddbdc804e858832245ddff1bf-188\"",
+        "parameter": "228_247_100v",
+        "variable": "/VAR_100V",
+        "units": "m s**-1",
+        "fields": [
+          {
+            "name": "v100m",
+            "hour": 0,
+            "sha256": "50ff71be394fce9c973184e723d06960da3f71b20a704dc2d92a3bcb33b135e6"
+          },
+          {
+            "name": "v100m",
+            "hour": 6,
+            "sha256": "55e9e9a010b82b309ef3caaa95630f038b63231369c42bf61f015d58916766a4"
+          },
+          {
+            "name": "v100m",
+            "hour": 12,
+            "sha256": "67141174d4d0972a3b13e7e9fddbaa553fb62bb33f183d956be75f1cf9f0e0ad"
+          }
+        ]
+      },
+      {
+        "url": "https://nsf-ncar-era5.s3.amazonaws.com/e5.oper.an.pl/201801/e5.oper.an.pl.128_131_u.ll025uv.2018010100_2018010123.nc",
+        "etag": "\"78c5cf247d3d19b43ec2e5797c672f3a-4\"",
+        "parameter": "128_131_u",
+        "variable": "/U",
+        "units": "m s**-1",
+        "fields": [
+          {
+            "name": "u1000",
+            "hour": 0,
+            "sha256": "487cd3a70713a3fea3ce3b37615c50a8d24992bc3969d8444376c35686ea4167"
+          },
+          {
+            "name": "u850",
+            "hour": 0,
+            "sha256": "042d342f942e6340d9c53193e0126b79f20bf6ef8548a6b97878fb508969ee53"
+          },
+          {
+            "name": "u500",
+            "hour": 0,
+            "sha256": "ec99fed51abab772dbd6654917ffd281a240e498e0c79adf929bbbe18c87728e"
+          },
+          {
+            "name": "u250",
+            "hour": 0,
+            "sha256": "b0e94e2d50e51a7d334a20170824bbeba9483fb1d2cb5c2112efcb71088853d8"
+          },
+          {
+            "name": "u1000",
+            "hour": 6,
+            "sha256": "d38ab53230562cf78268ed0c97887a087b3687c77589fadf7cfef909d92519e3"
+          },
+          {
+            "name": "u850",
+            "hour": 6,
+            "sha256": "2054177b8770996c0abb8913c737c738262d1d3c9fda5d10f7731c8bae733614"
+          },
+          {
+            "name": "u500",
+            "hour": 6,
+            "sha256": "b006cc27b8b45804c4d8e407b963908b6a9d63f2a6a7e0080a8be28bd9ba6d02"
+          },
+          {
+            "name": "u250",
+            "hour": 6,
+            "sha256": "82d6db4aed0a60206bb2090dd1dfb6f2cca97ad6188d28c117b9e85eafd741c2"
+          },
+          {
+            "name": "u1000",
+            "hour": 12,
+            "sha256": "d35b8f374e7f98d3d9fe1ce78facec3bdf4700431aff2d09e2ffdbf3bbf5056d"
+          },
+          {
+            "name": "u850",
+            "hour": 12,
+            "sha256": "f6f325d693ddd1e50b94af0beb80e54c5fda74cfdd9eb142991cd19d57e2ab85"
+          },
+          {
+            "name": "u500",
+            "hour": 12,
+            "sha256": "b5b27d1bf42c757a34234750bb336bf36e3640a25cc28cb2d90463e94fdbb08c"
+          },
+          {
+            "name": "u250",
+            "hour": 12,
+            "sha256": "443b2cf99d2213fbb205ad3d194033fce7743324516e2cdf7fd6615efaa7b2b7"
+          }
+        ]
+      },
+      {
+        "url": "https://nsf-ncar-era5.s3.amazonaws.com/e5.oper.an.pl/201801/e5.oper.an.pl.128_132_v.ll025uv.2018010100_2018010123.nc",
+        "etag": "\"527307b73fbb39a5cdfdeb060ea5a597-4\"",
+        "parameter": "128_132_v",
+        "variable": "/V",
+        "units": "m s**-1",
+        "fields": [
+          {
+            "name": "v1000",
+            "hour": 0,
+            "sha256": "0fa500bbba43268f8b9e5f59e3e9326e29c4b1bc7bb9b8dda0f1b3af5536dd93"
+          },
+          {
+            "name": "v850",
+            "hour": 0,
+            "sha256": "bb9a4adcf86034a650cc3a4dd258ef112b922dfd57679ac0c779d88e418447c2"
+          },
+          {
+            "name": "v500",
+            "hour": 0,
+            "sha256": "f142a2d4e54e27a303a977df08ca4414a09ee9b19a4f7946201c4cc8574a6267"
+          },
+          {
+            "name": "v250",
+            "hour": 0,
+            "sha256": "6d2f5b1749654d985c18ff4383bca4511adcc5f80fd4618dd602cf32ec23eba1"
+          },
+          {
+            "name": "v1000",
+            "hour": 6,
+            "sha256": "c9c561fb6b4804a770e62afe8b795b315e59cc4e60e63cb755fd64a00741b646"
+          },
+          {
+            "name": "v850",
+            "hour": 6,
+            "sha256": "efc5b5a4c5a1ab2b1436440e860a764c9094d9d0b82279fc2be87157565c0461"
+          },
+          {
+            "name": "v500",
+            "hour": 6,
+            "sha256": "fb585f6563e9edb1212de3d71b9ee8c942ba5a4b8e85ae10683c8771c7e4283e"
+          },
+          {
+            "name": "v250",
+            "hour": 6,
+            "sha256": "7533dc5171e330ada5d5fbbbb2c9d245e000bdab33024785d4398bc077318ddc"
+          },
+          {
+            "name": "v1000",
+            "hour": 12,
+            "sha256": "e9f9e3f1c04b0e331978a8320a673a598a8738dd8e18793adf76064c00eb9cff"
+          },
+          {
+            "name": "v850",
+            "hour": 12,
+            "sha256": "d7d33e7f25d3e85a9f28776d31b459a0a83a3dfc08e67a4875ab7616c79600c9"
+          },
+          {
+            "name": "v500",
+            "hour": 12,
+            "sha256": "e82429e196f00ce4e8fd5f3f0ab34a96c4e86f78ca72b35bb2961dd832386021"
+          },
+          {
+            "name": "v250",
+            "hour": 12,
+            "sha256": "b1ecbb7c0fe1aaa710ba5c8d90d48bc97b32c9df54d8c575a20e0f0fb580a9fa"
+          }
+        ]
+      },
+      {
+        "url": "https://nsf-ncar-era5.s3.amazonaws.com/e5.oper.an.pl/201801/e5.oper.an.pl.128_129_z.ll025sc.2018010100_2018010123.nc",
+        "etag": "\"fe4db20507184e907e47e7bafc9e5bab-3\"",
+        "parameter": "128_129_z",
+        "variable": "/Z",
+        "units": "m**2 s**-2",
+        "fields": [
+          {
+            "name": "z1000",
+            "hour": 0,
+            "sha256": "47ebd86a34c3a64d08d23b7eab62a71e6b5b9406d4d34e1815dd50667b76205c"
+          },
+          {
+            "name": "z850",
+            "hour": 0,
+            "sha256": "d059c27a35380fc3e2f9142abc381367277e1f2d93b190c6a61695d56496f997"
+          },
+          {
+            "name": "z500",
+            "hour": 0,
+            "sha256": "7517dea9b8012bea1e2ed414a6b95bd4fc80f964ebb37e7ab55c374ec80c79c2"
+          },
+          {
+            "name": "z50",
+            "hour": 0,
+            "sha256": "7c2f4eb92259ed3e8599b5e5df95bd419272c748102965227d1d42514b4cc3be"
+          },
+          {
+            "name": "z250",
+            "hour": 0,
+            "sha256": "d6c3c62fd7de44c0d9f008be372f69c22da31a184c1f51ca49a0b8eb5db58dfb"
+          },
+          {
+            "name": "z1000",
+            "hour": 6,
+            "sha256": "1a55e761a0758458f6d483de009c679ae62700014eae89639869d8cc7a530413"
+          },
+          {
+            "name": "z850",
+            "hour": 6,
+            "sha256": "a8021651b05fe69b8a550508d29a2fa741304b3649451c4a8097b41e7dd57ca5"
+          },
+          {
+            "name": "z500",
+            "hour": 6,
+            "sha256": "0b3e7b47c27ebf36c2cc96380324872a6dbac1e7bb22627a9dc82c242d58ea01"
+          },
+          {
+            "name": "z50",
+            "hour": 6,
+            "sha256": "361946850a414b4beb6d914d58e01009c77d85fae020fa395925c6cfc14ea907"
+          },
+          {
+            "name": "z250",
+            "hour": 6,
+            "sha256": "32e75857415aaf58fd8fd53502ee1c4c8f97bd10b9e4f289990545a3d890b03e"
+          },
+          {
+            "name": "z1000",
+            "hour": 12,
+            "sha256": "6fe5aee744ad4fdd21ed8088b32ef18e345b805afae4c3b87c887e575e720a46"
+          },
+          {
+            "name": "z850",
+            "hour": 12,
+            "sha256": "b3a516fa040051fff4ea3deed1157ffdf8e67cf4fc6ddea3a6d63bdef11ce242"
+          },
+          {
+            "name": "z500",
+            "hour": 12,
+            "sha256": "cf87abb4831d125a1d65599c7fc7b730d10d822503629b4156cd4e298d0160a3"
+          },
+          {
+            "name": "z50",
+            "hour": 12,
+            "sha256": "40f3616636edcebcd5b115307137536302956e32bfdd66d5b91695072a475bcc"
+          },
+          {
+            "name": "z250",
+            "hour": 12,
+            "sha256": "491e7f88d740620a1438210eadfd205a2192f01646e8051b6be59819e2c564e1"
+          }
+        ]
+      },
+      {
+        "url": "https://nsf-ncar-era5.s3.amazonaws.com/e5.oper.an.pl/201801/e5.oper.an.pl.128_130_t.ll025sc.2018010100_2018010123.nc",
+        "etag": "\"89043d967d682a3125b0dc6d617d0319-3\"",
+        "parameter": "128_130_t",
+        "variable": "/T",
+        "units": "K",
+        "fields": [
+          {
+            "name": "t850",
+            "hour": 0,
+            "sha256": "8d3de6040e1c8a94e4ea4f3703c9363d97fe4ce7e7cf4f03c0a47d3027a28c4c"
+          },
+          {
+            "name": "t500",
+            "hour": 0,
+            "sha256": "1ab8b6cba57093bd0d7cf13b814c42edbf60e5017a4539e105ae1e795980434f"
+          },
+          {
+            "name": "t250",
+            "hour": 0,
+            "sha256": "cf6c699d1d4fd875198bd0e6d0e453c41c295427ebc9e93c2c9f9cdba2887b0c"
+          },
+          {
+            "name": "t850",
+            "hour": 6,
+            "sha256": "d80ef3852a9b9f7e57e4d3b8b5821b103f9d670fd3432ed14c96b3e12864926e"
+          },
+          {
+            "name": "t500",
+            "hour": 6,
+            "sha256": "f556255607d981e83cb4cfc2ecdc166745691eecba4684cbdce6804577b84051"
+          },
+          {
+            "name": "t250",
+            "hour": 6,
+            "sha256": "ffdf501e1a75baede75affed8ea45287e79226815ddb47b9ff33a3c8c1499d88"
+          },
+          {
+            "name": "t850",
+            "hour": 12,
+            "sha256": "22270077d31b53867a97c8065d687f2cc495f205ab60717a30b63e3a12b9d733"
+          },
+          {
+            "name": "t500",
+            "hour": 12,
+            "sha256": "480f25ffd888ce5bb116fb7a36699de55d1b0579bd3ee8ca0bd7ca6dc985075d"
+          },
+          {
+            "name": "t250",
+            "hour": 12,
+            "sha256": "117e5167aeb069f53620ebad49f6382488377a3f65e3d1e27902b7faf51fd7c6"
+          }
+        ]
+      },
+      {
+        "url": "https://nsf-ncar-era5.s3.amazonaws.com/e5.oper.an.pl/201801/e5.oper.an.pl.128_157_r.ll025sc.2018010100_2018010123.nc",
+        "etag": "\"f667fd5536e55386f272eaebe017a196-3\"",
+        "parameter": "128_157_r",
+        "variable": "/R",
+        "units": "%",
+        "fields": [
+          {
+            "name": "r500",
+            "hour": 0,
+            "sha256": "5bb7b09473d235133379cf84236e45c8a7067d6c1774b76ab8118313cf514faa"
+          },
+          {
+            "name": "r850",
+            "hour": 0,
+            "sha256": "227e5ebc2aa0f7ce600939589c698ec30127e997ef77d658f1be3ad916971757"
+          },
+          {
+            "name": "r500",
+            "hour": 6,
+            "sha256": "87b56a2b31e61de411ef9afda76941ddae320a7440ef0e22c3f4ffee839d5ded"
+          },
+          {
+            "name": "r850",
+            "hour": 6,
+            "sha256": "e94d9ef816ef96e4ef03c26d2a39ce35b0f928ac364e8222344a64a5247e61a7"
+          },
+          {
+            "name": "r500",
+            "hour": 12,
+            "sha256": "6835fc09b98f9491026115ceee2929a237561933ca6f831fb822b571425d7922"
+          },
+          {
+            "name": "r850",
+            "hour": 12,
+            "sha256": "ea2066f7b572c94bd637a001636bccb795becfb3050003cf90e763e3d6d7ff6f"
+          }
+        ]
+      }
+    ],
+    "states": {
+      "2018-01-01T00Z.npy": "a664c3ae9269e53eb86713c83e0af5c1914ec1af72dfd15897f4e85f00d7d99c",
+      "2018-01-01T06Z.npy": "0846996f7b008405377b690ff53d96acdcdea9d86a2357ac67c403ca40d80aa7",
+      "2018-01-01T12Z.npy": "7fdb628ffcf0fb33e998b1b06d41c03a9a3234fc64c53269fb5d771979c96475"
+    }
+  },
+  "forecastFiles": {
+    "pytorch": [
+      {
+        "file": "plus-6.npy",
+        "sha256": "d908deef5a5fb0e86534f00b13ed3c39bba75ec84d54093a01c204ad59fac5c8",
+        "seconds": 2.238940792001813
+      },
+      {
+        "file": "plus-12.npy",
+        "sha256": "0e7a9979734aeafe2b21be37e65a9426fbcf5813d40bfb356f1ab35d20d7461a",
+        "seconds": 2.399690083999303
+      }
+    ],
+    "swift": [
+      {
+        "file": "plus-6.npy",
+        "sha256": "4e149a0a5fac8f343cd1e580fd6516a1027a2046a7ff13377a0cec41d9af77b6",
+        "seconds": 1.2257176669991168
+      },
+      {
+        "file": "plus-12.npy",
+        "sha256": "ec6070e0caec4e7ce2e2f974b60178d61efe3bb15e9f3da9378ddb547ff12caf",
+        "seconds": 0.9213757079996867
+      }
+    ],
+    "coreml": [
+      {
+        "file": "plus-6.npy",
+        "sha256": "8c79e786d9bb893454054b53020d89d92defe29d0cc6dfcda2fe44e0d6ca618c",
+        "seconds": 2.9192737500015937
+      },
+      {
+        "file": "plus-12.npy",
+        "sha256": "9cf108b7277086f35f49055cb4dd89624c2db9891d94223d82559e57da6f7333",
+        "seconds": 0.5852785409988428
+      }
+    ],
+    "coreml-restored": [
+      {
+        "file": "plus-6.npy",
+        "sha256": "c4f70db4a6ac0f9447737e41d9d264d3b3667b0cc8374b21138b81a1857537cd",
+        "seconds": 1.8535550419983338
+      },
+      {
+        "file": "plus-12.npy",
+        "sha256": "da9a197f64d521685d5a2c188d4ffab47a3235f264a6f9c8fa6ad6793c823ebd",
+        "seconds": 0.8666664170013973
+      }
+    ]
+  },
+  "swiftBinarySHA256": "79158d6d77795ea8626ad9b005fceed052c6915ccdc1a27ae76490cfcbba074a",
+  "swiftCheckpointSHA256": "08c3b8c3f609d5646af271f5cd3f4147df4a174e91f44296e7818c0c0af26ad6",
+  "restoredCoreML": {
+    "changes": {
+      "typedOutputs": 552,
+      "slices": 48,
+      "pads": 24,
+      "integerConstants": 240
+    },
+    "files": {
+      "Manifest.json": "9a43fff23fd087b242f943ad8f4c230e8fd1c1e0d7db5f4b4b435aac8d374f79",
+      "Data/com.apple.CoreML/model.mlmodel": "d339cb10f1ff44462e4c6b804cfc6a6c189f10885a5bc5286b4b102dd83bf886",
+      "Data/com.apple.CoreML/weights/weight.bin": "b07c946579bc483def669bc45cf34750f321612d614bde8339689cc3838a2634"
+    }
+  },
+  "diagnostic": {
+    "firstBlock": {
+      "embedding": {
+        "shape": [
+          1,
+          90,
+          180,
+          768
+        ],
+        "relativeL2": 0.0003093246213976076,
+        "rmsRatio": 0.999997015324029,
+        "maxAbs": 0.031894683837890625
+      },
+      "layerNorm": {
+        "shape": [
+          1,
+          90,
+          180,
+          768
+        ],
+        "relativeL2": 0.0004115817661339862,
+        "rmsRatio": 0.9999877209480323,
+        "maxAbs": 0.013769149780273438
+      },
+      "rfftReal": {
+        "shape": [
+          1,
+          90,
+          91,
+          8,
+          96
+        ],
+        "relativeL2": 0.0005434900856619025,
+        "rmsRatio": 0.9998291083736531,
+        "maxAbs": 0.599609375
+      },
+      "rfftImag": {
+        "shape": [
+          1,
+          90,
+          91,
+          8,
+          96
+        ],
+        "relativeL2": 0.0023044491445019565,
+        "rmsRatio": 0.9999670826195763,
+        "maxAbs": 0.08038336411118507
+      },
+      "filterResult": {
+        "shape": [
+          1,
+          90,
+          180,
+          768
+        ],
+        "relativeL2": 0.8638062788684152,
+        "rmsRatio": 0.2659931753839187,
+        "maxAbs": 88.30667114257812
+      },
+      "afterBlock0": {
+        "shape": [
+          1,
+          90,
+          180,
+          768
+        ],
+        "relativeL2": 4.162281268788113,
+        "rmsRatio": 4.893924220158541,
+        "maxAbs": 274.1442337036133
+      }
+    },
+    "publishedFirstFilterRetainedSlice": [
+      8,
+      1,
+      46,
+      23,
+      96
+    ],
+    "upstreamGrid": [
+      90,
+      180
+    ],
+    "upstreamFraction": 1.0,
+    "upstreamFirstFilterBands": [
+      90,
+      46
+    ],
+    "previewVsHalfWindowFP32": {
+      "shape": [
+        1,
+        90,
+        180,
+        768
+      ],
+      "relativeL2": 0.0005196848358191617,
+      "rmsRatio": 0.9999888142049688,
+      "maxAbs": 0.0216064453125
+    },
+    "originalPackageMutated": false
+  },
+  "metricsSHA256": "6ed0b0f6134972a9968d2d0635fd647576b90ab7a7b544a8e818cbca4aa4368b"
+}

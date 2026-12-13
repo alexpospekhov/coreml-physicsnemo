@@ -1,0 +1,27 @@
+{
+  "experiment_id": "E-001",
+  "date": "2026-12-13",
+  "host": "Mac15,9 (Apple M3 Max, 48 GB UMA)",
+  "toolchain": "macOS 27.3 RC (26C60), Xcode 27.3 RC (27C47), Swift 6.4.4",
+  "command": "swift test -j 8 2>&1 | xcsift",
+  "exit_code": 0,
+  "status": "PROVEN",
+  "summary": {
+    "warnings": 0,
+    "linker_errors": 0,
+    "errors": 0,
+    "passed_tests": 3,
+    "failed_tests": 0,
+    "build_time": "25.88 secs",
+    "test_time": "0.006s"
+  },
+  "targets_built": [
+    "AppleSiliconPhysics",
+    "PhysicsRuntimeTests"
+  ],
+  "tests_passed": [
+    "PhysicsRuntimeTests.testPathsAndChangedBytes",
+    "PhysicsRuntimeTests.testVolumeDecodingInPhysicalUnits",
+    "PhysicsRuntimeTests.testValidationAndPerFieldError"
+  ]
+}

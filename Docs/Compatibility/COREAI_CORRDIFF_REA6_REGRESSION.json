@@ -1,0 +1,32 @@
+{
+  "checkpoint_sha256": "e4302c6e36dd40af1a353c236b2b857800f7a6252dc6e1e83a59576879db766e",
+  "source_revision": "a078229716ce39d9d9273b23d54b073d3adb925e",
+  "client_sha256": "69c27d51ef8b2de2985737842ebd447a116b613dec776cf9fafb3a0db6cee238",
+  "asset_files": {
+    "main.hash": "e85192c4eb73d824a590a4d0bf0a7a728ac5e8059fbd63f4364cba0544a11a2e",
+    "main.mlirb": "06a48d1408bfff7bf915d7e0c63312e34ccbaee8966e6fdc80dbc9bf7f79ba79",
+    "metadata.json": "00f0194c357fcae1fe9be3e163b08c544f20f47ddd53013ffc5d85974a67ac68"
+  },
+  "cases": [
+    {
+      "input_sha256": "a7614748e563c7fd87e12d39c66abe16de2a694157ab36a24ad83d0f4654d2cd",
+      "output_sha256": "6cc8f5cdb3a20c8e4d0a1e079b7c869778f81c9b7cccaf34dd67cbb26925b750",
+      "shape": [
+        1,
+        45,
+        256,
+        256
+      ],
+      "mae": 3.116595337360195e-07,
+      "max_abs": 2.574920654296875e-05,
+      "relative_l2": 1.2352605835985742e-06
+    }
+  ],
+  "input_kind": "Synthetic normalized COSMO-REA6 dimensions; no observation-based skill measurement",
+  "legacy_coreml_same_input": {
+    "mae": 0.19438543915748596,
+    "max_abs": 4.333301544189453,
+    "relative_l2": 0.6440383791923523,
+    "compiled_mil_sha256": "f77da8e9d20ef43ed23dfdfe35180a1ca4bd497729f967ee4de3dbaacfab12fe"
+  }
+}

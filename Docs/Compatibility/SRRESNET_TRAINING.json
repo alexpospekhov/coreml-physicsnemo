@@ -1,0 +1,68 @@
+{
+  "clientSHA256": "fcdfb80e7ee95ce40e121afd88e48ae0e50f9959bbe1e03d6b91dcf5007012b9",
+  "stateSHA256": "5f1641bfcdf5d183b4ef0843e452cfe992271b9fc2e0854c2e6e422e03d5165a",
+  "learningRate": 0.002,
+  "results": [
+    {
+      "device": "cpu",
+      "step": 1,
+      "maxWeightError": 7.450580596923828e-09,
+      "gradientMaxAbs": 7.301568984985352e-07,
+      "runningBufferMaxAbs": 7.450580596923828e-09,
+      "resumedPredictionMaxAbs": 2.384185791015625e-07
+    },
+    {
+      "device": "cpu",
+      "step": 2,
+      "maxWeightError": 1.4901161193847656e-08,
+      "gradientMaxAbs": 4.2049214243888855e-07,
+      "runningBufferMaxAbs": 5.960464477539063e-08,
+      "resumedPredictionMaxAbs": 1.4901161193847656e-07
+    },
+    {
+      "device": "gpu",
+      "step": 1,
+      "maxWeightError": 7.450580596923828e-09,
+      "gradientMaxAbs": 5.662441253662109e-07,
+      "runningBufferMaxAbs": 5.587935447692871e-09,
+      "resumedPredictionMaxAbs": 2.384185791015625e-07
+    },
+    {
+      "device": "gpu",
+      "step": 2,
+      "maxWeightError": 7.450580596923828e-09,
+      "gradientMaxAbs": 4.023313522338867e-07,
+      "runningBufferMaxAbs": 5.960464477539063e-08,
+      "resumedPredictionMaxAbs": 1.9371509552001953e-07
+    }
+  ],
+  "rejectedUpdatePreservesCheckpoint": true,
+  "emptyBatch": [
+    "cpu",
+    "gpu"
+  ],
+  "defaultConstructor": [
+    {
+      "device": "cpu",
+      "outputShape": [
+        1,
+        1,
+        16,
+        16,
+        16
+      ],
+      "maxAbs": 9.220093488693237e-08
+    },
+    {
+      "device": "gpu",
+      "outputShape": [
+        1,
+        1,
+        16,
+        16,
+        16
+      ],
+      "maxAbs": 8.288770914077759e-08
+    }
+  ]
+}

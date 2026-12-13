@@ -1,0 +1,573 @@
+{
+  "generator": "Tools/gen_paper_numbers.py",
+  "total_macros": 81,
+  "claims": [
+    {
+      "macro": "\\NumArchTotal",
+      "value": "32",
+      "source": "Docs/Compatibility/upstream.tsv",
+      "field": "count(id starts registry:)",
+      "source_sha256": "f061af4544588942"
+    },
+    {
+      "macro": "\\NumArchVerified",
+      "value": "32",
+      "source": "Docs/Compatibility/upstream.tsv",
+      "field": "count(swift_status verified*)",
+      "source_sha256": "f061af4544588942"
+    },
+    {
+      "macro": "\\NumArchUnmapped",
+      "value": "0",
+      "source": "Docs/Compatibility/upstream.tsv",
+      "field": "count(swift_status == unmapped)",
+      "source_sha256": "f061af4544588942"
+    },
+    {
+      "macro": "\\NumCkptTotal",
+      "value": "26",
+      "source": "Docs/Compatibility/coreai-weight-inventory.json",
+      "field": "distinct_checkpoints",
+      "source_sha256": "21025ab0338e68fd"
+    },
+    {
+      "macro": "\\NumCkptExecuted",
+      "value": "26",
+      "source": "Docs/Compatibility/coreai-weight-inventory.json",
+      "field": "executed_checkpoints",
+      "source_sha256": "21025ab0338e68fd"
+    },
+    {
+      "macro": "\\NumHFModels",
+      "value": "24",
+      "source": "hf-dataset-coreai-v1/release.json",
+      "field": "stagedCoreAIModels",
+      "source_sha256": "3d2ba9a9011120f7"
+    },
+    {
+      "macro": "\\HFSizeGB",
+      "value": "15.36",
+      "source": "hf-dataset-coreai-v1/release.json",
+      "field": "stagedCoreAIBytes / 1e9",
+      "source_sha256": "3d2ba9a9011120f7"
+    },
+    {
+      "macro": "\\HFSizeGiB",
+      "value": "14.30",
+      "source": "hf-dataset-coreai-v1/release.json",
+      "field": "stagedCoreAIBytes / 2^30",
+      "source_sha256": "3d2ba9a9011120f7"
+    },
+    {
+      "macro": "\\CatalogSHAShort",
+      "value": "ca8c32009b3a",
+      "source": "hf-dataset-coreai-v1/release.json",
+      "field": "coreaiCatalogSHA256[:12]",
+      "source_sha256": "3d2ba9a9011120f7"
+    },
+    {
+      "macro": "\\DPOTMaxOut",
+      "value": "2.98e-08",
+      "source": "Docs/Compatibility/DPOT_REGRESSION.json",
+      "field": "max(maxOutputAbs)",
+      "source_sha256": "41fe57015c1e14c1"
+    },
+    {
+      "macro": "\\DPOTMaxPGrad",
+      "value": "3.58e-07",
+      "source": "Docs/Compatibility/DPOT_REGRESSION.json",
+      "field": "max(maxParamGradAbs)",
+      "source_sha256": "41fe57015c1e14c1"
+    },
+    {
+      "macro": "\\DiffUNetMaxPGrad",
+      "value": "5.07e-07",
+      "source": "Docs/Compatibility/DIFFUSION_UNETS_REGRESSION.json",
+      "field": "max(maxParamGradAbs)",
+      "source_sha256": "d22a4a0285e79f7b"
+    },
+    {
+      "macro": "\\SwinMaxOut",
+      "value": "3.34e-06",
+      "source": "Docs/Compatibility/BATCH_A_REGRESSION.json",
+      "field": "max(swinrnn maxOutputAbs)",
+      "source_sha256": "698c8bbb67e4dec6"
+    },
+    {
+      "macro": "\\VFGNMaxOut",
+      "value": "2.61e-07",
+      "source": "Docs/Compatibility/BATCH_A_REGRESSION.json",
+      "field": "max(vfgn maxOutputAbs)",
+      "source_sha256": "698c8bbb67e4dec6"
+    },
+    {
+      "macro": "\\TransolverMLXOut",
+      "value": "7.08e-08",
+      "source": "Docs/Compatibility/TRANSOLVER_REGRESSION.json",
+      "field": "max(maxOutputAbs)",
+      "source_sha256": "e8035b245a58954a"
+    },
+    {
+      "macro": "\\TransolverMLXPGrad",
+      "value": "6.20e-06",
+      "source": "Docs/Compatibility/TRANSOLVER_REGRESSION.json",
+      "field": "max(maxParamGradAbs)",
+      "source_sha256": "e8035b245a58954a"
+    },
+    {
+      "macro": "\\FIGConvMLXOut",
+      "value": "5.22e-07",
+      "source": "Docs/Compatibility/FIGCONVUNET_REGRESSION.json",
+      "field": "max(maxOutputAbs)",
+      "source_sha256": "6f15b60a7ad785f7"
+    },
+    {
+      "macro": "\\FIGConvMLXPGrad",
+      "value": "1.49e-06",
+      "source": "Docs/Compatibility/FIGCONVUNET_REGRESSION.json",
+      "field": "max(maxParamGradAbs)",
+      "source_sha256": "6f15b60a7ad785f7"
+    },
+    {
+      "macro": "\\HRRRParamsM",
+      "value": "678.4",
+      "source": "Docs/Compatibility/COREAI_CORRDIFF_ERA5_HRRR.json",
+      "field": "parameters / 1e6",
+      "source_sha256": "546ed3ba91a867a8"
+    },
+    {
+      "macro": "\\HRRRMAE",
+      "value": "5.21e-07",
+      "source": "Docs/Compatibility/COREAI_CORRDIFF_ERA5_HRRR.json",
+      "field": "cases[0].mae",
+      "source_sha256": "546ed3ba91a867a8"
+    },
+    {
+      "macro": "\\HRRRDistilParamsM",
+      "value": "707.6",
+      "source": "Docs/Compatibility/COREAI_CORRDIFF_ERA5_HRRR_DISTIL.json",
+      "field": "parameters / 1e6",
+      "source_sha256": "97bbb20b851d1b72"
+    },
+    {
+      "macro": "\\HRRRDistilMAE",
+      "value": "5.28e-07",
+      "source": "Docs/Compatibility/COREAI_CORRDIFF_ERA5_HRRR_DISTIL.json",
+      "field": "cases[0].mae",
+      "source_sha256": "97bbb20b851d1b72"
+    },
+    {
+      "macro": "\\FCNCoreAITempMAE",
+      "value": "2.75e-05",
+      "source": "Docs/Compatibility/COREAI_FOURCASTNET_V1.json",
+      "field": "cases[0].t2m_weighted_mae_vs_pytorch_K",
+      "source_sha256": "1a92bc574c28d796"
+    },
+    {
+      "macro": "\\TotalANEIntervals",
+      "value": "0",
+      "source": "Docs/Compatibility/COREAI_INSTRUMENTS_BENCHMARK.json",
+      "field": "sum(ane_interval_count)",
+      "source_sha256": "6418742d985f04c6"
+    },
+    {
+      "macro": "\\DLWPWarmMs",
+      "value": "8.42",
+      "source": "Docs/Compatibility/COREAI_INSTRUMENTS_BENCHMARK.json",
+      "field": "DLWP-CS64.xctrace_warm_median_ms",
+      "source_sha256": "6418742d985f04c6"
+    },
+    {
+      "macro": "\\DLWPCompileMs",
+      "value": "352.5",
+      "source": "Docs/Compatibility/COREAI_INSTRUMENTS_BENCHMARK.json",
+      "field": "DLWP-CS64.compile_asset_ms",
+      "source_sha256": "6418742d985f04c6"
+    },
+    {
+      "macro": "\\TransolverWarmMs",
+      "value": "8.95",
+      "source": "Docs/Compatibility/COREAI_INSTRUMENTS_BENCHMARK.json",
+      "field": "Transolver-Surface.xctrace_warm_median_ms",
+      "source_sha256": "6418742d985f04c6"
+    },
+    {
+      "macro": "\\TransolverCompileMs",
+      "value": "625.5",
+      "source": "Docs/Compatibility/COREAI_INSTRUMENTS_BENCHMARK.json",
+      "field": "Transolver-Surface.compile_asset_ms",
+      "source_sha256": "6418742d985f04c6"
+    },
+    {
+      "macro": "\\GeoTransolverWarmMs",
+      "value": "15.07",
+      "source": "Docs/Compatibility/COREAI_INSTRUMENTS_BENCHMARK.json",
+      "field": "GeoTransolver-Surface.xctrace_warm_median_ms",
+      "source_sha256": "6418742d985f04c6"
+    },
+    {
+      "macro": "\\GeoTransolverCompileMs",
+      "value": "1220.0",
+      "source": "Docs/Compatibility/COREAI_INSTRUMENTS_BENCHMARK.json",
+      "field": "GeoTransolver-Surface.compile_asset_ms",
+      "source_sha256": "6418742d985f04c6"
+    },
+    {
+      "macro": "\\FIGConvNetWarmMs",
+      "value": "63.19",
+      "source": "Docs/Compatibility/COREAI_INSTRUMENTS_BENCHMARK.json",
+      "field": "FIGConvNet-DrivAerML-Surface.xctrace_warm_median_ms",
+      "source_sha256": "6418742d985f04c6"
+    },
+    {
+      "macro": "\\FIGConvNetCompileMs",
+      "value": "2890.0",
+      "source": "Docs/Compatibility/COREAI_INSTRUMENTS_BENCHMARK.json",
+      "field": "FIGConvNet-DrivAerML-Surface.compile_asset_ms",
+      "source_sha256": "6418742d985f04c6"
+    },
+    {
+      "macro": "\\DoMINOWarmMs",
+      "value": "157.10",
+      "source": "Docs/Compatibility/COREAI_INSTRUMENTS_BENCHMARK.json",
+      "field": "DoMINO-Surface.xctrace_warm_median_ms",
+      "source_sha256": "6418742d985f04c6"
+    },
+    {
+      "macro": "\\DoMINOCompileMs",
+      "value": "1260.0",
+      "source": "Docs/Compatibility/COREAI_INSTRUMENTS_BENCHMARK.json",
+      "field": "DoMINO-Surface.compile_asset_ms",
+      "source_sha256": "6418742d985f04c6"
+    },
+    {
+      "macro": "\\FourCastNetWarmMs",
+      "value": "295.32",
+      "source": "Docs/Compatibility/COREAI_INSTRUMENTS_BENCHMARK.json",
+      "field": "FourCastNet-v1.xctrace_warm_median_ms",
+      "source_sha256": "6418742d985f04c6"
+    },
+    {
+      "macro": "\\FourCastNetCompileMs",
+      "value": "882.4",
+      "source": "Docs/Compatibility/COREAI_INSTRUMENTS_BENCHMARK.json",
+      "field": "FourCastNet-v1.compile_asset_ms",
+      "source_sha256": "6418742d985f04c6"
+    },
+    {
+      "macro": "\\StormCastUNetWarmMs",
+      "value": "648.21",
+      "source": "Docs/Compatibility/COREAI_INSTRUMENTS_BENCHMARK.json",
+      "field": "StormCast-v1-UNet.xctrace_warm_median_ms",
+      "source_sha256": "6418742d985f04c6"
+    },
+    {
+      "macro": "\\StormCastUNetCompileMs",
+      "value": "1730.0",
+      "source": "Docs/Compatibility/COREAI_INSTRUMENTS_BENCHMARK.json",
+      "field": "StormCast-v1-UNet.compile_asset_ms",
+      "source_sha256": "6418742d985f04c6"
+    },
+    {
+      "macro": "\\MaxANEWatts",
+      "value": "0.0000",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "max(ane_only_w)",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\DLWPGPUW",
+      "value": "10.0",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "DLWP-CS64.power_watts.gpu_only_w",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\DLWPSoCW",
+      "value": "36.9",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "DLWP-CS64.power_watts.soc_chip_w",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\DLWPSysW",
+      "value": "61.4",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "DLWP-CS64.power_watts.whole_system_w",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\DLWPGPUJ",
+      "value": "0.072",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "DLWP-CS64.energy_joules_per_prediction.gpu_only_j",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\DLWPSoCJ",
+      "value": "0.264",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "DLWP-CS64.energy_joules_per_prediction.soc_chip_j",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\DLWPSysJ",
+      "value": "0.440",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "DLWP-CS64.energy_joules_per_prediction.whole_system_j",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\TransolverGPUW",
+      "value": "29.4",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "Transolver-Surface.power_watts.gpu_only_w",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\TransolverSoCW",
+      "value": "57.0",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "Transolver-Surface.power_watts.soc_chip_w",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\TransolverSysW",
+      "value": "79.7",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "Transolver-Surface.power_watts.whole_system_w",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\TransolverGPUJ",
+      "value": "0.285",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "Transolver-Surface.energy_joules_per_prediction.gpu_only_j",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\TransolverSoCJ",
+      "value": "0.554",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "Transolver-Surface.energy_joules_per_prediction.soc_chip_j",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\TransolverSysJ",
+      "value": "0.774",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "Transolver-Surface.energy_joules_per_prediction.whole_system_j",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\GeoTransolverGPUW",
+      "value": "20.4",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "GeoTransolver-Surface.power_watts.gpu_only_w",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\GeoTransolverSoCW",
+      "value": "42.0",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "GeoTransolver-Surface.power_watts.soc_chip_w",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\GeoTransolverSysW",
+      "value": "63.3",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "GeoTransolver-Surface.power_watts.whole_system_w",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\GeoTransolverGPUJ",
+      "value": "0.311",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "GeoTransolver-Surface.energy_joules_per_prediction.gpu_only_j",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\GeoTransolverSoCJ",
+      "value": "0.639",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "GeoTransolver-Surface.energy_joules_per_prediction.soc_chip_j",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\GeoTransolverSysJ",
+      "value": "0.963",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "GeoTransolver-Surface.energy_joules_per_prediction.whole_system_j",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\FIGConvNetGPUW",
+      "value": "19.4",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "FIGConvNet-DrivAerML-Surface.power_watts.gpu_only_w",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\FIGConvNetSoCW",
+      "value": "54.1",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "FIGConvNet-DrivAerML-Surface.power_watts.soc_chip_w",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\FIGConvNetSysW",
+      "value": "72.8",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "FIGConvNet-DrivAerML-Surface.power_watts.whole_system_w",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\FIGConvNetGPUJ",
+      "value": "1.296",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "FIGConvNet-DrivAerML-Surface.energy_joules_per_prediction.gpu_only_j",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\FIGConvNetSoCJ",
+      "value": "3.622",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "FIGConvNet-DrivAerML-Surface.energy_joules_per_prediction.soc_chip_j",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\FIGConvNetSysJ",
+      "value": "4.870",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "FIGConvNet-DrivAerML-Surface.energy_joules_per_prediction.whole_system_j",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\DoMINOGPUW",
+      "value": "8.8",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "DoMINO-Surface.power_watts.gpu_only_w",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\DoMINOSoCW",
+      "value": "29.6",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "DoMINO-Surface.power_watts.soc_chip_w",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\DoMINOSysW",
+      "value": "62.1",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "DoMINO-Surface.power_watts.whole_system_w",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\DoMINOGPUJ",
+      "value": "1.783",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "DoMINO-Surface.energy_joules_per_prediction.gpu_only_j",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\DoMINOSoCJ",
+      "value": "5.972",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "DoMINO-Surface.energy_joules_per_prediction.soc_chip_j",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\DoMINOSysJ",
+      "value": "12.536",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "DoMINO-Surface.energy_joules_per_prediction.whole_system_j",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\FourCastNetGPUW",
+      "value": "27.6",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "FourCastNet-v1.power_watts.gpu_only_w",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\FourCastNetSoCW",
+      "value": "55.8",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "FourCastNet-v1.power_watts.soc_chip_w",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\FourCastNetSysW",
+      "value": "77.6",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "FourCastNet-v1.power_watts.whole_system_w",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\FourCastNetGPUJ",
+      "value": "8.363",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "FourCastNet-v1.energy_joules_per_prediction.gpu_only_j",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\FourCastNetSoCJ",
+      "value": "16.912",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "FourCastNet-v1.energy_joules_per_prediction.soc_chip_j",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\FourCastNetSysJ",
+      "value": "23.517",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "FourCastNet-v1.energy_joules_per_prediction.whole_system_j",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\StormCastUNetGPUW",
+      "value": "34.2",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "StormCast-v1-UNet.power_watts.gpu_only_w",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\StormCastUNetSoCW",
+      "value": "59.0",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "StormCast-v1-UNet.power_watts.soc_chip_w",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\StormCastUNetSysW",
+      "value": "78.2",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "StormCast-v1-UNet.power_watts.whole_system_w",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\StormCastUNetGPUJ",
+      "value": "22.152",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "StormCast-v1-UNet.energy_joules_per_prediction.gpu_only_j",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\StormCastUNetSoCJ",
+      "value": "38.192",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "StormCast-v1-UNet.energy_joules_per_prediction.soc_chip_j",
+      "source_sha256": "19d612034c08049c"
+    },
+    {
+      "macro": "\\StormCastUNetSysJ",
+      "value": "50.604",
+      "source": "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json",
+      "field": "StormCast-v1-UNet.energy_joules_per_prediction.whole_system_j",
+      "source_sha256": "19d612034c08049c"
+    }
+  ]
+}

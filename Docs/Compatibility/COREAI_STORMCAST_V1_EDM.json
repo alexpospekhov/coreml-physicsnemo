@@ -1,0 +1,86 @@
+{
+  "kind": "edm",
+  "checkpoint_sha256": "28b1c4694279c6e01a1380d5b1f7ff4cc670974c4fed225787b125ee345d95e1",
+  "client_sha256": "d131ff083cb03590abb9f959d5849e8b6a9fce17cb4fa2f34e48dcd7a813d793",
+  "parameters": 121058275,
+  "config": {
+    "img_resolution": [
+      512,
+      640
+    ],
+    "img_channels": 299,
+    "label_dim": 0,
+    "use_fp16": false,
+    "sigma_min": 0.0,
+    "sigma_max": "Infinity",
+    "sigma_data": 0.5,
+    "model_type": "SongUNet",
+    "channel_mult": [
+      1,
+      2,
+      2,
+      2,
+      2
+    ],
+    "attn_resolutions": [],
+    "additive_pos_embed": true,
+    "img_in_channels": null,
+    "img_out_channels": 99
+  },
+  "asset_files": {
+    "main.hash": "d3a3bb7864ad5187b456554bfbf1d4dd9c049e682da39923e3a6ee48d16470d5",
+    "main.mlirb": "ba81d24059cb4ac489672319fefffac2bb69d7a7180d2892930cc65d80e5ef7f",
+    "metadata.json": "3202e2896b7ce7a28c8acdc0825db39588d405e5d07db774715718bdad697ce5"
+  },
+  "signature": [
+    {
+      "name": "main",
+      "inputs": [
+        {
+          "name": "state",
+          "type": "NDArray (Float32, 1 \u00d7 99 \u00d7 512 \u00d7 640)"
+        },
+        {
+          "name": "condition",
+          "type": "NDArray (Float32, 1 \u00d7 200 \u00d7 512 \u00d7 640)"
+        },
+        {
+          "type": "NDArray (Float32, 1)",
+          "name": "sigma"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "denoised",
+          "type": "NDArray (Float32, 1 \u00d7 99 \u00d7 512 \u00d7 640)"
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "kind": "edm",
+      "shape": [
+        1,
+        99,
+        512,
+        640
+      ],
+      "sigma": 0.5,
+      "synthetic_normalized": true,
+      "input_sha256": {
+        "state": "d4512b42000397e9d88c6513143299cc087c79152f631e68ddf0529b31c19610",
+        "condition": "8c8750313d2d031f9aa2956fa2add5c54eed35fa781b04e859583b2ad3efa1d3",
+        "sigma": "d99e58435243d9fef9c88273b8d553b4fba4d0baf8009d29eae74fa99e0d9f57"
+      },
+      "output_sha256": "1b852ca40804bb915b8818bbd25808adf9206296c16a227eb95161aa29e11dd4",
+      "swift_timing_ms": {
+        "load_ms": 2346.504833,
+        "run_ms": 1073.073208
+      },
+      "mae": 2.8585103673189865e-07,
+      "max_abs": 1.3865530490875244e-05,
+      "relative_l2": 1.4616091033098751e-06
+    }
+  ]
+}

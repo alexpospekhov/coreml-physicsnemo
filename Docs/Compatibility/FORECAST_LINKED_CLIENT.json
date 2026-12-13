@@ -1,0 +1,21 @@
+{
+  "client_sha256": "7f3cb4603905591e7f89e0e9078b1fc0b9c2b9c0fa88a734d9c0ddf3cc66df00",
+  "catalog_sha256": "ea460d9d457b0fbb78a48848b2b644d3cebfefc2f4f918f1f950295bb9f7e17f",
+  "input_sha256": "cdaa7739d689f568147782d9898415cf6ab2536608984cb0f40ea097c6983e26",
+  "output_sha256": "04cdc3470a859d92c8599169f5b123c381860c49066facf8bbf0571b3587081d",
+  "network": "inbound/outbound denied for both client processes",
+  "fresh_cache_then_binary_identical_replay": true,
+  "same_compiled_cache_inode": true,
+  "variable": "t2m",
+  "valid_time": "2018-01-01T06:00Z",
+  "sites": 1036800,
+  "comparison_to_era5": {
+    "mae_K": 0.4698244608333447,
+    "rmse_K": 0.7649393475133007
+  },
+  "comparison_to_pytorch": {
+    "mae_K": 0.026810598878770665,
+    "rmse_K": 0.033825471970669055
+  },
+  "interpreter_output_identical": true
+}

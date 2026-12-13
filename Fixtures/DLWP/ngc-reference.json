@@ -1,0 +1,116 @@
+{
+  "upstream": "7e08f49f0af9af547f5834abbdcb7c486e2a4f32",
+  "source": "https://api.ngc.nvidia.com/v2/models/nvidia/modulus/modulus_dlwp_cubesphere/versions/v0.2/files/dlwp_cubesphere.zip",
+  "archiveSHA256": "4aeb81ca8d4ad861a0d480c22815e973d301f91a28ebf4a81598813f32baef88",
+  "mdlusSHA256": "d5fca730f37fd2b5d439a5cc0a17d728d351b785c6fc865305fb8f945ed8b670",
+  "stateSHA256": "b8863025f77ae8d4af43f42d01c96744a3018ae4b7eaa407056001dc74cdea03",
+  "cfg": {
+    "nr_input_channels": 18,
+    "nr_output_channels": 14,
+    "nr_initial_channels": 64,
+    "activation_fn": "leaky_relu",
+    "depth": 2,
+    "clamp_activation": [
+      null,
+      10.0
+    ]
+  },
+  "parameters": 2678940,
+  "weights": "trained NVIDIA NGC v0.2",
+  "channels": [
+    "t850",
+    "z1000",
+    "z700",
+    "z500",
+    "z300",
+    "tcwv",
+    "t2m"
+  ],
+  "channelUnits": [
+    "K",
+    "m2/s2",
+    "m2/s2",
+    "m2/s2",
+    "m2/s2",
+    "kg/m2",
+    "K"
+  ],
+  "strictStateEqual": true,
+  "torch": "2.10.0",
+  "inputSHA256": "78b739d9a5dded52255cf27407718ca54068f35d3962d862ba30c24e3d56fc79",
+  "pytorchSHA256": "4e0d8aa28bfb0958ca3b590dd1149221c2dff27d4763fdb4b91a4ad39020cfc1",
+  "utcInitial": "2018-01-02T00:00:00+00:00",
+  "reference": {
+    "url": "https://nsf-ncar-era5.s3.amazonaws.com/e5.oper.an.sfc/201801/e5.oper.an.sfc.128_167_2t.ll025sc.2018010100_2018013123.nc",
+    "etag": "\"5ca8d9bd7575cfad07a24ec5c3006c7b-135\"",
+    "parameter": "128_167_2t",
+    "variable": "/VAR_2T",
+    "units": "K",
+    "fields": [
+      {
+        "name": "t2m",
+        "hour": 24,
+        "sha256": "54bc43708b0815d3932b601af99c827a8d19b74cf823568e24a1d0efcf047bd8"
+      },
+      {
+        "name": "t2m",
+        "hour": 30,
+        "sha256": "69d69b244d79ce3aa2dd1b5b73b7d86f16e1742c800a8379a77649d0eb8c9879"
+      },
+      {
+        "name": "t2m",
+        "hour": 36,
+        "sha256": "8ddcab61bb71ab10d4d5796396b09837baeb186c25056ce64037293dbef0e2ab"
+      }
+    ]
+  },
+  "temperatureUnits": "K",
+  "solarTimesUTC": [
+    "2018-01-02T00:00:00+00:00",
+    "2018-01-02T06:00:00+00:00"
+  ],
+  "inputAnalysisTimesUTC": [
+    "2018-01-01T18:00:00Z",
+    "2018-01-02T00:00:00+00:00"
+  ],
+  "remapVsInitial": {
+    "mae": 0.5311361964299008,
+    "rmse": 1.0736767325656977
+  },
+  "leads": [
+    {
+      "hours": 6,
+      "pytorchVsERA5": {
+        "mae": 1.7097342060017375,
+        "rmse": 3.2103990430630143
+      },
+      "persistenceVsERA5": {
+        "mae": 1.262855866004954,
+        "rmse": 2.3431882827073425
+      },
+      "remappedPersistenceVsERA5": {
+        "mae": 1.3660357490477382,
+        "rmse": 2.4809461872324716
+      }
+    },
+    {
+      "hours": 12,
+      "pytorchVsERA5": {
+        "mae": 1.6462667730102953,
+        "rmse": 2.9720488660765865
+      },
+      "persistenceVsERA5": {
+        "mae": 1.8097192050238025,
+        "rmse": 3.3383280729945723
+      },
+      "remappedPersistenceVsERA5": {
+        "mae": 1.8723475114378754,
+        "rmse": 3.4032430707126338
+      }
+    }
+  ],
+  "clientSHA256": null,
+  "devices": [],
+  "atol": 0.0003,
+  "rtol": 0.0005
+}

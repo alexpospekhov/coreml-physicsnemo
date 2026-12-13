@@ -1,0 +1,107 @@
+{
+  "torch": "2.10.0",
+  "cpu_threads": 4,
+  "synthetic": true,
+  "cases": [
+    {
+      "kind": "regression",
+      "checkpoint_sha256": "eb65a2a0e3030ba54b2f67faf394cf8beb8f092c5d1280355853f707810d6070",
+      "inputs": "39475cc16f7198635acb5cc1a66ac69d756e4e96e734e4e603de89adc2fbe9b3",
+      "output_sha256": {
+        "cpu": "d2680050c3e65454d94528d912b5ebd4a0993518b7f7b093bc8d44c2cb45920c",
+        "mps-a": "93575152b0f7b93e5b91499bda606e4cecabe088e3990e53e12cfc014d295141",
+        "mps-b": "93575152b0f7b93e5b91499bda606e4cecabe088e3990e53e12cfc014d295141",
+        "swift-a": "1dae0355345c56df1b40f5c022bce7301de63bf2311f3cafd6796c41210ceb8e",
+        "swift-b": "66b5a703d1f8a483ddf830d1455fffef7de13bffd4994b284669d003c9b6d2c8",
+        "first": "66b5a703d1f8a483ddf830d1455fffef7de13bffd4994b284669d003c9b6d2c8",
+        "traced": "6ae7c2db27d6cb8fa745bc18f09cf979ffd2c59861ce1048bb71dd6b3ab22cfe"
+      },
+      "vs_frozen_cpu": {
+        "mps-a": {
+          "mae": 4.0402173638883125e-07,
+          "max_abs": 1.239776611328125e-05
+        },
+        "mps-b": {
+          "mae": 4.0402173638883125e-07,
+          "max_abs": 1.239776611328125e-05
+        },
+        "swift-a": {
+          "mae": 0.01807869463937857,
+          "max_abs": 0.4670032262802124
+        },
+        "swift-b": {
+          "mae": 4.0394526825506724e-07,
+          "max_abs": 1.2218952178955078e-05
+        },
+        "first": {
+          "mae": 4.0394526825506724e-07,
+          "max_abs": 1.2218952178955078e-05
+        },
+        "traced": {
+          "mae": 0.0032050682691703958,
+          "max_abs": 0.123482346534729
+        }
+      },
+      "repeat_delta": {
+        "mps": {
+          "mae": 0.0,
+          "max_abs": 0.0
+        },
+        "swift": {
+          "mae": 0.018078685616377998,
+          "max_abs": 0.46700358390808105
+        }
+      }
+    },
+    {
+      "kind": "diffusion",
+      "checkpoint_sha256": "07fe6e5029d8c1cac3dfe2b5dedade6e1538369327094b28ddc07844ae4c8e80",
+      "inputs": "025827a28e1a09a8307eca46f6b8e21295f96089e14110effecf0e528aab265f",
+      "output_sha256": {
+        "cpu": "77a609eaa6a184ee21658e60ab92db4642925b5e84f858c44db31ee7f2236d06",
+        "mps-a": "26d228851e67354c28e987a4214c1ef2b25fe64a8dd9a41791bfc898ea555ffe",
+        "mps-b": "d6bd5f8c5028e228df068c64037bc344e05ec8363c555dfe43ba29d5248deff2",
+        "swift-a": "e8d7051577c8c8edd9a1f7348b436774f3eca45f7e1e589d1f622a554f10c374",
+        "swift-b": "49bd2450b06bd592f87ff25d37961037244d7b3d4b32eecd7643a039475c32ef",
+        "first": "9d4db8f470ac81f1a7d94036e204ac373ede7601424f9a2d20924324dd6a980d",
+        "traced": "e8d7051577c8c8edd9a1f7348b436774f3eca45f7e1e589d1f622a554f10c374"
+      },
+      "vs_frozen_cpu": {
+        "mps-a": {
+          "mae": 3.138455500695849e-07,
+          "max_abs": 5.781650543212891e-06
+        },
+        "mps-b": {
+          "mae": 0.0009511550419339741,
+          "max_abs": 0.05943426489830017
+        },
+        "swift-a": {
+          "mae": 3.132963193651431e-07,
+          "max_abs": 6.973743438720703e-06
+        },
+        "swift-b": {
+          "mae": 0.0007651041145109621,
+          "max_abs": 0.015010863542556763
+        },
+        "first": {
+          "mae": 0.004281360211656459,
+          "max_abs": 0.0818469375371933
+        },
+        "traced": {
+          "mae": 3.132963193651431e-07,
+          "max_abs": 6.973743438720703e-06
+        }
+      },
+      "repeat_delta": {
+        "mps": {
+          "mae": 0.0009511569969946677,
+          "max_abs": 0.059434860944747925
+        },
+        "swift": {
+          "mae": 0.0007651041567493827,
+          "max_abs": 0.015012532472610474
+        }
+      }
+    }
+  ]
+}

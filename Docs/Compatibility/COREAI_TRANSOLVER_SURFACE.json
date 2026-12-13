@@ -1,0 +1,68 @@
+{
+  "domain": "surface",
+  "checkpoint_sha256": "eb98f399a050a8f8a24919335c61642e4a835bd4044f7e21abec231aa31fd82c",
+  "model": "Transolver-Surface.aimodel",
+  "asset_files": {
+    "main.hash": "ffd8092b33c72611d530d90822912410a6b9c01167088e3d51af038b4de43bb9",
+    "main.mlirb": "cc204b43bc9d7ef03751ae1b6ae13c8f07204548dceebfa9842ea5c13fadbd3b",
+    "metadata.json": "8f097d9d19b63844a0a89b787a551f1071a72cb129674fc2b5afff42b1c43458"
+  },
+  "signature": [
+    {
+      "inputs": [
+        {
+          "name": "fx",
+          "type": "NDArray (Float16, 1 \u00d7 1024 \u00d7 5)"
+        },
+        {
+          "name": "embedding",
+          "type": "NDArray (Float16, 1 \u00d7 1024 \u00d7 3)"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "surface_fields",
+          "type": "NDArray (Float16, 1 \u00d7 1024 \u00d7 4)"
+        }
+      ],
+      "name": "main"
+    }
+  ],
+  "swift_client_sha256": "d841e70ed6008e71882af5a02e735195669ab3e0493ed417c97f222fa57ea337",
+  "cases": [
+    {
+      "case": "run_197",
+      "case_sha256": "592e75283ec3e784238c4d28f22677e678278e55f7cf80f899b34cb26b81a2a5",
+      "output_sha256": "c668fed8ead0c8189edbab0bb60b40c9e0f01e2a39a362ee188eafd2d776aad5",
+      "mae_vs_pytorch": {
+        "pressure_Pa": 1.6935866636711145,
+        "shear_x_Pa": 0.013469408296167707,
+        "shear_y_Pa": 0.009325630020849275,
+        "shear_z_Pa": 0.01007150984982124
+      },
+      "mae_vs_cfd": {
+        "pressure_Pa": 164.10658444674007,
+        "shear_x_Pa": 1.1079216512647814,
+        "shear_y_Pa": 0.6965244358192739,
+        "shear_z_Pa": 0.6052127018047783
+      }
+    },
+    {
+      "case": "run_1",
+      "case_sha256": "e44399befaf210ee5e4beb9ae8058644b969ec4f8234162433f5627028808633",
+      "output_sha256": "a81f52f82e0ef728a7ecc80fdd9a00947ca4a64c212fd733bfae571993e1180f",
+      "mae_vs_pytorch": {
+        "pressure_Pa": 1.4973969305462669,
+        "shear_x_Pa": 0.012463243145099981,
+        "shear_y_Pa": 0.009854989485693163,
+        "shear_z_Pa": 0.00898516993540935
+      },
+      "mae_vs_cfd": {
+        "pressure_Pa": 151.41270869214966,
+        "shear_x_Pa": 1.1359766616385456,
+        "shear_y_Pa": 0.6428165116342482,
+        "shear_z_Pa": 0.5623513881768492
+      }
+    }
+  ]
+}

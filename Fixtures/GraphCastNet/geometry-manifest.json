@@ -1,0 +1,110 @@
+{
+  "versions": {
+    "nvidia-physicsnemo": "2.1.1",
+    "torch": "2.10.0",
+    "torch-geometric": "2.7.0",
+    "torch-sparse": "0.6.18",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.16.3"
+  },
+  "atol": 6e-05,
+  "rtol": 1e-05,
+  "cases": [
+    {
+      "name": "base-regular",
+      "inputSHA256": "672183981ca3363239cbae711db1869fcd4e2ea0f3c2f73bcce908f63934c1d4",
+      "oracleSHA256": "531c1616a25d235dda672405c4968023f0683d1966fe1ac4642db57cccfa7e3f",
+      "refinements": 0,
+      "multimesh": true,
+      "hops": 1,
+      "pinnedAmbiguousFaces": 4,
+      "gridNodes": 128,
+      "meshNodes": 12,
+      "edges": {
+        "mesh": 60,
+        "gridToMesh": 114,
+        "meshToGrid": 384
+      }
+    },
+    {
+      "name": "regular-multimesh",
+      "inputSHA256": "a3ad75e89269a092e106b4814a8084bec3d664818294a88d2e25b6ee88c14226",
+      "oracleSHA256": "39c4a3a7ad705a02bbf2c18ffdb461d265d0e3dc4f763bcf0eec2161ba8a9839",
+      "refinements": 2,
+      "multimesh": true,
+      "hops": 0,
+      "pinnedAmbiguousFaces": 36,
+      "gridNodes": 360,
+      "meshNodes": 162,
+      "edges": {
+        "mesh": 1260,
+        "gridToMesh": 576,
+        "meshToGrid": 1080
+      }
+    },
+    {
+      "name": "regular-finest",
+      "inputSHA256": "54d077a82d4cff613679fda8b5e9687487225916ba7e8784507cd84eae3366cd",
+      "oracleSHA256": "aae5c275c12034f7c4b4bc7ab342acba4108a7647adb65c6af36056b1882d12c",
+      "refinements": 2,
+      "multimesh": false,
+      "hops": 2,
+      "pinnedAmbiguousFaces": 36,
+      "gridNodes": 360,
+      "meshNodes": 162,
+      "edges": {
+        "mesh": 960,
+        "gridToMesh": 576,
+        "meshToGrid": 1080
+      }
+    },
+    {
+      "name": "nonuniform",
+      "inputSHA256": "ff8ddc54d7ee914535e6a9046e70dcfd426960b1508317bd7a5a4f920a7de303",
+      "oracleSHA256": "05b3b6825a9d5716043b503a6fb479fde9afde2ea075aa47f2b969705f6adcae",
+      "refinements": 3,
+      "multimesh": true,
+      "hops": 0,
+      "pinnedAmbiguousFaces": 0,
+      "gridNodes": 143,
+      "meshNodes": 642,
+      "edges": {
+        "mesh": 5100,
+        "gridToMesh": 225,
+        "meshToGrid": 429
+      }
+    },
+    {
+      "name": "nonuniform-finest",
+      "inputSHA256": "f8311c09e13de096c0ac17566a3cd6c7f258f7a85cf297b209ef244ef08cea5f",
+      "oracleSHA256": "6950a87313ad46901aabd7dd9fee7118b3cc5063107d82004e06a544bfaf0eab",
+      "refinements": 3,
+      "multimesh": false,
+      "hops": 0,
+      "pinnedAmbiguousFaces": 0,
+      "gridNodes": 143,
+      "meshNodes": 642,
+      "edges": {
+        "mesh": 3840,
+        "gridToMesh": 225,
+        "meshToGrid": 429
+      }
+    },
+    {
+      "name": "era5-every-10-degrees",
+      "inputSHA256": "bc543c41632b07e3c8382707d4cc6e6701523abb224ac2eec0ba5ae9186729d2",
+      "oracleSHA256": "d066b0452968fd4d5d5234af3d647b669695cfa33324593d0926891a4c97dfff",
+      "refinements": 4,
+      "multimesh": true,
+      "hops": 0,
+      "pinnedAmbiguousFaces": 48,
+      "gridNodes": 648,
+      "meshNodes": 2562,
+      "edges": {
+        "mesh": 20460,
+        "gridToMesh": 1056,
+        "meshToGrid": 1944
+      }
+    }
+  ]
+}

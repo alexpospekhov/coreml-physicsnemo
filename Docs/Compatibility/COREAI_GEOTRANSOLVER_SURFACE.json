@@ -1,0 +1,116 @@
+{
+  "domain": "surface",
+  "checkpoint_sha256": "56b2590af5857775f820b2bfecd74ca58476c5223266f253f12593be9ac9db34",
+  "client_sha256": "d131ff083cb03590abb9f959d5849e8b6a9fce17cb4fa2f34e48dcd7a813d793",
+  "parameters": 29490680,
+  "config": {
+    "functional_dim": 6,
+    "out_dim": 4,
+    "geometry_dim": 3,
+    "global_dim": 2,
+    "n_layers": 20,
+    "n_hidden": 256,
+    "dropout": 0.0,
+    "n_head": 8,
+    "act": "gelu",
+    "mlp_ratio": 2,
+    "slice_num": 128,
+    "use_te": false,
+    "time_input": false,
+    "plus": false,
+    "include_local_features": true,
+    "radii": [
+      0.01,
+      0.05,
+      0.25,
+      1.0,
+      2.5,
+      5.0
+    ],
+    "neighbors_in_radius": [
+      4,
+      8,
+      16,
+      64,
+      128,
+      256
+    ],
+    "n_hidden_local": 32,
+    "structured_shape": null,
+    "guard_config": null,
+    "attention_type": "GALE",
+    "concrete_dropout": false,
+    "state_mixing_mode": "weighted"
+  },
+  "asset_files": {
+    "main.hash": "c78b1638561351fe78aa313d0785d136c51bea7d3674c1993336e9f88944dbe8",
+    "main.mlirb": "392a9e3fe7698cf570f90d18dc134c366181d6e66bdd0fb4beeacaf582137a46",
+    "metadata.json": "1e538b6781eadb02763c68782471ef38499e26a8ad3afae50b958139c9548abb"
+  },
+  "signature": [
+    {
+      "outputs": [
+        {
+          "type": "NDArray (Float32, 1 \u00d7 1024 \u00d7 4)",
+          "name": "fields"
+        }
+      ],
+      "name": "main",
+      "inputs": [
+        {
+          "name": "local_embedding",
+          "type": "NDArray (Float32, 1 \u00d7 1024 \u00d7 6)"
+        },
+        {
+          "name": "local_positions",
+          "type": "NDArray (Float32, 1 \u00d7 1024 \u00d7 3)"
+        },
+        {
+          "type": "NDArray (Float32, 1 \u00d7 1024 \u00d7 3)",
+          "name": "geometry"
+        },
+        {
+          "name": "global_embedding",
+          "type": "NDArray (Float32, 1 \u00d7 1 \u00d7 2)"
+        },
+        {
+          "name": "ctx_indices",
+          "type": "NDArray (Int32, 1 \u00d7 1024 \u00d7 476)"
+        },
+        {
+          "name": "loc_indices",
+          "type": "NDArray (Int32, 1 \u00d7 1024 \u00d7 476)"
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "domain": "surface",
+      "points": 1024,
+      "synthetic_normalized": true,
+      "input_sha256": {
+        "local_embedding": "94eb3ee94b4b9bf769e3188f4678aa56548ba9cd02dfca9b931712e0cbc2435b",
+        "local_positions": "168af0c6282528cf73e5ddba78be9c7867b95077dd024ab3e30f2884e80b3f72",
+        "geometry": "168af0c6282528cf73e5ddba78be9c7867b95077dd024ab3e30f2884e80b3f72",
+        "global_embedding": "efc8b404ef63dc8a0d3223e961609a902338f900adfcbe05ce4dfb22a0626fb8",
+        "ctx_indices": "8d1fcac475305df6e518ceb41833a655e4d16a6f9531ad3429dacfb5750ebe43",
+        "loc_indices": "8d1fcac475305df6e518ceb41833a655e4d16a6f9531ad3429dacfb5750ebe43"
+      },
+      "output_sha256": "15d4b2ce8e4182e79aed19a7a793e0929d77cb06b3235e9c869a1c751b59a12a",
+      "swift_timing_ms": {
+        "load_ms": 1406.556458,
+        "run_ms": 2235.315333
+      },
+      "mae": 8.346446520590689e-07,
+      "max_abs": 6.139278411865234e-06,
+      "relative_l2": 1.5563501852988881e-06,
+      "per_channel_mae": [
+        8.40664142742753e-07,
+        6.16266333963722e-07,
+        1.0407275112811476e-06,
+        8.40920620248653e-07
+      ]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "domain": "surface",
+  "checkpoint_sha256": "ad45e9477a7c0336c07a039ba70db7ddc9a2254d4ff94104d9c297ae7d7b662b",
+  "client_sha256": "d131ff083cb03590abb9f959d5849e8b6a9fce17cb4fa2f34e48dcd7a813d793",
+  "parameters": 10060425,
+  "asset_files": {
+    "main.hash": "6b5e5989fcf5784b7aea6b3bb58c27d6f4285eabf825df908ca4ea23b424d6f5",
+    "main.mlirb": "36b7bf9fe71ada7ab073fe0a378d4dd3c968e05964d28da24310b79e05141bcd",
+    "metadata.json": "7a4124685260b6336408d2fc8ec64ee25da99d955e6277bdf1ee060fb515479b"
+  },
+  "signature": [
+    {
+      "name": "main",
+      "inputs": [
+        {
+          "name": "geometry_coordinates",
+          "type": "NDArray (Float32, 1 \u00d7 512 \u00d7 3)"
+        },
+        {
+          "type": "NDArray (Float32, 1 \u00d7 128 \u00d7 64 \u00d7 64 \u00d7 3)",
+          "name": "surf_grid"
+        },
+        {
+          "name": "sdf_surf_grid",
+          "type": "NDArray (Float32, 1 \u00d7 128 \u00d7 64 \u00d7 64)"
+        },
+        {
+          "type": "NDArray (Float32, 1 \u00d7 2 \u00d7 3)",
+          "name": "surface_min_max"
+        },
+        {
+          "name": "pos_surface_center_of_mass",
+          "type": "NDArray (Float32, 1 \u00d7 512 \u00d7 3)"
+        },
+        {
+          "type": "NDArray (Float32, 1 \u00d7 512 \u00d7 3)",
+          "name": "surface_mesh_centers"
+        },
+        {
+          "type": "NDArray (Float32, 1 \u00d7 512 \u00d7 6 \u00d7 3)",
+          "name": "surface_mesh_neighbors"
+        },
+        {
+          "name": "surface_normals",
+          "type": "NDArray (Float32, 1 \u00d7 512 \u00d7 3)"
+        },
+        {
+          "type": "NDArray (Float32, 1 \u00d7 512 \u00d7 6 \u00d7 3)",
+          "name": "surface_neighbors_normals"
+        },
+        {
+          "type": "NDArray (Float32, 1 \u00d7 512)",
+          "name": "surface_areas"
+        },
+        {
+          "type": "NDArray (Float32, 1 \u00d7 512 \u00d7 6)",
+          "name": "surface_neighbors_areas"
+        },
+        {
+          "type": "NDArray (Float32, 1 \u00d7 2 \u00d7 1)",
+          "name": "global_params_values"
+        },
+        {
+          "type": "NDArray (Float32, 1 \u00d7 2 \u00d7 1)",
+          "name": "global_params_reference"
+        },
+        {
+          "type": "NDArray (Int32, 1 \u00d7 524288 \u00d7 152)",
+          "name": "geo_bq_indices"
+        },
+        {
+          "type": "NDArray (Int32, 1 \u00d7 512 \u00d7 160)",
+          "name": "local_bq_indices"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "NDArray (Float32, 1 \u00d7 512 \u00d7 4)",
+          "name": "fields"
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "domain": "surface",
+      "grid_resolution": [
+        128,
+        64,
+        64
+      ],
+      "points": 512,
+      "synthetic_normalized": true,
+      "input_sha256": {
+        "geometry_coordinates": "1097611e1807b8cfc99e7551ec38101d0a319a6c9424e89b48535aa5c9463162",
+        "surf_grid": "7f0deaeb628e6bebe0537a093d0fd464964b96bbc935e71e9c73903f26f40d05",
+        "sdf_surf_grid": "be83b9f7036b1b562f4654e25ab63b917f1b3e141eea027c894faea30525583f",
+        "surface_min_max": "f5040ead82cfe20b384989919b84cab6c541d36e72ff48d96c79b18552f1f083",
+        "pos_surface_center_of_mass": "603177cf9e65fbd6bf4ec0bc843b4447b50f7eab0f5adc202fb3fb605cc4b8d6",
+        "surface_mesh_centers": "603177cf9e65fbd6bf4ec0bc843b4447b50f7eab0f5adc202fb3fb605cc4b8d6",
+        "surface_mesh_neighbors": "1d2fe04921fa7d52a2b1677a33a200825dfb75def424713a3063b9cda2f2d4cd",
+        "surface_normals": "160a8763f5f1af3abdf20fe7089558bb55205d0ce6d8b540fde0de78d1007c32",
+        "surface_neighbors_normals": "14e3c4e898344d91c6d423511bdeb1c35e7d12885ead388c1600b7e18c75a5ad",
+        "surface_areas": "f666721e330bb59e8b58fa563831b403c4bebca226ffdc5027416116c229acd2",
+        "surface_neighbors_areas": "2d620ac942e9e5c38aeeb1ba23072c4e2b2f99615a462ca5379a2b4371b1487d",
+        "global_params_values": "6383ecf89b2cc932b5edca34a45068825f7b7cbdc019a0b9afabc89c0df12cd2",
+        "global_params_reference": "6383ecf89b2cc932b5edca34a45068825f7b7cbdc019a0b9afabc89c0df12cd2",
+        "geo_bq_indices": "a5c10ab93470fadaaf1a035db9d88155e282b1c91330040a91fbcbdfb7b5e137",
+        "local_bq_indices": "44df04527fe9e2fee6f35a31f98d159d9978da003b2f3023afe107078a832165"
+      },
+      "output_sha256": "e3f08e7acf05aa0df347d2a630b83f1298193912d834fc483be4c2fade7705c7",
+      "swift_timing_ms": {
+        "load_ms": 1312.700041,
+        "run_ms": 2273.209959
+      },
+      "mae": 2.8022284936923825e-08,
+      "max_abs": 2.086162567138672e-07,
+      "relative_l2": 1.706174522624616e-07,
+      "per_channel_mae": [
+        4.9432856030762196e-08,
+        2.408341970294714e-08,
+        1.822201056711492e-08,
+        2.0350853446871042e-08
+      ]
+    }
+  ]
+}

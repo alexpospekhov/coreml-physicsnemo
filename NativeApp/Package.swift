@@ -6,9 +6,11 @@ let package = Package(
     platforms: [
         .macOS(.v14)
     ],
+    dependencies: [.package(name: "AppleSiliconPhysics", path: "../SwiftPackage")],
     targets: [
         .executableTarget(
             name: "PhysicalAIStudio",
+            dependencies: [.product(name: "AppleSiliconPhysics", package: "AppleSiliconPhysics")],
             path: "Sources"
         )
     ]

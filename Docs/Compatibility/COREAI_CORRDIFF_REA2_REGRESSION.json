@@ -1,0 +1,27 @@
+{
+  "region": "REA2",
+  "checkpoint_sha256": "b3dbcbe7695dfd5a565d45c3312d61d7812363fff09bbcd03e8e395f54cdcc49",
+  "source_revision": "a078229716ce39d9d9273b23d54b073d3adb925e",
+  "client_sha256": "998db9f2da64fbb3d30668122ad969852842397ffac52ea37f0cb7c9576d2d41",
+  "asset_files": {
+    "main.hash": "fbbef8d2138468e5ef6e381c6d5af10e0f00cb5fdc54cf9f483c44cd80bb1778",
+    "main.mlirb": "5efc64dc32e8cc80a5a12edf6fcb0759b5b3c86bf5761cc06f09e72b3def7344",
+    "metadata.json": "b2f21486bda72467b1c38af096d8592d622e01fe2685c65a1b977f78e87c91b4"
+  },
+  "cases": [
+    {
+      "input_sha256": "1555a4cc9abb6c573618fec85697afbb4ca453c132f5a108d970fd13ca588d20",
+      "output_sha256": "fcdeada35e55e22ca455ef80ed0a126b1fde4b97901c09efb5e0f26ba1adf907",
+      "shape": [
+        1,
+        22,
+        256,
+        256
+      ],
+      "mae": 2.2468566385214217e-07,
+      "max_abs": 3.814697265625e-06,
+      "relative_l2": 7.528812488999392e-07
+    }
+  ],
+  "input_kind": "Synthetic normalized COSMO dimensions; no observation-based skill measurement"
+}

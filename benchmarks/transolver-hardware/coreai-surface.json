@@ -1,0 +1,36 @@
+{
+  "case_sha256": "592e75283ec3e784238c4d28f22677e678278e55f7cf80f899b34cb26b81a2a5",
+  "shape": [
+    1024,
+    4
+  ],
+  "max_abs": 2.269184321165085,
+  "pressure_mae_vs_pytorch_Pa": 7.805092717481884,
+  "sourceWeights": "NVIDIA Transolver Surface",
+  "checkpoint_sha256": "eb98f399a050a8f8a24919335c61642e4a835bd4044f7e21abec231aa31fd82c",
+  "asset": "Transolver-Surface.aimodel",
+  "functions": [
+    {
+      "name": "main",
+      "inputs": [
+        {
+          "name": "fx",
+          "type": "NDArray (Float16, 1 \u00d7 1024 \u00d7 5)"
+        },
+        {
+          "name": "embedding",
+          "type": "NDArray (Float16, 1 \u00d7 1024 \u00d7 3)"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "surface_fields",
+          "type": "NDArray (Float16, 1 \u00d7 1024 \u00d7 4)"
+        }
+      ]
+    }
+  ],
+  "debugger_window": "Core AI Debugger: Transolver-Surface.aimodel",
+  "coreai_torch": "0.4.4",
+  "coreai_core": "1.0.0"
+}

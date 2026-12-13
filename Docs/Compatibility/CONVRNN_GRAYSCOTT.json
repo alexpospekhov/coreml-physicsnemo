@@ -1,0 +1,1147 @@
+{
+  "upstream": "7e08f49f0af9af547f5834abbdcb7c486e2a4f32",
+  "source": {
+    "url": "https://zenodo.org/api/records/5148524/files/grayscott_test.tar.gz/content",
+    "record": "10.5281/zenodo.5148524",
+    "license": "CC-BY-4.0",
+    "split": "test",
+    "archiveBytes": 2432891303,
+    "archiveMD5": "e5344985e9a8745f4cc452c22d044525",
+    "archiveSHA256": "5b7c7c3c31fa79bf5d5c60cffff3138508133025ef4ba3ee20301dc55b4a698a",
+    "hdf5Member": "grayscott_test.hdf5",
+    "channels": [
+      "u",
+      "v"
+    ],
+    "layout": "channel, time, three spatial axes in source HDF5 order",
+    "cases": [
+      {
+        "trajectory": "0",
+        "start": 5,
+        "steps": 8,
+        "originalShape": [
+          201,
+          32,
+          32,
+          32
+        ],
+        "spatialStart": [
+          10,
+          10,
+          8
+        ],
+        "spatialShape": [
+          12,
+          12,
+          16
+        ],
+        "file": "test-0-t5.npz",
+        "sha256": "8c0271dd6e5aaa1104f132936a8765d152810da8a08ed7a3b386e01f8e376cb0"
+      },
+      {
+        "trajectory": "1",
+        "start": 17,
+        "steps": 8,
+        "originalShape": [
+          201,
+          32,
+          32,
+          32
+        ],
+        "spatialStart": [
+          10,
+          10,
+          8
+        ],
+        "spatialShape": [
+          12,
+          12,
+          16
+        ],
+        "file": "test-1-t17.npz",
+        "sha256": "470ea8c228a1f4fcc6f3da140e6501328001ae3656abca8679ad5fa1454aef5f"
+      }
+    ]
+  },
+  "clientSHA256": "0933ec64da8c2128729977ea9a9f94baa175781e9dc8ff4d9cd66aa0f4b00764",
+  "torch": "2.10.0",
+  "atol": 4e-05,
+  "rtol": 0.0003,
+  "metric": "Mean absolute error per channel and forecast step in source field units; equally weighted spatial samples",
+  "runs": [
+    {
+      "config": {
+        "family": "One2ManyRNN",
+        "inputChannels": 1,
+        "dimension": 2,
+        "latentChannels": 2,
+        "residualBlocks": 1,
+        "activation": "relu",
+        "downsamples": 1,
+        "timeSteps": 2
+      },
+      "weights": {
+        "checkpoint": "NVIDIA regression fixture",
+        "file": "conv_rnn_one2many_2d_checkpoint.mdlus",
+        "sha256": "c0c79ddf73d4f32d16b3e7ca55fee9c4236a2f265f9d9381a0e98111291ab90a",
+        "legacyEmptyBuffers": 16
+      },
+      "stateSHA256": "1c570cec5b4df5fd7984983bac6bfe405b5e98c1e87eee0c2f8d05432b6d7ac0",
+      "stateFile": "conv_rnn_one2many_2d_checkpoint.safetensors",
+      "strictWeightsExact": true,
+      "cases": [
+        {
+          "trajectory": "0",
+          "inputFrameStart": 5,
+          "targetFrameStart": 6,
+          "cropSHA256": "8c0271dd6e5aaa1104f132936a8765d152810da8a08ed7a3b386e01f8e376cb0",
+          "firstSpatialAxisPlaneWithinCrop": 6,
+          "inputShape": [
+            1,
+            1,
+            1,
+            12,
+            16
+          ],
+          "outputShape": [
+            1,
+            1,
+            2,
+            12,
+            16
+          ],
+          "pytorchVsTargetMAE": [
+            [
+              1.4882646574017901,
+              1.4882273694189887
+            ]
+          ],
+          "persistenceVsTargetMAE": [
+            [
+              4.827355345090231e-07,
+              1.4379620552062988e-06
+            ]
+          ],
+          "devices": {
+            "cpu": {
+              "maxAbs": 0.0,
+              "swiftVsTorchMAE": [
+                [
+                  0.0,
+                  0.0
+                ]
+              ],
+              "swiftVsTargetMAE": [
+                [
+                  1.4882646574017901,
+                  1.4882273694189887
+                ]
+              ]
+            },
+            "gpu": {
+              "maxAbs": 0.0,
+              "swiftVsTorchMAE": [
+                [
+                  0.0,
+                  0.0
+                ]
+              ],
+              "swiftVsTargetMAE": [
+                [
+                  1.4882646574017901,
+                  1.4882273694189887
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "trajectory": "1",
+          "inputFrameStart": 17,
+          "targetFrameStart": 18,
+          "cropSHA256": "470ea8c228a1f4fcc6f3da140e6501328001ae3656abca8679ad5fa1454aef5f",
+          "firstSpatialAxisPlaneWithinCrop": 6,
+          "inputShape": [
+            1,
+            1,
+            1,
+            12,
+            16
+          ],
+          "outputShape": [
+            1,
+            1,
+            2,
+            12,
+            16
+          ],
+          "pytorchVsTargetMAE": [
+            [
+              1.4881111974827945,
+              1.4880478569927316
+            ]
+          ],
+          "persistenceVsTargetMAE": [
+            [
+              2.4195450047651928e-05,
+              5.120318382978439e-05
+            ]
+          ],
+          "devices": {
+            "cpu": {
+              "maxAbs": 0.0,
+              "swiftVsTorchMAE": [
+                [
+                  0.0,
+                  0.0
+                ]
+              ],
+              "swiftVsTargetMAE": [
+                [
+                  1.4881111974827945,
+                  1.4880478569927316
+                ]
+              ]
+            },
+            "gpu": {
+              "maxAbs": 0.0,
+              "swiftVsTorchMAE": [
+                [
+                  0.0,
+                  0.0
+                ]
+              ],
+              "swiftVsTargetMAE": [
+                [
+                  1.4881111974827945,
+                  1.4880478569927316
+                ]
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "config": {
+        "family": "One2ManyRNN",
+        "inputChannels": 1,
+        "dimension": 3,
+        "latentChannels": 2,
+        "residualBlocks": 1,
+        "activation": "relu",
+        "downsamples": 1,
+        "timeSteps": 2
+      },
+      "weights": {
+        "checkpoint": "NVIDIA regression fixture",
+        "file": "conv_rnn_one2many_3d_checkpoint.mdlus",
+        "sha256": "f76bb1f6100152896882ddf8ae2409cf26d1366514cbd384e0cd0ef5938ce8a0",
+        "legacyEmptyBuffers": 16
+      },
+      "stateSHA256": "86a206caed2c01e576bf7b2b9ff1a7f56818cabbcc6b7be664fb268b24ae3d5a",
+      "stateFile": "conv_rnn_one2many_3d_checkpoint.safetensors",
+      "strictWeightsExact": true,
+      "cases": [
+        {
+          "trajectory": "0",
+          "inputFrameStart": 5,
+          "targetFrameStart": 6,
+          "cropSHA256": "8c0271dd6e5aaa1104f132936a8765d152810da8a08ed7a3b386e01f8e376cb0",
+          "firstSpatialAxisPlaneWithinCrop": null,
+          "inputShape": [
+            1,
+            1,
+            1,
+            12,
+            12,
+            16
+          ],
+          "outputShape": [
+            1,
+            1,
+            2,
+            12,
+            12,
+            16
+          ],
+          "pytorchVsTargetMAE": [
+            [
+              1.0108186938959989,
+              1.0118316950425248
+            ]
+          ],
+          "persistenceVsTargetMAE": [
+            [
+              3.2932859741979173e-06,
+              8.337820569674173e-06
+            ]
+          ],
+          "devices": {
+            "cpu": {
+              "maxAbs": 1.862645149230957e-08,
+              "swiftVsTorchMAE": [
+                [
+                  3.380086531655656e-09,
+                  2.4811015464365482e-09
+                ]
+              ],
+              "swiftVsTargetMAE": [
+                [
+                  1.0108186927860112,
+                  1.0118316943690944
+                ]
+              ]
+            },
+            "gpu": {
+              "maxAbs": 1.862645149230957e-08,
+              "swiftVsTorchMAE": [
+                [
+                  3.4326351144247584e-09,
+                  2.7123153106205993e-09
+                ]
+              ],
+              "swiftVsTargetMAE": [
+                [
+                  1.01081869413368,
+                  1.0118316952939495
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "trajectory": "1",
+          "inputFrameStart": 17,
+          "targetFrameStart": 18,
+          "cropSHA256": "470ea8c228a1f4fcc6f3da140e6501328001ae3656abca8679ad5fa1454aef5f",
+          "firstSpatialAxisPlaneWithinCrop": null,
+          "inputShape": [
+            1,
+            1,
+            1,
+            12,
+            12,
+            16
+          ],
+          "outputShape": [
+            1,
+            1,
+            2,
+            12,
+            12,
+            16
+          ],
+          "pytorchVsTargetMAE": [
+            [
+              0.9995510794849705,
+              0.99986065990298
+            ]
+          ],
+          "persistenceVsTargetMAE": [
+            [
+              0.0007296840517988636,
+              0.0014775890223164526
+            ]
+          ],
+          "devices": {
+            "cpu": {
+              "maxAbs": 2.2351741790771484e-08,
+              "swiftVsTorchMAE": [
+                [
+                  3.6250437713331647e-09,
+                  2.7567794960406093e-09
+                ]
+              ],
+              "swiftVsTargetMAE": [
+                [
+                  0.9995510793394513,
+                  0.9998606598577074
+                ]
+              ]
+            },
+            "gpu": {
+              "maxAbs": 2.2351741790771484e-08,
+              "swiftVsTorchMAE": [
+                [
+                  3.6549560415248075e-09,
+                  2.8149871569540767e-09
+                ]
+              ],
+              "swiftVsTargetMAE": [
+                [
+                  0.9995510799013169,
+                  0.9998606604866735
+                ]
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "config": {
+        "family": "Seq2SeqRNN",
+        "inputChannels": 1,
+        "dimension": 2,
+        "latentChannels": 2,
+        "residualBlocks": 1,
+        "activation": "relu",
+        "downsamples": 1,
+        "timeSteps": 2
+      },
+      "weights": {
+        "checkpoint": "NVIDIA regression fixture",
+        "file": "conv_rnn_seq2seq_2d_checkpoint.mdlus",
+        "sha256": "8e9bf282a038e25e0fdfe100b6fd5d153a70d81fb4a25bf8c8b0ba4c5db67983",
+        "legacyEmptyBuffers": 16
+      },
+      "stateSHA256": "7328be40e8663a71e757f646a1b9859e200271646d6de0f2e409249984bc34fc",
+      "stateFile": "conv_rnn_seq2seq_2d_checkpoint.safetensors",
+      "strictWeightsExact": true,
+      "cases": [
+        {
+          "trajectory": "0",
+          "inputFrameStart": 5,
+          "targetFrameStart": 7,
+          "cropSHA256": "8c0271dd6e5aaa1104f132936a8765d152810da8a08ed7a3b386e01f8e376cb0",
+          "firstSpatialAxisPlaneWithinCrop": 6,
+          "inputShape": [
+            1,
+            1,
+            2,
+            12,
+            16
+          ],
+          "outputShape": [
+            1,
+            1,
+            2,
+            12,
+            16
+          ],
+          "pytorchVsTargetMAE": [
+            [
+              0.5658557172864676,
+              0.5129910726100206
+            ]
+          ],
+          "persistenceVsTargetMAE": [
+            [
+              9.552265206972759e-07,
+              2.604598800341288e-06
+            ]
+          ],
+          "devices": {
+            "cpu": {
+              "maxAbs": 5.960464477539063e-08,
+              "swiftVsTorchMAE": [
+                [
+                  1.241763432820638e-08,
+                  6.67447845141093e-09
+                ]
+              ],
+              "swiftVsTargetMAE": [
+                [
+                  0.5658557151133815,
+                  0.5129910733861228
+                ]
+              ]
+            },
+            "gpu": {
+              "maxAbs": 5.960464477539063e-08,
+              "swiftVsTorchMAE": [
+                [
+                  1.1641532182693481e-08,
+                  6.05359673500061e-09
+                ]
+              ],
+              "swiftVsTargetMAE": [
+                [
+                  0.5658557146477202,
+                  0.5129910724548002
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "trajectory": "1",
+          "inputFrameStart": 17,
+          "targetFrameStart": 19,
+          "cropSHA256": "470ea8c228a1f4fcc6f3da140e6501328001ae3656abca8679ad5fa1454aef5f",
+          "firstSpatialAxisPlaneWithinCrop": 6,
+          "inputShape": [
+            1,
+            1,
+            2,
+            12,
+            16
+          ],
+          "outputShape": [
+            1,
+            1,
+            2,
+            12,
+            16
+          ],
+          "pytorchVsTargetMAE": [
+            [
+              0.5656659135905405,
+              0.5127778093641003
+            ]
+          ],
+          "persistenceVsTargetMAE": [
+            [
+              2.7007733782132466e-05,
+              5.7081691920757294e-05
+            ]
+          ],
+          "devices": {
+            "cpu": {
+              "maxAbs": 5.960464477539063e-08,
+              "swiftVsTorchMAE": [
+                [
+                  1.334895690282186e-08,
+                  8.537123600641886e-09
+                ]
+              ],
+              "swiftVsTargetMAE": [
+                [
+                  0.5656659154531857,
+                  0.5127778092088798
+                ]
+              ]
+            },
+            "gpu": {
+              "maxAbs": 8.940696716308594e-08,
+              "swiftVsTorchMAE": [
+                [
+                  1.1020650466283163e-08,
+                  7.295360167821248e-09
+                ]
+              ],
+              "swiftVsTargetMAE": [
+                [
+                  0.5656659137457609,
+                  0.5127778082775573
+                ]
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "config": {
+        "family": "Seq2SeqRNN",
+        "inputChannels": 1,
+        "dimension": 3,
+        "latentChannels": 2,
+        "residualBlocks": 1,
+        "activation": "relu",
+        "downsamples": 1,
+        "timeSteps": 2
+      },
+      "weights": {
+        "checkpoint": "NVIDIA regression fixture",
+        "file": "conv_rnn_seq2seq_3d_checkpoint.mdlus",
+        "sha256": "27c4744aeed3e48855886f24f9b49903bb063fdcd88f005305ac9912fee83917",
+        "legacyEmptyBuffers": 16
+      },
+      "stateSHA256": "2c5449273acbd027e488ce441f1c35a766dd4c96f1e40cc10185e24c6ec2cc95",
+      "stateFile": "conv_rnn_seq2seq_3d_checkpoint.safetensors",
+      "strictWeightsExact": true,
+      "cases": [
+        {
+          "trajectory": "0",
+          "inputFrameStart": 5,
+          "targetFrameStart": 7,
+          "cropSHA256": "8c0271dd6e5aaa1104f132936a8765d152810da8a08ed7a3b386e01f8e376cb0",
+          "firstSpatialAxisPlaneWithinCrop": null,
+          "inputShape": [
+            1,
+            1,
+            2,
+            12,
+            12,
+            16
+          ],
+          "outputShape": [
+            1,
+            1,
+            2,
+            12,
+            12,
+            16
+          ],
+          "pytorchVsTargetMAE": [
+            [
+              1.4163352837268677,
+              1.4141678892257106
+            ]
+          ],
+          "persistenceVsTargetMAE": [
+            [
+              5.044534595476256e-06,
+              1.2113712728023529e-05
+            ]
+          ],
+          "devices": {
+            "cpu": {
+              "maxAbs": 2.9802322387695312e-08,
+              "swiftVsTorchMAE": [
+                [
+                  4.837703373697069e-09,
+                  4.591937694284651e-09
+                ]
+              ],
+              "swiftVsTargetMAE": [
+                [
+                  1.416335284891021,
+                  1.4141678900147479
+                ]
+              ]
+            },
+            "gpu": {
+              "maxAbs": 2.9802322387695312e-08,
+              "swiftVsTorchMAE": [
+                [
+                  4.384977122147878e-09,
+                  3.971055977874332e-09
+                ]
+              ],
+              "swiftVsTargetMAE": [
+                [
+                  1.416335282705,
+                  1.4141678886953741
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "trajectory": "1",
+          "inputFrameStart": 17,
+          "targetFrameStart": 19,
+          "cropSHA256": "470ea8c228a1f4fcc6f3da140e6501328001ae3656abca8679ad5fa1454aef5f",
+          "firstSpatialAxisPlaneWithinCrop": null,
+          "inputShape": [
+            1,
+            1,
+            2,
+            12,
+            12,
+            16
+          ],
+          "outputShape": [
+            1,
+            1,
+            2,
+            12,
+            12,
+            16
+          ],
+          "pytorchVsTargetMAE": [
+            [
+              1.403857095555092,
+              1.4010149612246703
+            ]
+          ],
+          "persistenceVsTargetMAE": [
+            [
+              0.0007489447663020757,
+              0.0014929130492318007
+            ]
+          ],
+          "devices": {
+            "cpu": {
+              "maxAbs": 2.9802322387695312e-08,
+              "swiftVsTorchMAE": [
+                [
+                  4.954118695524004e-09,
+                  4.514327479733361e-09
+                ]
+              ],
+              "swiftVsTargetMAE": [
+                [
+                  1.403857095930208,
+                  1.4010149613410856
+                ]
+              ]
+            },
+            "gpu": {
+              "maxAbs": 2.9802322387695312e-08,
+              "swiftVsTorchMAE": [
+                [
+                  4.798898266421424e-09,
+                  4.436717265182072e-09
+                ]
+              ],
+              "swiftVsTargetMAE": [
+                [
+                  1.4038570947660547,
+                  1.401014960409763
+                ]
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "config": {
+        "family": "One2ManyRNN",
+        "inputChannels": 2,
+        "dimension": 3,
+        "latentChannels": 8,
+        "residualBlocks": 2,
+        "activation": "relu",
+        "downsamples": 2,
+        "timeSteps": 3
+      },
+      "weights": {
+        "checkpoint": "initialized architecture control",
+        "seed": 1493
+      },
+      "stateSHA256": "496a148842349a87d92818bdeb464d54bbfc64ffbe3ed00b6529b6aa2ac3661d",
+      "stateFile": "One2ManyRNN-uv.safetensors",
+      "strictWeightsExact": true,
+      "cases": [
+        {
+          "trajectory": "0",
+          "inputFrameStart": 5,
+          "targetFrameStart": 6,
+          "cropSHA256": "8c0271dd6e5aaa1104f132936a8765d152810da8a08ed7a3b386e01f8e376cb0",
+          "firstSpatialAxisPlaneWithinCrop": null,
+          "inputShape": [
+            1,
+            2,
+            1,
+            12,
+            12,
+            16
+          ],
+          "outputShape": [
+            1,
+            2,
+            3,
+            12,
+            12,
+            16
+          ],
+          "pytorchVsTargetMAE": [
+            [
+              1.1575972276720374,
+              1.1554153536110081,
+              1.1541653781767107
+            ],
+            [
+              0.21301565934158054,
+              0.21146054163941722,
+              0.21101501450039262
+            ]
+          ],
+          "persistenceVsTargetMAE": [
+            [
+              3.2932859741979173e-06,
+              8.337820569674173e-06,
+              1.5406998702221448e-05
+            ],
+            [
+              3.1913627385671704e-08,
+              7.795071315416386e-08,
+              1.39144409459246e-07
+            ]
+          ],
+          "devices": {
+            "cpu": {
+              "maxAbs": 5.960464477539063e-08,
+              "swiftVsTorchMAE": [
+                [
+                  1.2973840865823957e-08,
+                  1.149924678934945e-08,
+                  1.0360963642597198e-08
+                ],
+                [
+                  1.0664936982923084e-08,
+                  9.843562212255266e-09,
+                  9.824159658617443e-09
+                ]
+              ],
+              "swiftVsTargetMAE": [
+                [
+                  1.1575972278078552,
+                  1.1554153541542798,
+                  1.1541653782155157
+                ],
+                [
+                  0.213015659322178,
+                  0.21146054140658657,
+                  0.21101501495958638
+                ]
+              ]
+            },
+            "gpu": {
+              "maxAbs": 7.450580596923828e-08,
+              "swiftVsTorchMAE": [
+                [
+                  1.2760412775807911e-08,
+                  1.1240546074178484e-08,
+                  1.0270418392287361e-08
+                ],
+                [
+                  1.0613196839888891e-08,
+                  9.714211854669783e-09,
+                  9.888834837410185e-09
+                ]
+              ],
+              "swiftVsTargetMAE": [
+                [
+                  1.1575972278854654,
+                  1.1554153541672147,
+                  1.1541653780732304
+                ],
+                [
+                  0.21301565923163274,
+                  0.2114605414841968,
+                  0.21101501505013165
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "trajectory": "1",
+          "inputFrameStart": 17,
+          "targetFrameStart": 18,
+          "cropSHA256": "470ea8c228a1f4fcc6f3da140e6501328001ae3656abca8679ad5fa1454aef5f",
+          "firstSpatialAxisPlaneWithinCrop": null,
+          "inputShape": [
+            1,
+            2,
+            1,
+            12,
+            12,
+            16
+          ],
+          "outputShape": [
+            1,
+            2,
+            3,
+            12,
+            12,
+            16
+          ],
+          "pytorchVsTargetMAE": [
+            [
+              1.146158142015338,
+              1.1432308660328596,
+              1.141273457718651
+            ],
+            [
+              0.21169038840650767,
+              0.21009522328354077,
+              0.20950454806630173
+            ]
+          ],
+          "persistenceVsTargetMAE": [
+            [
+              0.0007296840517988636,
+              0.0014775890223164526,
+              0.002217804722022265
+            ],
+            [
+              0.00039940705759585913,
+              0.0008345409830736691,
+              0.0012630086335418526
+            ]
+          ],
+          "devices": {
+            "cpu": {
+              "maxAbs": 5.960464477539063e-08,
+              "swiftVsTorchMAE": [
+                [
+                  1.3019113490978876e-08,
+                  1.0723144643836552e-08,
+                  1.0386833714114296e-08
+                ],
+                [
+                  1.0826624929904938e-08,
+                  1.0056990302271313e-08,
+                  9.500783764653736e-09
+                ]
+              ],
+              "swiftVsTargetMAE": [
+                [
+                  1.1461581427332324,
+                  1.143230865890574,
+                  1.1412734576669108
+                ],
+                [
+                  0.21169038847118285,
+                  0.21009522334174843,
+                  0.2095045480468992
+                ]
+              ]
+            },
+            "gpu": {
+              "maxAbs": 5.960464477539063e-08,
+              "swiftVsTorchMAE": [
+                [
+                  1.2999710937341055e-08,
+                  1.0858962519301308e-08,
+                  1.042563882138994e-08
+                ],
+                [
+                  1.0652001947164536e-08,
+                  1.0154003070460426e-08,
+                  9.513718800412285e-09
+                ]
+              ],
+              "swiftVsTargetMAE": [
+                [
+                  1.1461581426426872,
+                  1.1432308661816124,
+                  1.1412734575634305
+                ],
+                [
+                  0.21169038865874087,
+                  0.21009522342582615,
+                  0.20950454795635393
+                ]
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "config": {
+        "family": "Seq2SeqRNN",
+        "inputChannels": 2,
+        "dimension": 3,
+        "latentChannels": 8,
+        "residualBlocks": 2,
+        "activation": "relu",
+        "downsamples": 2,
+        "timeSteps": 3
+      },
+      "weights": {
+        "checkpoint": "initialized architecture control",
+        "seed": 1494
+      },
+      "stateSHA256": "e7a837330e8c3c069e2ecf8dc59989242098508ae0596da69963fbece8ba231a",
+      "stateFile": "Seq2SeqRNN-uv.safetensors",
+      "strictWeightsExact": true,
+      "cases": [
+        {
+          "trajectory": "0",
+          "inputFrameStart": 5,
+          "targetFrameStart": 8,
+          "cropSHA256": "8c0271dd6e5aaa1104f132936a8765d152810da8a08ed7a3b386e01f8e376cb0",
+          "firstSpatialAxisPlaneWithinCrop": null,
+          "inputShape": [
+            1,
+            2,
+            3,
+            12,
+            12,
+            16
+          ],
+          "outputShape": [
+            1,
+            2,
+            3,
+            12,
+            12,
+            16
+          ],
+          "pytorchVsTargetMAE": [
+            [
+              1.2861856548180286,
+              1.2874477669700153,
+              1.2887418676012505
+            ],
+            [
+              0.12562759038847984,
+              0.12533607106477804,
+              0.12380147741469755
+            ]
+          ],
+          "persistenceVsTargetMAE": [
+            [
+              7.069178132547273e-06,
+              1.636556246214443e-05,
+              2.7999747544527054e-05
+            ],
+            [
+              6.11936963050821e-08,
+              1.3765543974039375e-07,
+              2.2899251356009913e-07
+            ]
+          ],
+          "devices": {
+            "cpu": {
+              "maxAbs": 1.1920928955078125e-07,
+              "swiftVsTorchMAE": [
+                [
+                  2.563077335556348e-08,
+                  2.206717100408342e-08,
+                  2.1045303179158104e-08
+                ],
+                [
+                  1.8887981746552718e-08,
+                  1.3969838619232178e-08,
+                  1.1114429475532638e-08
+                ]
+              ],
+              "swiftVsTargetMAE": [
+                [
+                  1.2861856552384172,
+                  1.2874477680565581,
+                  1.2887418689464942
+                ],
+                [
+                  0.12562759028863754,
+                  0.12533607081577858,
+                  0.12380147738559372
+                ]
+              ]
+            },
+            "gpu": {
+              "maxAbs": 1.1920928955078125e-07,
+              "swiftVsTorchMAE": [
+                [
+                  2.4874073763688404e-08,
+                  2.1168186018864315e-08,
+                  2.045029153426488e-08
+                ],
+                [
+                  1.7814373778593208e-08,
+                  1.3630293930570284e-08,
+                  1.101094918946425e-08
+                ]
+              ],
+              "swiftVsTargetMAE": [
+                [
+                  1.2861856552060797,
+                  1.28744776779139,
+                  1.2887418686748586
+                ],
+                [
+                  0.12562758957721057,
+                  0.12533607051180526,
+                  0.12380147735325614
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "trajectory": "1",
+          "inputFrameStart": 17,
+          "targetFrameStart": 20,
+          "cropSHA256": "470ea8c228a1f4fcc6f3da140e6501328001ae3656abca8679ad5fa1454aef5f",
+          "firstSpatialAxisPlaneWithinCrop": null,
+          "inputShape": [
+            1,
+            2,
+            3,
+            12,
+            12,
+            16
+          ],
+          "outputShape": [
+            1,
+            2,
+            3,
+            12,
+            12,
+            16
+          ],
+          "pytorchVsTargetMAE": [
+            [
+              1.273363786717204,
+              1.2739597445923008,
+              1.2746370583255258
+            ],
+            [
+              0.12569443028665286,
+              0.12539401287886204,
+              0.12379783801725276
+            ]
+          ],
+          "persistenceVsTargetMAE": [
+            [
+              0.000746460670294861,
+              0.001464982348908153,
+              0.002155644398751772
+            ],
+            [
+              0.0004284676504681836,
+              0.0008162326060414106,
+              0.001164131595188459
+            ]
+          ],
+          "devices": {
+            "cpu": {
+              "maxAbs": 1.564621925354004e-07,
+              "swiftVsTorchMAE": [
+                [
+                  2.4078569064537685e-08,
+                  2.18472753961881e-08,
+                  2.0579641891850365e-08
+                ],
+                [
+                  1.8309543116225136e-08,
+                  1.3450820309420427e-08,
+                  1.1088559404015541e-08
+                ]
+              ],
+              "swiftVsTargetMAE": [
+                [
+                  1.273363785404298,
+                  1.2739597438808739,
+                  1.274637058726512
+                ],
+                [
+                  0.1256944308978333,
+                  0.12539401316828347,
+                  0.12379783802695404
+                ]
+              ]
+            },
+            "gpu": {
+              "maxAbs": 1.1920928955078125e-07,
+              "swiftVsTorchMAE": [
+                [
+                  2.355470011631648e-08,
+                  2.123932871553633e-08,
+                  2.0146318193938996e-08
+                ],
+                [
+                  1.7151857415835064e-08,
+                  1.2710289512243536e-08,
+                  1.080075485838784e-08
+                ]
+              ],
+              "swiftVsTargetMAE": [
+                [
+                  1.2733637857858815,
+                  1.2739597439972892,
+                  1.2746370588623297
+                ],
+                [
+                  0.12569443086549573,
+                  0.12539401333320516,
+                  0.12379783810133049
+                ]
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "ranks": 3,
+  "hosts": 1,
+  "torch": "2.10.0",
+  "mpi": "mpiexec (Open MPI) 5.0.11",
+  "source_fft_sha256": "459dcb40f29409eddbfaa6b1c3cbe40f99099f0a8c0c5dd68081389fee525d43",
+  "atol": 3e-06,
+  "rtol": 1e-06,
+  "checks": [
+    {
+      "height": 8,
+      "width": 10,
+      "normalization": "ortho",
+      "spectrum_max_abs": 1.6858739115832577e-07,
+      "inverse_max_abs": 2.980232238769531e-07,
+      "gradients": {
+        "euclidean_dx": 1.1920928955078125e-07,
+        "euclidean_dg": 3.3717478231665154e-07,
+        "nvidia_dx": 1.1920928955078125e-07,
+        "nvidia_dg": 2.384185791015625e-07
+      }
+    },
+    {
+      "height": 8,
+      "width": 10,
+      "normalization": "backward",
+      "spectrum_max_abs": 1.2157009905422456e-06,
+      "inverse_max_abs": 1.7881393432617188e-07,
+      "gradients": {
+        "euclidean_dx": 9.5367431640625e-07,
+        "euclidean_dg": 2.9802322387695312e-08,
+        "nvidia_dx": 1.4901161193847656e-08,
+        "nvidia_dg": 2.1324806311895372e-06
+      }
+    },
+    {
+      "height": 8,
+      "width": 10,
+      "normalization": "forward",
+      "spectrum_max_abs": 1.4901161193847656e-08,
+      "inverse_max_abs": 4.172325134277344e-07,
+      "gradients": {
+        "euclidean_dx": 1.4901161193847656e-08,
+        "euclidean_dg": 2.431401981084491e-06,
+        "nvidia_dx": 9.5367431640625e-07,
+        "nvidia_dg": 3.332000986233652e-08
+      }
+    },
+    {
+      "height": 7,
+      "width": 9,
+      "normalization": "ortho",
+      "spectrum_max_abs": 2.4027400513659813e-07,
+      "inverse_max_abs": 2.086162567138672e-07,
+      "gradients": {
+        "euclidean_dx": 1.1920928955078125e-07,
+        "euclidean_dg": 4.805480102731963e-07,
+        "nvidia_dx": 2.384185791015625e-07,
+        "nvidia_dg": 1.4901161193847656e-07
+      }
+    },
+    {
+      "height": 7,
+      "width": 9,
+      "normalization": "backward",
+      "spectrum_max_abs": 9.830249609876773e-07,
+      "inverse_max_abs": 2.980232238769531e-07,
+      "gradients": {
+        "euclidean_dx": 9.5367431640625e-07,
+        "euclidean_dg": 2.2660056941958828e-08,
+        "nvidia_dx": 1.4901161193847656e-08,
+        "nvidia_dg": 1.1920928955078125e-06
+      }
+    },
+    {
+      "height": 7,
+      "width": 9,
+      "normalization": "forward",
+      "spectrum_max_abs": 1.1330028470979414e-08,
+      "inverse_max_abs": 1.9073486328125e-06,
+      "gradients": {
+        "euclidean_dx": 1.6763806343078613e-08,
+        "euclidean_dg": 1.9660499219753547e-06,
+        "nvidia_dx": 9.5367431640625e-07,
+        "nvidia_dg": 1.808301419714553e-08
+      }
+    },
+    {
+      "height": 2,
+      "width": 5,
+      "normalization": "ortho",
+      "spectrum_max_abs": 4.214684778958144e-08,
+      "inverse_max_abs": 5.960464477539063e-08,
+      "gradients": {
+        "euclidean_dx": 5.960464477539063e-08,
+        "euclidean_dg": 8.429369557916289e-08,
+        "nvidia_dx": 8.940696716308594e-08,
+        "nvidia_dg": 7.450580596923828e-08
+      }
+    },
+    {
+      "height": 2,
+      "width": 5,
+      "normalization": "backward",
+      "spectrum_max_abs": 1.2287812012345967e-07,
+      "inverse_max_abs": 1.1920928955078125e-07,
+      "gradients": {
+        "euclidean_dx": 1.1920928955078125e-07,
+        "euclidean_dg": 3.032166517868973e-08,
+        "nvidia_dx": 1.4901161193847656e-08,
+        "nvidia_dg": 1.1920928955078125e-07
+      }
+    },
+    {
+      "height": 2,
+      "width": 5,
+      "normalization": "forward",
+      "spectrum_max_abs": 2.9802322387695312e-08,
+      "inverse_max_abs": 1.1920928955078125e-07,
+      "gradients": {
+        "euclidean_dx": 2.9802322387695312e-08,
+        "euclidean_dg": 2.4575624024691933e-07,
+        "nvidia_dx": 1.1920928955078125e-07,
+        "nvidia_dg": 1.4901161193847656e-08
+      }
+    },
+    {
+      "height": 5,
+      "width": 2,
+      "normalization": "ortho",
+      "spectrum_max_abs": 6.143906006172983e-08,
+      "inverse_max_abs": 2.9802322387695312e-08,
+      "gradients": {
+        "euclidean_dx": 5.960464477539063e-08,
+        "euclidean_dg": 6.143906006172983e-08,
+        "nvidia_dx": 1.1920928955078125e-07,
+        "nvidia_dg": 1.2013700256829907e-07
+      }
+    },
+    {
+      "height": 5,
+      "width": 2,
+      "normalization": "backward",
+      "spectrum_max_abs": 2.384185791015625e-07,
+      "inverse_max_abs": 5.960464477539063e-08,
+      "gradients": {
+        "euclidean_dx": 1.7881393432617188e-07,
+        "euclidean_dg": 2.9802322387695312e-08,
+        "nvidia_dx": 7.450580596923828e-09,
+        "nvidia_dg": 2.4027400513659813e-07
+      }
+    },
+    {
+      "height": 5,
+      "width": 2,
+      "normalization": "forward",
+      "spectrum_max_abs": 2.9802322387695312e-08,
+      "inverse_max_abs": 5.960464477539063e-08,
+      "gradients": {
+        "euclidean_dx": 2.9802322387695312e-08,
+        "euclidean_dg": 2.384185791015625e-07,
+        "nvidia_dx": 1.1920928955078125e-07,
+        "nvidia_dg": 5.960464477539063e-08
+      }
+    }
+  ]
+}

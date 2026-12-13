@@ -1,0 +1,274 @@
+{
+  "baseline": "47db9d1",
+  "policy": "cpuAndGPU",
+  "rows": [
+    {
+      "rows": [
+        {
+          "implementation": "previous",
+          "packingAndPredictionMS": 12.377406249925116,
+          "packingMS": 1.362434166658204
+        },
+        {
+          "implementation": "vector",
+          "packingAndPredictionMS": 12.639183593819325,
+          "packingMS": 0.01669083329034038
+        },
+        {
+          "implementation": "vector",
+          "packingAndPredictionMS": 11.071726562477124,
+          "packingMS": 0.015134583300095983
+        },
+        {
+          "implementation": "previous",
+          "packingAndPredictionMS": 11.361727864596105,
+          "packingMS": 1.290082083287416
+        },
+        {
+          "implementation": "previous",
+          "packingAndPredictionMS": 11.43091406243002,
+          "packingMS": 1.2864162500045495
+        },
+        {
+          "implementation": "vector",
+          "packingAndPredictionMS": 12.02383463555634,
+          "packingMS": 0.015442500007338822
+        },
+        {
+          "implementation": "vector",
+          "packingAndPredictionMS": 11.065429687505457,
+          "packingMS": 0.015619583282386884
+        },
+        {
+          "implementation": "previous",
+          "packingAndPredictionMS": 11.36628906238002,
+          "packingMS": 1.268027499972959
+        },
+        {
+          "implementation": "previous",
+          "packingAndPredictionMS": 11.291647135294625,
+          "packingMS": 1.2635437499557156
+        },
+        {
+          "implementation": "vector",
+          "packingAndPredictionMS": 11.6233164062578,
+          "packingMS": 0.01508666668087244
+        },
+        {
+          "implementation": "vector",
+          "packingAndPredictionMS": 11.302122395818515,
+          "packingMS": 0.015163749994826503
+        },
+        {
+          "implementation": "previous",
+          "packingAndPredictionMS": 11.277999999947497,
+          "packingMS": 1.2844233333453303
+        }
+      ],
+      "caseID": "run_197",
+      "elementsCompared": 8192,
+      "domain": "surface"
+    },
+    {
+      "domain": "surface",
+      "rows": [
+        {
+          "packingAndPredictionMS": 11.366169270786486,
+          "packingMS": 1.2665829166508047,
+          "implementation": "previous"
+        },
+        {
+          "packingAndPredictionMS": 10.278563802103236,
+          "packingMS": 0.015828749965294264,
+          "implementation": "vector"
+        },
+        {
+          "packingAndPredictionMS": 11.398882812500233,
+          "packingMS": 0.015026250039227307,
+          "implementation": "vector"
+        },
+        {
+          "packingAndPredictionMS": 11.269718749872482,
+          "packingMS": 1.2666975000320235,
+          "implementation": "previous"
+        },
+        {
+          "packingAndPredictionMS": 13.69367708343816,
+          "packingMS": 1.5240091666782973,
+          "implementation": "previous"
+        },
+        {
+          "packingAndPredictionMS": 13.411369791583638,
+          "packingMS": 0.019196250068489462,
+          "implementation": "vector"
+        },
+        {
+          "packingAndPredictionMS": 10.276026041537989,
+          "packingMS": 0.01588458333571907,
+          "implementation": "vector"
+        },
+        {
+          "packingAndPredictionMS": 11.272528646031788,
+          "packingMS": 1.2671091666561551,
+          "implementation": "previous"
+        },
+        {
+          "packingAndPredictionMS": 11.324759114586413,
+          "packingMS": 1.2718408333603293,
+          "implementation": "previous"
+        },
+        {
+          "packingAndPredictionMS": 10.600072916531644,
+          "packingMS": 0.015367916712420993,
+          "implementation": "vector"
+        },
+        {
+          "packingAndPredictionMS": 11.103020833388655,
+          "packingMS": 0.01512291666585952,
+          "implementation": "vector"
+        },
+        {
+          "packingAndPredictionMS": 11.342335937342796,
+          "packingMS": 1.265164583310252,
+          "implementation": "previous"
+        }
+      ],
+      "elementsCompared": 8192,
+      "caseID": "run_1"
+    },
+    {
+      "caseID": "run_197",
+      "domain": "volume",
+      "elementsCompared": 9216,
+      "rows": [
+        {
+          "implementation": "previous",
+          "packingMS": 1.4333966666890774,
+          "packingAndPredictionMS": 11.187171875008062
+        },
+        {
+          "implementation": "vector",
+          "packingMS": 0.015797083324287087,
+          "packingAndPredictionMS": 9.286307291858975
+        },
+        {
+          "implementation": "vector",
+          "packingMS": 0.016700833366485313,
+          "packingAndPredictionMS": 9.369388020786573
+        },
+        {
+          "implementation": "previous",
+          "packingMS": 1.4231308333546622,
+          "packingAndPredictionMS": 11.216277343692127
+        },
+        {
+          "implementation": "previous",
+          "packingMS": 1.4445658333715983,
+          "packingAndPredictionMS": 11.208295572942006
+        },
+        {
+          "implementation": "vector",
+          "packingMS": 0.015826666640350595,
+          "packingAndPredictionMS": 9.3702304686758
+        },
+        {
+          "implementation": "vector",
+          "packingMS": 0.015703749959357083,
+          "packingAndPredictionMS": 10.244152343830137
+        },
+        {
+          "implementation": "previous",
+          "packingMS": 1.5402204166457523,
+          "packingAndPredictionMS": 11.485765624911437
+        },
+        {
+          "implementation": "previous",
+          "packingMS": 1.451683333289111,
+          "packingAndPredictionMS": 13.681415364544591
+        },
+        {
+          "implementation": "vector",
+          "packingMS": 0.037238333316054195,
+          "packingAndPredictionMS": 12.563256510475185
+        },
+        {
+          "implementation": "vector",
+          "packingMS": 0.02118583332048729,
+          "packingAndPredictionMS": 10.919544270791448
+        },
+        {
+          "implementation": "previous",
+          "packingMS": 1.8025962500541937,
+          "packingAndPredictionMS": 12.340914062633601
+        }
+      ]
+    },
+    {
+      "elementsCompared": 9216,
+      "rows": [
+        {
+          "implementation": "previous",
+          "packingAndPredictionMS": 11.50741276046574,
+          "packingMS": 1.6829554166906746
+        },
+        {
+          "implementation": "vector",
+          "packingAndPredictionMS": 10.577110677104429,
+          "packingMS": 0.016020416660467163
+        },
+        {
+          "implementation": "vector",
+          "packingAndPredictionMS": 11.039118489634347,
+          "packingMS": 0.015914999967208132
+        },
+        {
+          "implementation": "previous",
+          "packingAndPredictionMS": 11.411833333113464,
+          "packingMS": 1.430558749998454
+        },
+        {
+          "implementation": "previous",
+          "packingAndPredictionMS": 11.43132552078896,
+          "packingMS": 1.4406595833133906
+        },
+        {
+          "implementation": "vector",
+          "packingAndPredictionMS": 10.576604166772086,
+          "packingMS": 0.01612541665963363
+        },
+        {
+          "implementation": "vector",
+          "packingAndPredictionMS": 14.16698958314555,
+          "packingMS": 0.02038583334069699
+        },
+        {
+          "implementation": "previous",
+          "packingAndPredictionMS": 11.490867187603726,
+          "packingMS": 1.4614437500131316
+        },
+        {
+          "implementation": "previous",
+          "packingAndPredictionMS": 11.382466145732906,
+          "packingMS": 1.4726045833958779
+        },
+        {
+          "implementation": "vector",
+          "packingAndPredictionMS": 12.026248697793562,
+          "packingMS": 0.016267916653305292
+        },
+        {
+          "implementation": "vector",
+          "packingAndPredictionMS": 14.431648437494005,
+          "packingMS": 0.01938625006005168
+        },
+        {
+          "implementation": "previous",
+          "packingAndPredictionMS": 11.389059895691389,
+          "packingMS": 1.6922120833623921
+        }
+      ],
+      "domain": "volume",
+      "caseID": "run_1"
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "upstream": "7e08f49f0af9af547f5834abbdcb7c486e2a4f32",
+  "weights": "initialized, torch.manual_seed(1493)",
+  "source": {
+    "repository": "polymathic-ai/turbulent_radiative_layer_3D",
+    "revision": "26fe3aa1ce19d374f1f83f1346650d0efba5046d",
+    "member": "data/test/turbulent_radiative_layer_tcool_1.00.hdf5",
+    "lfsObjectSHA256": "21a43594123065859fedc31ef1bd1298712f5964d638e9e2f7c736e994cbfafc",
+    "objectBytes": 8472536544,
+    "statisticsSHA256": "ba7100db897192a92c8f8bae12592b5bb4ac7333904a0f4aa926e7953b374b95",
+    "simulation": "Athena++ turbulent radiative mixing layer",
+    "split": "test",
+    "trajectory": 0,
+    "xyzIndices": [
+      [
+        56,
+        72
+      ],
+      [
+        57,
+        71
+      ],
+      [
+        120,
+        132
+      ]
+    ],
+    "xyzCenterBounds": [
+      [
+        -0.05905511975288391,
+        0.05905511975288391
+      ],
+      [
+        -0.05118110403418541,
+        0.05118110403418541
+      ],
+      [
+        -0.05882352963089943,
+        0.027450980618596077
+      ]
+    ],
+    "channels": [
+      "density",
+      "pressure",
+      "velocity_x",
+      "velocity_y",
+      "velocity_z"
+    ],
+    "input": "2x2x2 cell means, standardized with publisher statistics",
+    "layout": "NCDHW with D=z, H=y, W=x",
+    "cases": [
+      {
+        "step": 20,
+        "time": 53.23443603515625,
+        "file": "volume-20.npz",
+        "sha256": "9647ed2c9809fc413b6c27c67f85877a79bef41469508b0a45d40ae52ffc1f69"
+      },
+      {
+        "step": 80,
+        "time": 212.937744140625,
+        "file": "volume-80.npz",
+        "sha256": "8d72a03a87997ce55d26a855f8408667107bb44d0d3e2f486398d1b22c8d0600"
+      }
+    ]
+  },
+  "xyzFineIndices": [
+    [
+      56,
+      72
+    ],
+    [
+      57,
+      69
+    ],
+    [
+      120,
+      132
+    ]
+  ],
+  "model": {
+    "family": "residual",
+    "inputChannels": 5,
+    "outputChannels": 3,
+    "dimension": 3,
+    "width": 8,
+    "downsampling": 1,
+    "upsampling": 2,
+    "residualBlocks": 2,
+    "activation": "prelu",
+    "padding": "replicate",
+    "normalization": {
+      "kind": "batch",
+      "affine": true,
+      "trackRunning": true,
+      "epsilon": 1e-05,
+      "momentum": 0.1
+    },
+    "dropout": false
+  },
+  "stateSHA256": "553ef7ef0ef6548b8a939dd8d314692108b7fedc415fbdfc5e724a79fcac32af",
+  "mdlusSHA256": "02ed53a98c17ddf94e97bc13c2018b2f781924b72415cada3bbc5413620ec987",
+  "strictStateEqual": true,
+  "maeUnits": "publisher velocity code units (x, y, z)",
+  "torch": "2.10.0",
+  "clientSHA256": "7dd097c920f7013fa35e67cea0f263c57e97880df6acf02a964d6706388e9277",
+  "atol": 6e-05,
+  "rtol": 0.0005,
+  "results": [
+    {
+      "step": 20,
+      "time": 53.23443603515625,
+      "cubeSHA256": "9647ed2c9809fc413b6c27c67f85877a79bef41469508b0a45d40ae52ffc1f69",
+      "inputShape": [
+        1,
+        5,
+        6,
+        6,
+        8
+      ],
+      "outputShape": [
+        1,
+        3,
+        12,
+        12,
+        16
+      ],
+      "pytorchVsTargetMAE": [
+        0.027679660388053487,
+        0.003796238103400166,
+        0.015176787497488261
+      ],
+      "devices": {
+        "cpu": {
+          "maxAbsNormalized": 9.685754776000977e-08,
+          "swiftVsPyTorchMAE": [
+            5.737901018518541e-10,
+            1.4161274622084521e-10,
+            2.3000110458168718e-10
+          ]
+        },
+        "gpu": {
+          "maxAbsNormalized": 1.043081283569336e-07,
+          "swiftVsPyTorchMAE": [
+            5.723753323157629e-10,
+            1.4189696331514925e-10,
+            2.3929816153314376e-10
+          ]
+        }
+      }
+    },
+    {
+      "step": 80,
+      "time": 212.937744140625,
+      "cubeSHA256": "8d72a03a87997ce55d26a855f8408667107bb44d0d3e2f486398d1b22c8d0600",
+      "inputShape": [
+        1,
+        5,
+        6,
+        6,
+        8
+      ],
+      "outputShape": [
+        1,
+        3,
+        12,
+        12,
+        16
+      ],
+      "pytorchVsTargetMAE": [
+        0.02244923053280306,
+        0.005324762448177762,
+        0.015090627171291417
+      ],
+      "devices": {
+        "cpu": {
+          "maxAbsNormalized": 9.872019290924072e-08,
+          "swiftVsPyTorchMAE": [
+            5.642909349666702e-10,
+            1.4388648297527754e-10,
+            2.3000110458168718e-10
+          ]
+        },
+        "gpu": {
+          "maxAbsNormalized": 9.12696123123169e-08,
+          "swiftVsPyTorchMAE": [
+            5.725774422494901e-10,
+            1.417043272845654e-10,
+            2.3768128206332523e-10
+          ]
+        }
+      }
+    }
+  ]
+}

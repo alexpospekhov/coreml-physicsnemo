@@ -1,0 +1,41 @@
+{
+  "workload": "Transolver Surface; one 1024-point context",
+  "parameters": 9763236,
+  "counted_flops": {
+    "addmm": 24438112256,
+    "bmm": 16106127360,
+    "mm": 503316480
+  },
+  "total_counted_flops": 41047556096,
+  "gpu": "NVIDIA A100 80GB SXM",
+  "vendor_dense_FP16_TFLOPS": 312,
+  "vendor_TDP_W": 400,
+  "source": "https://resources.nvidia.com/en-us-gpu/nvidia-a100-datashee-1",
+  "assumptions": "Illustrative effective throughput and mean board power, not measured on this GPU. Utilization defined over whole prediction relative to counted matrix FLOPs. No energy comparison to whole-system Mac sensor.",
+  "scenarios": [
+    {
+      "effective_fraction": 0.05,
+      "ms": 2.631253595897436,
+      "board_J_at_assumed_200W": 0.5262507191794872,
+      "board_J_at_assumed_400W": 1.0525014383589744
+    },
+    {
+      "effective_fraction": 0.1,
+      "ms": 1.315626797948718,
+      "board_J_at_assumed_200W": 0.2631253595897436,
+      "board_J_at_assumed_400W": 0.5262507191794872
+    },
+    {
+      "effective_fraction": 0.25,
+      "ms": 0.5262507191794872,
+      "board_J_at_assumed_200W": 0.10525014383589743,
+      "board_J_at_assumed_400W": 0.21050028767179485
+    },
+    {
+      "effective_fraction": 0.5,
+      "ms": 0.2631253595897436,
+      "board_J_at_assumed_200W": 0.05262507191794871,
+      "board_J_at_assumed_400W": 0.10525014383589743
+    }
+  ]
+}

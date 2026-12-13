@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-13",
+  "toolchain": "xcrun coreai-build 3610.5.4 --architecture h15c --min-deployment-version 27.3 --preferred-compute gpu",
+  "total": 24,
+  "passed": 24,
+  "failed": 0,
+  "models": {
+    "CorrDiff-CMIP6-Diffusion": {
+      "status": "AOT_H15C_GPU_PASS",
+      "aot_compile_s": 4.11,
+      "compiled_files": 7,
+      "compiled_mb": 335.43,
+      "asset_files": {
+        "main.hash": "52a8ddd587a98c9c3d32d49b9d97a64286c1d0d78c4b2e58baaf20c3f9b1c964",
+        "main.mlirb": "be715271530ae359ac8207823c3ca57b189e71b9e859d66b1e926a241ec3809e",
+        "metadata.json": "bc3a0e3e9c5515ce010c43831b36108dc251ff2e33a3a398c5b996269dca8b73"
+      }
+    },
+    "CorrDiff-CMIP6-Regression": {
+      "status": "AOT_H15C_GPU_PASS",
+      "aot_compile_s": 2.72,
+      "compiled_files": 7,
+      "compiled_mb": 335.08,
+      "asset_files": {
+        "main.hash": "66c4d501016a865128cdc0ce7fc911feb8e343312655b71faefd530caedb519d",
+        "main.mlirb": "067280e26a799788b6d555eece992d8b19e9eaafb43cb1cc1e9fefc077d6ab0f",
+        "metadata.json": "22710b3012a396c956eed944e8c151924510c2a0a6385e569216a73788eea448"
+      }
+    },
+    "CorrDiff-ERA5-HRRR-Distil": {
+      "status": "AOT_H15C_GPU_PASS",
+      "aot_compile_s": 71.02,
+      "compiled_files": 7,
+      "compiled_mb": 3685.65,
+      "asset_files": {
+        "main.hash": "c21f124d73da9859f714a7a7f58f0b60e2b71b10fbd6b5676411370572b990fa",
+        "main.mlirb": "551752bf58ac54634899026b9504e40c7ad15529ec2246758b76954d724190f6",
+        "metadata.json": "09d3376fc27ef1265d5fda49289d18f59e32c6323a3a6364546e37341fa89854"
+      }
+    },
+    "CorrDiff-ERA5-HRRR": {
+      "status": "AOT_H15C_GPU_PASS",
+      "aot_compile_s": 37.59,
+      "compiled_files": 7,
+      "compiled_mb": 2722.89,
+      "asset_files": {
+        "main.hash": "9c3eea32685611eaad3ddf00832c3b4a741d665ab77ca7f9090bed2852fe0a07",
+        "main.mlirb": "d3ab25088307152e0874b4d3d1dccaa450983d8a260f319027e475887ff4d5aa",
+        "metadata.json": "3eaaac2b587c85cfe7f20e16c0a7e1dc7bdb0547572a7b844385a1bb415d2b86"
+      }
+    },
+    "CorrDiff-REA2-Diffusion": {
+      "status": "AOT_H15C_GPU_PASS",
+      "aot_compile_s": 38.54,
+      "compiled_files": 7,
+      "compiled_mb": 1650.17,
+      "asset_files": {
+        "main.hash": "1fc2dac8bd1dbbe6c8ff9e4b76f56e1477662d1d3ce20840cf44ace142bf5bed",
+        "main.mlirb": "b06056b255595f5f96a444cfffb029a6ef80e3623ec0778a2e08d62122272b7e",
+        "metadata.json": "ee30e14f3c3ff5d3cf30a618bb669505fd1ea9726bea5f4574d13e0319ba4e2e"
+      }
+    },
+    "CorrDiff-REA2-Regression": {
+      "status": "AOT_H15C_GPU_PASS",
+      "aot_compile_s": 33.46,
+      "compiled_files": 7,
+      "compiled_mb": 1346.08,
+      "asset_files": {
+        "main.hash": "ab3629b2d6c25cee2da43b4b332b48aa8bd010c1bc0ccf7519f2f1a45117c51d",
+        "main.mlirb": "44ce653f08f565bf5c19960199984bd49b76adbbe8fa7f9feae591f1c47a8d6f",
+        "metadata.json": "b35c43adacd34994ce135187dd5ace6a6e3b42a105caab3af0eddf2488d4cbf0"
+      }
+    },
+    "CorrDiff-REA6-Diffusion": {
+      "status": "AOT_H15C_GPU_PASS",
+      "aot_compile_s": 39.11,
+      "compiled_files": 7,
+      "compiled_mb": 1650.76,
+      "asset_files": {
+        "main.hash": "6f330eaed218c1a015fef84dd6f02d314e17c9d32775a83f619b02381bc5845f",
+        "main.mlirb": "5736431a3bb67033400d109a2ee3cbfc1bb196ba14beaa76a9404349963ed7d5",
+        "metadata.json": "d6286e88ea294ae3c57c62e2c13fd8ce44f7942fe0f35a29bfffd9800f0eb7cf"
+      }
+    },
+    "CorrDiff-REA6-Regression": {
+      "status": "AOT_H15C_GPU_PASS",
+      "aot_compile_s": 38.05,
+      "compiled_files": 7,
+      "compiled_mb": 1346.42,
+      "asset_files": {
+        "main.hash": "7fa978aa7c48744af20dca654dba776371d308d9d15a9d6939ad99f2382850ed",
+        "main.mlirb": "1869764d47a975d42252714f0723277673b859368f524034293661aa180772e2",
+        "metadata.json": "a20e2165bd6faa41b483f55c4929fcd98fee4c0641db08ecfc90f769da36c4e8"
+      }
+    },
+    "DLWP-CS64": {
+      "status": "AOT_H15C_GPU_PASS",
+      "aot_compile_s": 1.17,
+      "compiled_files": 7,
+      "compiled_mb": 5.83,
+      "asset_files": {
+        "main.hash": "02a7954d4b08147c9e3bbfd785c4847220c1ffa87724ef66494a6349c7733c86",
+        "main.mlirb": "288dfb945116b31b7fb66f6f09373044eb0503c810e3da7b5a0ce01283810adb",
+        "metadata.json": "76214a9ef2e7b0823f508bab7803ac3b3658d4dbc30f57a69daedc78af1525a0"
+      }
+    },
+    "DoMINO-Surface": {
+      "status": "AOT_H15C_GPU_PASS",
+      "aot_compile_s": 2.8,
+      "compiled_files": 7,
+      "compiled_mb": 44.06,
+      "asset_files": {
+        "main.hash": "f6eebc1a991f575dfc3d668773a308eede331b1596572fded32ace997bdb9a9d",
+        "main.mlirb": "c8d67300b2ce9460ccc616641e92ef312a2fe5c324f2baf127b512492955bb71",
+        "metadata.json": "e9fb5d0c1ff9c905500b4f951919fbe4006d722fd73c85caf2c458d221a1f5e2"
+      }
+    },
+    "DoMINO-Volume": {
+      "status": "AOT_H15C_GPU_PASS",
+      "aot_compile_s": 3.49,
+      "compiled_files": 7,
+      "compiled_mb": 52.01,
+      "asset_files": {
+        "main.hash": "c68c24f5452439337d34db5c15b1dad1e8247bec7186663913b163cda569bfe4",
+        "main.mlirb": "723bf56337880a25b4a59b045c50cc694570df6f274a42147d929b4ee287bf71",
+        "metadata.json": "180d8629360a156a14efd6d2d09ef015529ef42565d5e2fd5063a4c9f3f96afc"
+      }
+    },
+    "FIGConvNet-DrivAerML-Surface": {
+      "status": "AOT_H15C_GPU_PASS",
+      "aot_compile_s": 5.48,
+      "compiled_files": 7,
+      "compiled_mb": 165.39,
+      "asset_files": {
+        "main.hash": "12822773df0bdedd88a3f958aa249b4a1be40bc7255e9151e66cb0439f045bab",
+        "main.mlirb": "3ddc78b22226a308b2f004aad82d7f954b41ff47ecc19652f0a49f183befad7d",
+        "metadata.json": "7a7163b3af504283d43faff65b6913dbbdb11b517748926710e8cb741b72506a"
+      }
+    },
+    "FourCastNet-v1": {
+      "status": "AOT_H15C_GPU_PASS",
+      "aot_compile_s": 2.94,
+      "compiled_files": 7,
+      "compiled_mb": 302.11,
+      "asset_files": {
+        "main.hash": "c5a96aa241ebd3d3e33038bf03196ba4cbbe7daa7595a5d100b45c2aafc65c57",
+        "main.mlirb": "03f2fb0b3175e1ac4d6550fdc29319bc16331cbb7b1eacc81f23cc8b3c951001",
+        "metadata.json": "d26657101d1514d5f752f893efbfc78eceaa378b11e2239e3482b10a8b8fe7d2"
+      }
+    },
+    "GeoTransolver-Surface": {
+      "status": "AOT_H15C_GPU_PASS",
+      "aot_compile_s": 3.34,
+      "compiled_files": 7,
+      "compiled_mb": 118.82,
+      "asset_files": {
+        "main.hash": "087066dd0b927742f6e05a487d27afa667e381e081e92b36ca6ee0c58573dd7a",
+        "main.mlirb": "d44ed17536c016de90b906db6975d2929bb3a5546034c13a5729c65cca7fb109",
+        "metadata.json": "9d4977af60fcd5721e5087dab7b845f623ba97a1faba1fb1757ce232db5ef2d6"
+      }
+    },
+    "GeoTransolver-Volume": {
+      "status": "AOT_H15C_GPU_PASS",
+      "aot_compile_s": 2.78,
+      "compiled_files": 7,
+      "compiled_mb": 118.82,
+      "asset_files": {
+        "main.hash": "21d9d85fbd95e2a4694e28f6b4fbf58ac75b17257196dc8f86a54a236b2881b2",
+        "main.mlirb": "02b0f32eedf98036b1e83e0f557e4dde366a4d42f4094141cf3bee88a120e2a2",
+        "metadata.json": "40084636e95b7774bdbda972e1797295e803ba9d11698f81644f53e7c8c2a1c6"
+      }
+    },
+    "ModAFNO-ERA5-2x2": {
+      "status": "AOT_H15C_GPU_PASS",
+      "aot_compile_s": 6.12,
+      "compiled_files": 7,
+      "compiled_mb": 1054.43,
+      "asset_files": {
+        "main.hash": "4c31d29b46511079cf03d104f405620aecc0ccfc017a731827e89684e9620f7b",
+        "main.mlirb": "bed677c319fb2b5505be2c4a8657a12e9226527aa3a9a41d547df1d56390aa4c",
+        "metadata.json": "b363e33d1578350c0d6a7f8df078fe615bf448ebf049af8685d4a3c2762246a9"
+      }
+    },
+    "StormCast-CONUS-high": {
+      "status": "AOT_H15C_GPU_PASS",
+      "aot_compile_s": 7.64,
+      "compiled_files": 7,
+      "compiled_mb": 1063.21,
+      "asset_files": {
+        "main.hash": "c3106d5a78dfab26f75ea3ff983741efb5db4c0430f5e7bbb1ec1164cd3cfe73",
+        "main.mlirb": "e4274a8e84b675a378a0db565384b20712d48be4a71ff01fe1d8e3becc47df87",
+        "metadata.json": "d200de5850e5ce13ec74e6413c1a10b0a5572f6a43023ba7a7db8de0d574fc3f"
+      }
+    },
+    "StormCast-CONUS-pz-low": {
+      "status": "AOT_H15C_GPU_PASS",
+      "aot_compile_s": 7.31,
+      "compiled_files": 7,
+      "compiled_mb": 1063.21,
+      "asset_files": {
+        "main.hash": "3b3bc27f5dd7b5d19e63f3be33479c2d5d1de5c271f325692e769b11aa440cc3",
+        "main.mlirb": "cfc6dbd08a4b035155fbd0e348a50df193159f2b0bdc2dce21eeda7d4c50c136",
+        "metadata.json": "1d0214bcc6431027240ae8c98e2042f0de54110aece3cc63bced9f5b35d5e174"
+      }
+    },
+    "StormCast-CONUS-tq-low": {
+      "status": "AOT_H15C_GPU_PASS",
+      "aot_compile_s": 5.36,
+      "compiled_files": 7,
+      "compiled_mb": 1063.21,
+      "asset_files": {
+        "main.hash": "365bae452dbe31bed92ab4ad1bf8ed6f445a3cc7f8cc28e9669d6079c9e1b7d5",
+        "main.mlirb": "8f536e628aa2c39570b2903911215d788b729558acdf0095fcf6aeddfdfc7938",
+        "metadata.json": "a0fe2a7ba124dfa8c7f4248b0504902956597fbb3ff511a8c919f4d21b700d76"
+      }
+    },
+    "StormCast-CONUS-uv-low": {
+      "status": "AOT_H15C_GPU_PASS",
+      "aot_compile_s": 5.14,
+      "compiled_files": 7,
+      "compiled_mb": 1063.21,
+      "asset_files": {
+        "main.hash": "eccae533685f8416194875a5b088f62492bbc2a463e1eb9a2442a141f4bda1d0",
+        "main.mlirb": "b354a2ac1fff3cdb673ecf065266e72399d11c612eb1f4521848b481c0d94a08",
+        "metadata.json": "aab631bb2d0d70b46af261bcab3fe9e1f0f1fb61498ec2d384308a2445ade596"
+      }
+    },
+    "StormCast-v1-EDM": {
+      "status": "AOT_H15C_GPU_PASS",
+      "aot_compile_s": 2.3,
+      "compiled_files": 7,
+      "compiled_mb": 485.35,
+      "asset_files": {
+        "main.hash": "acb1e323ae1fa98325ea4f3d58020b79943c88f84ac774ccad4059f5401c1994",
+        "main.mlirb": "fee4f7d2617026541b91cb31a5153b8ae31e3e05ffb10f227e4c85d96523a1d0",
+        "metadata.json": "5917636d121bc7b7ffccaccebfb86be4ffa68c35b94b543b1762b6eefff3c784"
+      }
+    },
+    "StormCast-v1-UNet": {
+      "status": "AOT_H15C_GPU_PASS",
+      "aot_compile_s": 2.0,
+      "compiled_files": 7,
+      "compiled_mb": 315.45,
+      "asset_files": {
+        "main.hash": "a5f8f145aa5de2391f1e137505474804c83b07af643ff3371a3e96a6759f47d7",
+        "main.mlirb": "685a8ad0d9744f1d4f198f8953ca1daf56b364f247e75329bdc6c727f43ec416",
+        "metadata.json": "4b9f1dbd3f9b18e18106b76973b466d13c6b664cdf4685be1ef7788de7cdb481"
+      }
+    },
+    "Transolver-Surface": {
+      "status": "AOT_H15C_GPU_PASS",
+      "aot_compile_s": 0.6,
+      "compiled_files": 7,
+      "compiled_mb": 20.04,
+      "asset_files": {
+        "main.hash": "3e625a7b2be084d8a2eaf80c81cb782281d61e71de04e6ac20eefbbf46470711",
+        "main.mlirb": "fa664db05c66a48fc2824079a8cb36968725755408c0ebe6e74dd6ac76d4a85a",
+        "metadata.json": "f4abf7ceede3db58568f8ac6994a61ea26a784f07c58149e53ca4adc17a7d90e"
+      }
+    },
+    "Transolver-Volume": {
+      "status": "AOT_H15C_GPU_PASS",
+      "aot_compile_s": 0.67,
+      "compiled_files": 7,
+      "compiled_mb": 20.04,
+      "asset_files": {
+        "main.hash": "68974c3b5220098c472d1449b338e75bb1fc229028d86765469764c5dadbd80d",
+        "main.mlirb": "366f8cf432fb2edd7268d25f3ac1509e9ec5f1e85517713afe65800ff3288ac3",
+        "metadata.json": "5c5c31282bd78151bf01fae38899cf237024e05f74e70f8f996db5446c8be02b"
+      }
+    }
+  }
+}

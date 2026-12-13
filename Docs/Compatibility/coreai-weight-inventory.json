@@ -1,0 +1,261 @@
+{
+  "scope": "Initial publisher discovery: ten named HF repositories and four pinned external sources. Further PhysicsNeMo publishers and example families remain to inventory.",
+  "distinct_checkpoints": 26,
+  "executed_checkpoints": 26,
+  "checkpoints": [
+    {
+      "source": "https://huggingface.co/nvidia/corrdiff-cmip6-era5",
+      "revision": "dc7c6611e11d1eb6f56819825de1c2b2bc8629fd",
+      "file": "diffusion.mdlus",
+      "sha256": "07fe6e5029d8c1cac3dfe2b5dedade6e1538369327094b28ddc07844ae4c8e80",
+      "bytes": 334510080,
+      "swift_coreai_receipt": "COREAI_CMIP6_DIFFUSION.json"
+    },
+    {
+      "source": "https://huggingface.co/nvidia/corrdiff-cmip6-era5",
+      "revision": "dc7c6611e11d1eb6f56819825de1c2b2bc8629fd",
+      "file": "regression.mdlus",
+      "sha256": "eb65a2a0e3030ba54b2f67faf394cf8beb8f092c5d1280355853f707810d6070",
+      "bytes": 334161920,
+      "swift_coreai_receipt": "COREAI_CMIP6_REGRESSION.json"
+    },
+    {
+      "source": "https://huggingface.co/nvidia/corrdiff-cosmo-era5",
+      "revision": "9e2e2388fc29e4a1aabc3d5869644c441d79af83",
+      "file": "rea2/diffusion.mdlus",
+      "sha256": "db802bc678d67db9db668ff7143c9b34d9a3b7f97993a4cb415eb6e2867d46ea",
+      "bytes": 695707903,
+      "swift_coreai_receipt": "COREAI_CORRDIFF_REA2_DIFFUSION.json"
+    },
+    {
+      "source": "https://huggingface.co/nvidia/corrdiff-cosmo-era5",
+      "revision": "9e2e2388fc29e4a1aabc3d5869644c441d79af83",
+      "file": "rea2/regression.mdlus",
+      "sha256": "b3dbcbe7695dfd5a565d45c3312d61d7812363fff09bbcd03e8e395f54cdcc49",
+      "bytes": 391637495,
+      "swift_coreai_receipt": "COREAI_CORRDIFF_REA2_REGRESSION.json"
+    },
+    {
+      "source": "https://huggingface.co/nvidia/corrdiff-cosmo-era5",
+      "revision": "9e2e2388fc29e4a1aabc3d5869644c441d79af83",
+      "file": "rea6/diffusion.mdlus",
+      "sha256": "ee6fcd02b438f99dc7a4caea32e287060b2c3bac1410c15e51621429b0a44e1d",
+      "bytes": 696298112,
+      "swift_coreai_receipt": "COREAI_CORRDIFF_REA6_DIFFUSION.json"
+    },
+    {
+      "source": "https://huggingface.co/nvidia/corrdiff-cosmo-era5",
+      "revision": "9e2e2388fc29e4a1aabc3d5869644c441d79af83",
+      "file": "rea6/regression.mdlus",
+      "sha256": "e4302c6e36dd40af1a353c236b2b857800f7a6252dc6e1e83a59576879db766e",
+      "bytes": 391974327,
+      "swift_coreai_receipt": "COREAI_CORRDIFF_REA6_REGRESSION.json"
+    },
+    {
+      "source": "https://huggingface.co/nvidia/corrdiff-era5-hrrr",
+      "revision": "4534aa2d3d7a32157a10a54ee540d60693fab1b0",
+      "file": "x_pred/corrdiff-era5-hrrr-distil.mdlus",
+      "sha256": "688184d7d0449069da3a92e69b2e50b61bd65a77cc7f4a68f1e0b962b27f78ff",
+      "bytes": 2830524377,
+      "swift_coreai_receipt": "COREAI_CORRDIFF_ERA5_HRRR_DISTIL.json"
+    },
+    {
+      "source": "https://huggingface.co/nvidia/corrdiff-era5-hrrr",
+      "revision": "4534aa2d3d7a32157a10a54ee540d60693fab1b0",
+      "file": "x_pred/corrdiff-era5-hrrr.mdlus",
+      "sha256": "bee5280f927e5991e2159a246e57267e5a2b311a1dbfc4db2ad5e2ba38a819c6",
+      "bytes": 2713597957,
+      "swift_coreai_receipt": "COREAI_CORRDIFF_ERA5_HRRR.json"
+    },
+    {
+      "source": "https://huggingface.co/nvidia/domino_drivaerml",
+      "revision": "35b1bf1edafdaa2600d16182825890cd51c07427",
+      "file": "domino_drivaerml_surface_checkpoint/DoMINO.0.501.mdlus",
+      "sha256": "ad45e9477a7c0336c07a039ba70db7ddc9a2254d4ff94104d9c297ae7d7b662b",
+      "bytes": 40384646,
+      "swift_coreai_receipt": "COREAI_DOMINO_SURFACE.json"
+    },
+    {
+      "source": "https://huggingface.co/nvidia/domino_drivaerml",
+      "revision": "35b1bf1edafdaa2600d16182825890cd51c07427",
+      "file": "domino_drivaerml_volume_checkpoint/DoMINO.0.501.mdlus",
+      "sha256": "faf54e217ca7855fa085122fb3a77b3aeae39f0a09a9b14c1652f1a6c9902882",
+      "bytes": 48226146,
+      "swift_coreai_receipt": "COREAI_DOMINO_VOLUME.json"
+    },
+    {
+      "source": "https://huggingface.co/nvidia/figconvnet_drivaerml_surface",
+      "revision": "49afb15f873c31134896f2e81fa8a3bff9c54790",
+      "file": "model_00999.pth",
+      "sha256": "22c9f41c4c936e434c86ef746a4a8bc8109b135f9756fe1b12e72992f63280df",
+      "bytes": 26424455,
+      "swift_coreai_receipt": "COREAI_FIGCONVNET_SURFACE.json"
+    },
+    {
+      "source": "https://huggingface.co/nvidia/fourcastnet1",
+      "revision": "c67a63995f6c8e0e557eb3d791f32f437e9b02d5",
+      "file": "fcn.mdlus",
+      "sha256": "995cdfdc3b64330caade5518aff09e0ce8f941b4262f3f8eb792b6fea8b6423a",
+      "bytes": 301168640,
+      "swift_coreai_receipt": "COREAI_FOURCASTNET_V1.json"
+    },
+    {
+      "source": "https://huggingface.co/nvidia/geotransolver_drivaerml",
+      "revision": "626c1158e14f6994382924055aa871f863ff8a8c",
+      "file": "geotransolver_drivaerml_surface_checkpoint/GeoTransolver.0.501.mdlus",
+      "sha256": "56b2590af5857775f820b2bfecd74ca58476c5223266f253f12593be9ac9db34",
+      "bytes": 118183042,
+      "swift_coreai_receipt": "COREAI_GEOTRANSOLVER_SURFACE.json"
+    },
+    {
+      "source": "https://huggingface.co/nvidia/geotransolver_drivaerml",
+      "revision": "626c1158e14f6994382924055aa871f863ff8a8c",
+      "file": "geotransolver_drivaerml_volume_checkpoint/GeoTransolver.0.501.mdlus",
+      "sha256": "2c7e4c2e4d9e75730279a564abb39f87be1227b4515078e89f43116075f528a3",
+      "bytes": 118186882,
+      "swift_coreai_receipt": "COREAI_GEOTRANSOLVER_VOLUME.json"
+    },
+    {
+      "source": "https://huggingface.co/nvidia/stormcast-conus",
+      "revision": "bc8dd783f96fe0fa75fcff5bb67f66b549a5299f",
+      "file": "StormCastCONUS-high.mdlus",
+      "sha256": "b7e545f7368c2fca3be7db34fd210c1691f4dc65c43d4aaf79f9c951986a2ce3",
+      "bytes": 1062872064,
+      "swift_coreai_receipt": "COREAI_STORMCAST_HIGH.json"
+    },
+    {
+      "source": "https://huggingface.co/nvidia/stormcast-conus",
+      "revision": "bc8dd783f96fe0fa75fcff5bb67f66b549a5299f",
+      "file": "StormCastCONUS-pz-low.mdlus",
+      "sha256": "c21febe0799f52d222b25b9086a5f6673807954a28eb9ae31befbb8f4dcb7980",
+      "bytes": 1062872064,
+      "swift_coreai_receipt": "COREAI_STORMCAST_PZ_LOW.json"
+    },
+    {
+      "source": "https://huggingface.co/nvidia/stormcast-conus",
+      "revision": "bc8dd783f96fe0fa75fcff5bb67f66b549a5299f",
+      "file": "StormCastCONUS-tq-low.mdlus",
+      "sha256": "1f48a6f65591493ca2a975993b2460d7aa6b0f37b4dfebcd9da65dc1b64fd0fe",
+      "bytes": 1062872064,
+      "swift_coreai_receipt": "COREAI_STORMCAST_TQ_LOW.json"
+    },
+    {
+      "source": "https://huggingface.co/nvidia/stormcast-conus",
+      "revision": "bc8dd783f96fe0fa75fcff5bb67f66b549a5299f",
+      "file": "StormCastCONUS-uv-low.mdlus",
+      "sha256": "4af6b789d53bb5213bb486b48ea649c58cdf45a7da8e2c8120794af4008423de",
+      "bytes": 1062872064,
+      "swift_coreai_receipt": "COREAI_STORMCAST_UV_LOW.json"
+    },
+    {
+      "source": "https://huggingface.co/nvidia/stormcast-v1-era5-hrrr",
+      "revision": "0889757b89ca2db59e6ee18cc8e7c44c14d41dc5",
+      "file": "EDMPrecond.0.0.mdlus",
+      "sha256": "28b1c4694279c6e01a1380d5b1f7ff4cc670974c4fed225787b125ee345d95e1",
+      "bytes": 484423680,
+      "swift_coreai_receipt": "COREAI_STORMCAST_V1_EDM.json"
+    },
+    {
+      "source": "https://huggingface.co/nvidia/stormcast-v1-era5-hrrr",
+      "revision": "0889757b89ca2db59e6ee18cc8e7c44c14d41dc5",
+      "file": "StormCastUNet.0.0.mdlus",
+      "sha256": "2c737abecbe921bc532cfa9189873c5a3e8dd45cf5c6739e028f845d7a7a7f1e",
+      "bytes": 314552320,
+      "swift_coreai_receipt": "COREAI_STORMCAST_V1_UNET.json"
+    },
+    {
+      "source": "https://huggingface.co/nvidia/transolver_drivaerml",
+      "revision": "96477aeb86d24c26ccf0797bca1b3851268017d0",
+      "file": "transolver_drivaerml_surface_checkpoint/Transolver.0.501.mdlus",
+      "sha256": "eb98f399a050a8f8a24919335c61642e4a835bd4044f7e21abec231aa31fd82c",
+      "bytes": 39188235,
+      "swift_coreai_receipt": "COREAI_TRANSOLVER_SURFACE.json"
+    },
+    {
+      "source": "https://huggingface.co/nvidia/transolver_drivaerml",
+      "revision": "96477aeb86d24c26ccf0797bca1b3851268017d0",
+      "file": "transolver_drivaerml_volume_checkpoint/Transolver.0.501.mdlus",
+      "sha256": "436804a02c1fe4cc3f70072826df933a39b0e98bc88bd4edf231eeb1d10e55d3",
+      "bytes": 39191307,
+      "swift_coreai_receipt": "COREAI_TRANSOLVER_VOLUME.json"
+    },
+    {
+      "source": "https://api.ngc.nvidia.com/v2/models/nvidia/modulus/modulus_dlwp_cubesphere/versions/v0.2/files/dlwp_cubesphere.zip",
+      "revision": "v0.2",
+      "file": "dlwp.mdlus",
+      "sha256": "d5fca730f37fd2b5d439a5cc0a17d728d351b785c6fc865305fb8f945ed8b670",
+      "swift_coreai_receipt": "COREAI_DLWP_ERA5.json"
+    },
+    {
+      "source": "https://efrosgans.eecs.berkeley.edu/pix2pix/models-pytorch/facades_label2photo.pth",
+      "revision": "2a7afba2895d52556dd5dfe07e8555ef657ced6f",
+      "file": "facades_label2photo.pth",
+      "sha256": "f0f0d1cc1400b5d38f1f712ded5e90e438ffe03ceb6289374ec2dcfa146e05a6",
+      "swift_coreai_receipt": "COREAI_PIX2PIX_FACADES.json"
+    },
+    {
+      "source": "https://catalog.ngc.nvidia.com/orgs/nvidia/teams/earth-2/models/afno_dx_fi-v1-era5",
+      "revision": "v0.1.0",
+      "file": "fcinterp-modafno-2x2.mdlus",
+      "sha256": "23f676d07c245b0bdf08ab1d3c3bcacd74743f5db5bb76235e1582c8779f2b93",
+      "swift_coreai_receipt": "COREAI_MODAFNO_ERA5.json"
+    },
+    {
+      "source": "https://catalog.ngc.nvidia.com/orgs/nvidia/teams/modulus/models/modulus_ns_meshgraphnet",
+      "revision": "archive-sha256",
+      "file": "ngc.zip",
+      "sha256": "5391bb826448871608722f4e58d476a3205bcb39582a2a42e6a6ea29c5b0f710",
+      "swift_coreai_receipt": "COREAI_MESHGRAPH_CYLINDER.json"
+    }
+  ],
+  "training_companions": [
+    {
+      "source": "https://huggingface.co/nvidia/domino_drivaerml",
+      "revision": "35b1bf1edafdaa2600d16182825890cd51c07427",
+      "file": "domino_drivaerml_surface_checkpoint/checkpoint.0.501.pt",
+      "sha256": "3609a6197c82ab10300c4fdc0f0b96a493906a531be17d77ca9976d49fa628fd",
+      "bytes": 72813023,
+      "audit": "DRIVAER_TRAINING_COMPANIONS.json"
+    },
+    {
+      "source": "https://huggingface.co/nvidia/domino_drivaerml",
+      "revision": "35b1bf1edafdaa2600d16182825890cd51c07427",
+      "file": "domino_drivaerml_volume_checkpoint/checkpoint.0.501.pt",
+      "sha256": "d989ccae3d1d2ea89778727fde9dae1350c8ccb1277035ec09db3efc958c147b",
+      "bytes": 90742051,
+      "audit": "DRIVAER_TRAINING_COMPANIONS.json"
+    },
+    {
+      "source": "https://huggingface.co/nvidia/geotransolver_drivaerml",
+      "revision": "626c1158e14f6994382924055aa871f863ff8a8c",
+      "file": "geotransolver_drivaerml_surface_checkpoint/checkpoint.0.501.pt",
+      "sha256": "9e7b934c8eb9654e4b5b1431d2d1ffbbcfba49330de1c78c1089ec21b555b7ba",
+      "bytes": 118742905,
+      "audit": "DRIVAER_TRAINING_COMPANIONS.json"
+    },
+    {
+      "source": "https://huggingface.co/nvidia/geotransolver_drivaerml",
+      "revision": "626c1158e14f6994382924055aa871f863ff8a8c",
+      "file": "geotransolver_drivaerml_volume_checkpoint/checkpoint.0.501.pt",
+      "sha256": "de17f86c342772bed7567dd5239a841a3e8cd8abef75e1a405b3e8e7820c1e4c",
+      "bytes": 118746745,
+      "audit": "DRIVAER_TRAINING_COMPANIONS.json"
+    },
+    {
+      "source": "https://huggingface.co/nvidia/transolver_drivaerml",
+      "revision": "96477aeb86d24c26ccf0797bca1b3851268017d0",
+      "file": "transolver_drivaerml_surface_checkpoint/checkpoint.0.501.pt",
+      "sha256": "209dc8c3db2b89663b4d1d25ffd2e37bed66eeb62fc35afeddc24e9b48141295",
+      "bytes": 39538011,
+      "audit": "DRIVAER_TRAINING_COMPANIONS.json"
+    },
+    {
+      "source": "https://huggingface.co/nvidia/transolver_drivaerml",
+      "revision": "96477aeb86d24c26ccf0797bca1b3851268017d0",
+      "file": "transolver_drivaerml_volume_checkpoint/checkpoint.0.501.pt",
+      "sha256": "4b49129fc6e8910e553bc1b71c5434238caac843ff8fcb303309c85c982b7341",
+      "bytes": 39538651,
+      "audit": "DRIVAER_TRAINING_COMPANIONS.json"
+    }
+  ]
+}

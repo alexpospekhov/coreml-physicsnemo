@@ -1,0 +1,118 @@
+{
+  "domain": "volume",
+  "checkpoint_sha256": "faf54e217ca7855fa085122fb3a77b3aeae39f0a09a9b14c1652f1a6c9902882",
+  "client_sha256": "d131ff083cb03590abb9f959d5849e8b6a9fce17cb4fa2f34e48dcd7a813d793",
+  "parameters": 12018314,
+  "asset_files": {
+    "main.hash": "69b6b7120216b57e4404d669a3b9060dbeb57ea4bdb06135dc67cdb9582aecb3",
+    "main.mlirb": "f7fe5547381f7c7d188bd07a1339d27a704ee7dcc833160357a93c0c926121ae",
+    "metadata.json": "42c9624dc755daa4e18ec26019bf41df2e786180580689a0918ecf6f8e3cdf16"
+  },
+  "signature": [
+    {
+      "name": "main",
+      "inputs": [
+        {
+          "name": "geometry_coordinates",
+          "type": "NDArray (Float32, 1 \u00d7 512 \u00d7 3)"
+        },
+        {
+          "name": "grid",
+          "type": "NDArray (Float32, 1 \u00d7 128 \u00d7 64 \u00d7 64 \u00d7 3)"
+        },
+        {
+          "name": "sdf_grid",
+          "type": "NDArray (Float32, 1 \u00d7 128 \u00d7 64 \u00d7 64)"
+        },
+        {
+          "type": "NDArray (Float32, 1 \u00d7 2 \u00d7 3)",
+          "name": "volume_min_max"
+        },
+        {
+          "type": "NDArray (Float32, 1 \u00d7 512 \u00d7 1)",
+          "name": "sdf_nodes"
+        },
+        {
+          "type": "NDArray (Float32, 1 \u00d7 512 \u00d7 3)",
+          "name": "pos_volume_closest"
+        },
+        {
+          "name": "pos_volume_center_of_mass",
+          "type": "NDArray (Float32, 1 \u00d7 512 \u00d7 3)"
+        },
+        {
+          "type": "NDArray (Float32, 1 \u00d7 512 \u00d7 3)",
+          "name": "volume_mesh_centers"
+        },
+        {
+          "name": "volume_sphere_samples",
+          "type": "NDArray (Float32, 1 \u00d7 512 \u00d7 7 \u00d7 3)"
+        },
+        {
+          "type": "NDArray (Float32, 1 \u00d7 2 \u00d7 1)",
+          "name": "global_params_values"
+        },
+        {
+          "type": "NDArray (Float32, 1 \u00d7 2 \u00d7 1)",
+          "name": "global_params_reference"
+        },
+        {
+          "type": "NDArray (Int32, 1 \u00d7 524288 \u00d7 480)",
+          "name": "geo_bq_indices"
+        },
+        {
+          "name": "local_bq_indices",
+          "type": "NDArray (Int32, 1 \u00d7 512 \u00d7 192)"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "fields",
+          "type": "NDArray (Float32, 1 \u00d7 512 \u00d7 5)"
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "domain": "volume",
+      "grid_resolution": [
+        128,
+        64,
+        64
+      ],
+      "points": 512,
+      "synthetic_normalized": true,
+      "input_sha256": {
+        "geometry_coordinates": "20d8568cc3d033592b99fd4cff9d9c9bc3569e1a27a81f6328acc172b3ea38dc",
+        "grid": "7f0deaeb628e6bebe0537a093d0fd464964b96bbc935e71e9c73903f26f40d05",
+        "sdf_grid": "e3ce0fe793287d5d4711d1e32583f1d9399436f3f238a46267a07dd98c9b0379",
+        "volume_min_max": "f5040ead82cfe20b384989919b84cab6c541d36e72ff48d96c79b18552f1f083",
+        "sdf_nodes": "a7cb93092dededee56f4d4a4694cc412c19e315de02cc4ec4a505f494a990bf8",
+        "pos_volume_closest": "8bf7fdf080bc2253a51c0c0e81ec83859c7631b8aff4056ee4a6ca990bccf565",
+        "pos_volume_center_of_mass": "2f5f817ab122616256ed2ea1640bb785e8b31dc4ce0772cfdaf3d15c9dab232f",
+        "volume_mesh_centers": "2f5f817ab122616256ed2ea1640bb785e8b31dc4ce0772cfdaf3d15c9dab232f",
+        "volume_sphere_samples": "993731e324fec87445562d355ca0402ae7add90a2b5fa5ee954dc90f3b903bf5",
+        "global_params_values": "6383ecf89b2cc932b5edca34a45068825f7b7cbdc019a0b9afabc89c0df12cd2",
+        "global_params_reference": "6383ecf89b2cc932b5edca34a45068825f7b7cbdc019a0b9afabc89c0df12cd2",
+        "geo_bq_indices": "8975565c9e5fa89c837a1b466c25725f4b15e960fcfc23611c97b35c9de6ea07",
+        "local_bq_indices": "71b10590ea9f576584cf314112873bab6327f7373adff86fae71b7e2fd35c0d7"
+      },
+      "output_sha256": "477439088a63957e2584f49f84c31bab390a3849c8adb163918ac53175940b24",
+      "swift_timing_ms": {
+        "load_ms": 1760.1562090000002,
+        "run_ms": 1519.059375
+      },
+      "mae": 3.1016356558666305e-07,
+      "max_abs": 8.58306884765625e-06,
+      "relative_l2": 1.9318409156428914e-07,
+      "per_channel_mae": [
+        5.494002834893763e-07,
+        1.6536205293959938e-07,
+        1.724981615325305e-07,
+        2.825809133355506e-07,
+        3.8097641663625836e-07
+      ]
+    }
+  ]
+}

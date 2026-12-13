@@ -1,0 +1,15 @@
+{
+  "source": "https://huggingface.co/nvidia/corrdiff-cosmo-era5",
+  "revision": "9e2e2388fc29e4a1aabc3d5869644c441d79af83",
+  "sourceFile": "rea6/diffusion.mdlus",
+  "sourceSHA256": "ee6fcd02b438f99dc7a4caea32e287060b2c3bac1410c15e51621429b0a44e1d",
+  "package": "CorrDiff-COSMO-REA6-local.mlpackage",
+  "license": "OpenMDW-1.1",
+  "files": {
+    "Data/com.apple.CoreML/model.mlmodel": "e6e4a833a39f6a834dca3bb6c0f0ea41735aad1a682bcc72d831c7ee98921e2c",
+    "Data/com.apple.CoreML/weights/weight.bin": "7c05999aae61add00372c121fc25bb8c8d857bdcc3d564236b1a6b16889871ba",
+    "Manifest.json": "043c60f9dfd5e8934b4838955deac954852349962b9a064beb0e999ad425ddcf"
+  },
+  "testedProgramUnchanged": true,
+  "testedWeightsUnchanged": true
+}

@@ -1,0 +1,47 @@
+{
+  "region": "REA2",
+  "checkpoint_sha256": "db802bc678d67db9db668ff7143c9b34d9a3b7f97993a4cb415eb6e2867d46ea",
+  "source_revision": "a078229716ce39d9d9273b23d54b073d3adb925e",
+  "client_sha256": "998db9f2da64fbb3d30668122ad969852842397ffac52ea37f0cb7c9576d2d41",
+  "parameters": 173907544,
+  "initial_sha256": "0e6c10dd0dc2d380fba8c8ef7160256513955c344d1798836a60d4d0e862aa6a",
+  "condition_sha256": "1555a4cc9abb6c573618fec85697afbb4ca453c132f5a108d970fd13ca588d20",
+  "asset_files": {
+    "main.hash": "4141c693f5fe26bba906c8ed6e24eeb71282feb493e50948977e58cdbb477e2e",
+    "main.mlirb": "81dd55c6ad5921e53c671ac004da9c5ca4ad0f245cf49dc61e6edddde991f2c0",
+    "metadata.json": "ce27cac0df718b6a9c5c02ac422a2a8ea343be2bcf2dccda01683153df56e675"
+  },
+  "cases": [
+    {
+      "step": 0,
+      "sigma": 1.0,
+      "next_sigma": 0.5,
+      "sites": 1441792,
+      "mae": 1.9362575187642506e-07,
+      "max_abs": 3.4339725971221924e-05,
+      "relative_l2": 1.1850805776703055e-06,
+      "output_sha256": "b2fa06188358f713c7594187b512c785bbbe3da0faacbda809d551b9d32fa1b2"
+    },
+    {
+      "step": 1,
+      "sigma": 0.5,
+      "next_sigma": 0.25,
+      "sites": 1441792,
+      "mae": 2.8153988296253374e-07,
+      "max_abs": 8.958578109741211e-05,
+      "relative_l2": 1.6623929468551069e-06,
+      "output_sha256": "cb5b67a8d3e7da4e89ab896face33acae1ee00fb0e5814fbd809070b10f6f504"
+    },
+    {
+      "step": 2,
+      "sigma": 0.25,
+      "next_sigma": 0.0,
+      "sites": 1441792,
+      "mae": 6.399884568963898e-07,
+      "max_abs": 0.00012803077697753906,
+      "relative_l2": 3.519764277370996e-06,
+      "output_sha256": "40da4ce74d4eff9c0823666995346931028bd3002162114b771c17ee0be23ec5"
+    }
+  ],
+  "input_kind": "One synthetic normalized field; no observation-based weather validation"
+}

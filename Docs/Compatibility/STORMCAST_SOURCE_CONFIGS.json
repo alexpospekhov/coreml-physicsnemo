@@ -1,0 +1,162 @@
+[
+  {
+    "source": "https://huggingface.co/nvidia/stormcast-conus",
+    "revision": "bc8dd783f96fe0fa75fcff5bb67f66b549a5299f",
+    "file": "StormCastCONUS-high.mdlus",
+    "sha256": "b7e545f7368c2fca3be7db34fd210c1691f4dc65c43d4aaf79f9c951986a2ce3",
+    "physicsnemo": "1.4.0a0",
+    "architecture": {
+      "input_size": [
+        1024,
+        1792
+      ],
+      "in_channels": 228,
+      "patch_size": 4,
+      "tokenizer": "patch_embed_2d",
+      "detokenizer": "proj_reshape_2d",
+      "out_channels": 99,
+      "hidden_size": 768,
+      "depth": 16,
+      "num_heads": 12,
+      "mlp_ratio": 4.0,
+      "attention_backend": "natten2d",
+      "layernorm_backend": "apex",
+      "condition_dim": 2,
+      "conditioning_embedder": "dit",
+      "dit_initialization": true,
+      "conditioning_embedder_kwargs": {},
+      "tokenizer_kwargs": {},
+      "detokenizer_kwargs": {},
+      "block_kwargs": {},
+      "attn_kwargs": {
+        "attn_kernel": 31
+      },
+      "drop_path_rates": null,
+      "force_tokenization_fp32": false
+    },
+    "preconditioner": {
+      "model": "__physicsnemo.Module__.model",
+      "sigma_data": 0.5
+    }
+  },
+  {
+    "source": "https://huggingface.co/nvidia/stormcast-conus",
+    "revision": "bc8dd783f96fe0fa75fcff5bb67f66b549a5299f",
+    "file": "StormCastCONUS-pz-low.mdlus",
+    "sha256": "c21febe0799f52d222b25b9086a5f6673807954a28eb9ae31befbb8f4dcb7980",
+    "physicsnemo": "1.4.0a0",
+    "architecture": {
+      "input_size": [
+        1024,
+        1792
+      ],
+      "in_channels": 228,
+      "patch_size": 4,
+      "tokenizer": "patch_embed_2d",
+      "detokenizer": "proj_reshape_2d",
+      "out_channels": 99,
+      "hidden_size": 768,
+      "depth": 16,
+      "num_heads": 12,
+      "mlp_ratio": 4.0,
+      "attention_backend": "natten2d",
+      "layernorm_backend": "apex",
+      "condition_dim": 2,
+      "conditioning_embedder": "dit",
+      "dit_initialization": true,
+      "conditioning_embedder_kwargs": {},
+      "tokenizer_kwargs": {},
+      "detokenizer_kwargs": {},
+      "block_kwargs": {},
+      "attn_kwargs": {
+        "attn_kernel": 31
+      },
+      "drop_path_rates": null,
+      "force_tokenization_fp32": false
+    },
+    "preconditioner": {
+      "model": "__physicsnemo.Module__.model",
+      "sigma_data": 0.5
+    }
+  },
+  {
+    "source": "https://huggingface.co/nvidia/stormcast-conus",
+    "revision": "bc8dd783f96fe0fa75fcff5bb67f66b549a5299f",
+    "file": "StormCastCONUS-tq-low.mdlus",
+    "sha256": "1f48a6f65591493ca2a975993b2460d7aa6b0f37b4dfebcd9da65dc1b64fd0fe",
+    "physicsnemo": "1.4.0a0",
+    "architecture": {
+      "input_size": [
+        1024,
+        1792
+      ],
+      "in_channels": 228,
+      "patch_size": 4,
+      "tokenizer": "patch_embed_2d",
+      "detokenizer": "proj_reshape_2d",
+      "out_channels": 99,
+      "hidden_size": 768,
+      "depth": 16,
+      "num_heads": 12,
+      "mlp_ratio": 4.0,
+      "attention_backend": "natten2d",
+      "layernorm_backend": "apex",
+      "condition_dim": 2,
+      "conditioning_embedder": "dit",
+      "dit_initialization": true,
+      "conditioning_embedder_kwargs": {},
+      "tokenizer_kwargs": {},
+      "detokenizer_kwargs": {},
+      "block_kwargs": {},
+      "attn_kwargs": {
+        "attn_kernel": 31
+      },
+      "drop_path_rates": null,
+      "force_tokenization_fp32": false
+    },
+    "preconditioner": {
+      "model": "__physicsnemo.Module__.model",
+      "sigma_data": 0.5
+    }
+  },
+  {
+    "source": "https://huggingface.co/nvidia/stormcast-conus",
+    "revision": "bc8dd783f96fe0fa75fcff5bb67f66b549a5299f",
+    "file": "StormCastCONUS-uv-low.mdlus",
+    "sha256": "4af6b789d53bb5213bb486b48ea649c58cdf45a7da8e2c8120794af4008423de",
+    "physicsnemo": "1.4.0a0",
+    "architecture": {
+      "input_size": [
+        1024,
+        1792
+      ],
+      "in_channels": 228,
+      "patch_size": 4,
+      "tokenizer": "patch_embed_2d",
+      "detokenizer": "proj_reshape_2d",
+      "out_channels": 99,
+      "hidden_size": 768,
+      "depth": 16,
+      "num_heads": 12,
+      "mlp_ratio": 4.0,
+      "attention_backend": "natten2d",
+      "layernorm_backend": "apex",
+      "condition_dim": 2,
+      "conditioning_embedder": "dit",
+      "dit_initialization": true,
+      "conditioning_embedder_kwargs": {},
+      "tokenizer_kwargs": {},
+      "detokenizer_kwargs": {},
+      "block_kwargs": {},
+      "attn_kwargs": {
+        "attn_kernel": 31
+      },
+      "drop_path_rates": null,
+      "force_tokenization_fp32": false
+    },
+    "preconditioner": {
+      "model": "__physicsnemo.Module__.model",
+      "sigma_data": 0.5
+    }
+  }
+]

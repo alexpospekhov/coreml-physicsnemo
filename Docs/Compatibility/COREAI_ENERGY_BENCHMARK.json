@@ -1,0 +1,234 @@
+{
+  "hardware": "Apple M3 Max (48 GB Unified Memory)",
+  "os_sdk": "macOS 27.3 beta 1 / Xcode 27.3 beta 1 / Core AI",
+  "telemetry_tool": "macmon pipe -i 200 (IOReport per-domain power rails; GPU-only, SoC-chip, and whole-system reported separately)",
+  "catalog_sha256": "35df353ff5985ee17230c28df10d5dafdfd60ad3aae0f15d1c29a031ddb91277",
+  "idle_baseline_watts": {
+    "samples": 10,
+    "gpu_w": 0.9087,
+    "cpu_w": 15.1047,
+    "ane_w": 0.0,
+    "ram_w": 2.0938,
+    "chip_w": 23.9216,
+    "sys_w": 49.2676
+  },
+  "models": [
+    {
+      "model": "DLWP-CS64",
+      "precision": "float16",
+      "timed_runs": 450,
+      "wall_s": 5.123,
+      "warm_p50_ms": 7.012,
+      "warm_mean_ms": 7.16,
+      "throughput_pred_per_s": 139.67,
+      "macmon_total_samples": 15,
+      "macmon_steady_samples": 13,
+      "power_watts": {
+        "gpu_only_w": 10.033,
+        "cpu_only_w": 16.69,
+        "ane_only_w": 0.0,
+        "ram_w": 2.795,
+        "soc_chip_w": 36.85,
+        "soc_incremental_over_idle_w": 12.929,
+        "whole_system_w": 61.389
+      },
+      "energy_joules_per_prediction": {
+        "gpu_only_j": 0.07184,
+        "soc_chip_j": 0.26385,
+        "soc_incremental_j": 0.09257,
+        "whole_system_j": 0.43954
+      },
+      "gpu_telemetry": {
+        "avg_active_ratio": 0.878,
+        "avg_freq_mhz": 1237.5,
+        "peak_gpu_mem_in_use_gb_si": 3.484
+      }
+    },
+    {
+      "model": "Transolver-Surface",
+      "precision": "float16",
+      "timed_runs": 450,
+      "wall_s": 4.742,
+      "warm_p50_ms": 9.308,
+      "warm_mean_ms": 9.713,
+      "throughput_pred_per_s": 102.96,
+      "macmon_total_samples": 15,
+      "macmon_steady_samples": 13,
+      "power_watts": {
+        "gpu_only_w": 29.355,
+        "cpu_only_w": 17.517,
+        "ane_only_w": 0.0,
+        "ram_w": 3.516,
+        "soc_chip_w": 56.995,
+        "soc_incremental_over_idle_w": 33.074,
+        "whole_system_w": 79.658
+      },
+      "energy_joules_per_prediction": {
+        "gpu_only_j": 0.28513,
+        "soc_chip_j": 0.55359,
+        "soc_incremental_j": 0.32124,
+        "whole_system_j": 0.77371
+      },
+      "gpu_telemetry": {
+        "avg_active_ratio": 0.965,
+        "avg_freq_mhz": 1377.3,
+        "peak_gpu_mem_in_use_gb_si": 2.938
+      }
+    },
+    {
+      "model": "GeoTransolver-Surface",
+      "precision": "float32",
+      "timed_runs": 260,
+      "wall_s": 6.577,
+      "warm_p50_ms": 15.134,
+      "warm_mean_ms": 15.211,
+      "throughput_pred_per_s": 65.74,
+      "macmon_total_samples": 15,
+      "macmon_steady_samples": 13,
+      "power_watts": {
+        "gpu_only_w": 20.43,
+        "cpu_only_w": 9.293,
+        "ane_only_w": 0.0,
+        "ram_w": 2.649,
+        "soc_chip_w": 42.015,
+        "soc_incremental_over_idle_w": 18.094,
+        "whole_system_w": 63.287
+      },
+      "energy_joules_per_prediction": {
+        "gpu_only_j": 0.31077,
+        "soc_chip_j": 0.6391,
+        "soc_incremental_j": 0.27523,
+        "whole_system_j": 0.96266
+      },
+      "gpu_telemetry": {
+        "avg_active_ratio": 0.784,
+        "avg_freq_mhz": 1360.9,
+        "peak_gpu_mem_in_use_gb_si": 3.18
+      }
+    },
+    {
+      "model": "FIGConvNet-DrivAerML-Surface",
+      "precision": "float32",
+      "timed_runs": 65,
+      "wall_s": 6.453,
+      "warm_p50_ms": 66.873,
+      "warm_mean_ms": 66.922,
+      "throughput_pred_per_s": 14.94,
+      "macmon_total_samples": 15,
+      "macmon_steady_samples": 12,
+      "power_watts": {
+        "gpu_only_w": 19.368,
+        "cpu_only_w": 12.963,
+        "ane_only_w": 0.0,
+        "ram_w": 8.206,
+        "soc_chip_w": 54.116,
+        "soc_incremental_over_idle_w": 30.195,
+        "whole_system_w": 72.776
+      },
+      "energy_joules_per_prediction": {
+        "gpu_only_j": 1.29613,
+        "soc_chip_j": 3.62155,
+        "soc_incremental_j": 2.02068,
+        "whole_system_j": 4.87027
+      },
+      "gpu_telemetry": {
+        "avg_active_ratio": 0.86,
+        "avg_freq_mhz": 1370.8,
+        "peak_gpu_mem_in_use_gb_si": 3.559
+      }
+    },
+    {
+      "model": "DoMINO-Surface",
+      "precision": "float32",
+      "timed_runs": 28,
+      "wall_s": 27.825,
+      "warm_p50_ms": 202.312,
+      "warm_mean_ms": 201.829,
+      "throughput_pred_per_s": 4.95,
+      "macmon_total_samples": 15,
+      "macmon_steady_samples": 9,
+      "power_watts": {
+        "gpu_only_w": 8.835,
+        "cpu_only_w": 10.261,
+        "ane_only_w": 0.0,
+        "ram_w": 2.976,
+        "soc_chip_w": 29.589,
+        "soc_incremental_over_idle_w": 5.667,
+        "whole_system_w": 62.111
+      },
+      "energy_joules_per_prediction": {
+        "gpu_only_j": 1.78308,
+        "soc_chip_j": 5.97191,
+        "soc_incremental_j": 1.14385,
+        "whole_system_j": 12.53582
+      },
+      "gpu_telemetry": {
+        "avg_active_ratio": 0.463,
+        "avg_freq_mhz": 1039.2,
+        "peak_gpu_mem_in_use_gb_si": 3.675
+      }
+    },
+    {
+      "model": "FourCastNet-v1",
+      "precision": "float32",
+      "timed_runs": 18,
+      "wall_s": 12.112,
+      "warm_p50_ms": 302.701,
+      "warm_mean_ms": 303.116,
+      "throughput_pred_per_s": 3.3,
+      "macmon_total_samples": 15,
+      "macmon_steady_samples": 11,
+      "power_watts": {
+        "gpu_only_w": 27.591,
+        "cpu_only_w": 9.697,
+        "ane_only_w": 0.0,
+        "ram_w": 9.019,
+        "soc_chip_w": 55.795,
+        "soc_incremental_over_idle_w": 31.873,
+        "whole_system_w": 77.583
+      },
+      "energy_joules_per_prediction": {
+        "gpu_only_j": 8.36324,
+        "soc_chip_j": 16.91231,
+        "soc_incremental_j": 9.66129,
+        "whole_system_j": 23.51665
+      },
+      "gpu_telemetry": {
+        "avg_active_ratio": 0.739,
+        "avg_freq_mhz": 1280.0,
+        "peak_gpu_mem_in_use_gb_si": 7.639
+      }
+    },
+    {
+      "model": "StormCast-v1-UNet",
+      "precision": "float32",
+      "timed_runs": 8,
+      "wall_s": 11.501,
+      "warm_p50_ms": 639.659,
+      "warm_mean_ms": 647.296,
+      "throughput_pred_per_s": 1.54,
+      "macmon_total_samples": 15,
+      "macmon_steady_samples": 10,
+      "power_watts": {
+        "gpu_only_w": 34.222,
+        "cpu_only_w": 8.884,
+        "ane_only_w": 0.0,
+        "ram_w": 6.615,
+        "soc_chip_w": 59.002,
+        "soc_incremental_over_idle_w": 35.081,
+        "whole_system_w": 78.178
+      },
+      "energy_joules_per_prediction": {
+        "gpu_only_j": 22.1516,
+        "soc_chip_j": 38.192,
+        "soc_incremental_j": 22.70765,
+        "whole_system_j": 50.60429
+      },
+      "gpu_telemetry": {
+        "avg_active_ratio": 0.822,
+        "avg_freq_mhz": 1342.0,
+        "peak_gpu_mem_in_use_gb_si": 7.961
+      }
+    }
+  ]
+}

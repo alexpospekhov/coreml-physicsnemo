@@ -1,0 +1,38 @@
+{
+  "edges": {
+    "points": 4,
+    "cells": 2,
+    "expectedSHA256": "67eab03555f2afb2bf0f4098666139be0c18292065d424fed25cf9c6bc4ed486"
+  },
+  "golden": {
+    "points": 4,
+    "cells": 2,
+    "expectedSHA256": "491e2c3fbe1264d6229cfe78c309c1d7723ff5bea04429adde8dbcc03f1e805b"
+  },
+  "run_1": {
+    "points": 65,
+    "cells": 52,
+    "expectedSHA256": "f2c64b53fdc6c2e33094980a9fe1c77fe6488740b46d465e09fd35462a763968",
+    "patchSHA256": "853d9c7e104cad0ce187af8e76002986791e4991ed3cd1beb7546850ade77eb3",
+    "sourceSHA256": "01d388402dad7a783db9c666ddb18e6db745aac16a3193c275e0726dd108bb40",
+    "split": "full_train"
+  },
+  "run_197": {
+    "points": 31,
+    "cells": 32,
+    "expectedSHA256": "e0897a38954c9a47100fc98d97a938ba55f87c70f5ceae042cef7822604e354c",
+    "patchSHA256": "da67056409bb2d39cfeab184ad37fd67eac028dd51f0e27f139868399a1f871f",
+    "sourceSHA256": "595e6f0dbb07595deda4c436d84d978d8051e8d897ef43fc870ee0cfeb9d5c1c",
+    "split": "full_test"
+  },
+  "surface": {
+    "points": 5,
+    "cells": 2,
+    "expectedSHA256": "b0536e238623195029127fc9761c7cfae22c0b019e42e366e267339a7e26d80b"
+  },
+  "volume": {
+    "points": 5,
+    "cells": 2,
+    "expectedSHA256": "86a5152a463d33425311292bc3fded7b4f1801f936ddc81afab588b0d60ccd02"
+  }
+}

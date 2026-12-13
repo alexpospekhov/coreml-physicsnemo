@@ -1,0 +1,64 @@
+{
+  "source_revision": "a078229716ce39d9d9273b23d54b073d3adb925e",
+  "checkpoint_sha256": "ee6fcd02b438f99dc7a4caea32e287060b2c3bac1410c15e51621429b0a44e1d",
+  "parameters": 174055092,
+  "torch": "2.10.0",
+  "reference": "FP32 MPS; original model with NATTEN mask and PyTorch SDPA",
+  "inputs": "synthetic fields in Tools/check_corrdiff_sampling.swift",
+  "states": [
+    {
+      "step": 0,
+      "sigma": 1.0,
+      "next_sigma": 0.5,
+      "elements": 2949120,
+      "metrics": {
+        "corrected": {
+          "mae": 0.0006664590949952173,
+          "max_abs": 0.20438599586486816,
+          "relative_l2": 0.006052505690604448
+        },
+        "legacy": {
+          "mae": 0.07807439618465137,
+          "max_abs": 1.2717769145965576,
+          "relative_l2": 0.37873074412345886
+        }
+      }
+    },
+    {
+      "step": 1,
+      "sigma": 0.5,
+      "next_sigma": 0.25,
+      "elements": 2949120,
+      "metrics": {
+        "corrected": {
+          "mae": 0.0018744086901498708,
+          "max_abs": 0.32023873925209045,
+          "relative_l2": 0.014788823202252388
+        },
+        "legacy": {
+          "mae": 0.11863323771729799,
+          "max_abs": 2.208240270614624,
+          "relative_l2": 0.5716068148612976
+        }
+      }
+    },
+    {
+      "step": 2,
+      "sigma": 0.25,
+      "next_sigma": 0.0,
+      "elements": 2949120,
+      "metrics": {
+        "corrected": {
+          "mae": 0.006532157852765192,
+          "max_abs": 0.4673119783401489,
+          "relative_l2": 0.03906573727726936
+        },
+        "legacy": {
+          "mae": 0.16242230422084905,
+          "max_abs": 4.1269965171813965,
+          "relative_l2": 0.7573779225349426
+        }
+      }
+    }
+  ]
+}

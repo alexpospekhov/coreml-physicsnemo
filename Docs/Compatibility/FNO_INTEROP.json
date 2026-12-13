@@ -1,0 +1,79 @@
+{
+  "clientSHA256": "d34a1ef3609528d0333bf3d3d9e1ca791fd2d19e2c735c5b3fed8152610f0708",
+  "results": [
+    {
+      "dimension": 1,
+      "alternateGrid": [
+        8
+      ],
+      "alternatePredictionMaxError": 5.960464477539063e-08,
+      "alternateInputGradientMaxError": 5.587935447692871e-09,
+      "alternateWeightGradientMaxError": 8.940696716308594e-08,
+      "sourceSHA256": "0fec45c0957a2016727e1dfe2bdc1aec792a0eb132a3536b7c524f05028dc7b9",
+      "allBinaryWeightsExact": true,
+      "seedRepeatExact": true,
+      "seedChangesWeights": true,
+      "loadedPredictionMaxError": 2.682209014892578e-07,
+      "nativeInitPredictionMaxError": 5.960464477539063e-08,
+      "nativeInitInputGradientMaxError": 1.0710209608078003e-08,
+      "nativeInitWeightGradientMaxError": 5.21540641784668e-08
+    },
+    {
+      "dimension": 2,
+      "alternateGrid": [
+        3,
+        8
+      ],
+      "alternatePredictionMaxError": 2.9802322387695312e-08,
+      "alternateInputGradientMaxError": 3.6197889130562544e-09,
+      "alternateWeightGradientMaxError": 5.960464477539063e-08,
+      "sourceSHA256": "33c36ad760083c322cb213fa226c30db81db3a3ea50135c07d06416746b12120",
+      "allBinaryWeightsExact": true,
+      "seedRepeatExact": true,
+      "seedChangesWeights": true,
+      "loadedPredictionMaxError": 1.043081283569336e-07,
+      "nativeInitPredictionMaxError": 5.960464477539063e-08,
+      "nativeInitInputGradientMaxError": 1.862645149230957e-09,
+      "nativeInitWeightGradientMaxError": 1.1920928955078125e-07
+    },
+    {
+      "dimension": 3,
+      "alternateGrid": [
+        3,
+        4,
+        8
+      ],
+      "alternatePredictionMaxError": 5.960464477539063e-08,
+      "alternateInputGradientMaxError": 1.3969838619232178e-09,
+      "alternateWeightGradientMaxError": 4.470348358154297e-08,
+      "sourceSHA256": "8072af5d54c41be3b19326e7e3d7d9e2f21bd27de6f1bdf9993161b1c19d7814",
+      "allBinaryWeightsExact": true,
+      "seedRepeatExact": true,
+      "seedChangesWeights": true,
+      "loadedPredictionMaxError": 1.4901161193847656e-07,
+      "nativeInitPredictionMaxError": 1.4901161193847656e-07,
+      "nativeInitInputGradientMaxError": 2.066371962428093e-09,
+      "nativeInitWeightGradientMaxError": 8.940696716308594e-08
+    },
+    {
+      "dimension": 4,
+      "alternateGrid": [
+        3,
+        4,
+        3,
+        8
+      ],
+      "alternatePredictionMaxError": 8.940696716308594e-08,
+      "alternateInputGradientMaxError": 2.7939677238464355e-09,
+      "alternateWeightGradientMaxError": 1.1920928955078125e-07,
+      "sourceSHA256": "9937c4250cef05612e8ae671eeadecdce90fce8a6275cce63fb711053204bddc",
+      "allBinaryWeightsExact": true,
+      "seedRepeatExact": true,
+      "seedChangesWeights": true,
+      "loadedPredictionMaxError": 1.5320256352424622e-07,
+      "nativeInitPredictionMaxError": 1.2665987014770508e-07,
+      "nativeInitInputGradientMaxError": 1.3969838619232178e-09,
+      "nativeInitWeightGradientMaxError": 1.2293457984924316e-07
+    }
+  ]
+}

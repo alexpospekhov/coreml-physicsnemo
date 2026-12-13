@@ -1,0 +1,434 @@
+{
+  "clientSHA256": "d34a1ef3609528d0333bf3d3d9e1ca791fd2d19e2c735c5b3fed8152610f0708",
+  "referenceManifestSHA256": "8af6226bdbc155c547e0bd9a287fd1903a5bdcdf1269aa3d4e3d700b57d39f10",
+  "chip": "Apple M3 Max",
+  "os": "27.3",
+  "results": [
+    {
+      "case": "nvidia-1d",
+      "device": "cpu",
+      "passed": true,
+      "maxAbs": {
+        "prediction": 1.7881393432617188e-07,
+        "loss": 0.0,
+        "inputGradient": 4.470348358154297e-08
+      },
+      "parameterGradientMaxAbs": {
+        "decoder_net.final_layer.linear.bias": 5.960464477539063e-08,
+        "decoder_net.final_layer.linear.weight": 1.955777406692505e-08,
+        "decoder_net.layers.0.linear.bias": 2.9802322387695312e-08,
+        "decoder_net.layers.0.linear.weight": 2.9802322387695312e-08,
+        "spec_encoder.conv_layers.0.bias": 4.470348358154297e-08,
+        "spec_encoder.conv_layers.0.weight": 1.4901161193847656e-07,
+        "spec_encoder.lift_network.0.conv.bias": 1.1920928955078125e-07,
+        "spec_encoder.lift_network.0.conv.weight": 8.940696716308594e-08,
+        "spec_encoder.lift_network.2.conv.bias": 5.960464477539063e-08,
+        "spec_encoder.lift_network.2.conv.weight": 8.940696716308594e-08,
+        "spec_encoder.spconv_layers.0.weights1": 4.470348358154297e-08
+      }
+    },
+    {
+      "case": "nvidia-1d",
+      "device": "gpu",
+      "passed": true,
+      "maxAbs": {
+        "prediction": 2.682209014892578e-07,
+        "loss": 1.4901161193847656e-07,
+        "inputGradient": 1.7881393432617188e-07
+      },
+      "parameterGradientMaxAbs": {
+        "decoder_net.final_layer.linear.bias": 0.0,
+        "decoder_net.final_layer.linear.weight": 1.1920928955078125e-07,
+        "decoder_net.layers.0.linear.bias": 1.1920928955078125e-07,
+        "decoder_net.layers.0.linear.weight": 1.7881393432617188e-07,
+        "spec_encoder.conv_layers.0.bias": 1.4901161193847656e-07,
+        "spec_encoder.conv_layers.0.weight": 2.980232238769531e-07,
+        "spec_encoder.lift_network.0.conv.bias": 2.980232238769531e-07,
+        "spec_encoder.lift_network.0.conv.weight": 2.980232238769531e-07,
+        "spec_encoder.lift_network.2.conv.bias": 1.4901161193847656e-07,
+        "spec_encoder.lift_network.2.conv.weight": 2.384185791015625e-07,
+        "spec_encoder.spconv_layers.0.weights1": 1.1920928955078125e-07
+      }
+    },
+    {
+      "case": "nvidia-2d",
+      "device": "cpu",
+      "passed": true,
+      "maxAbs": {
+        "prediction": 1.4901161193847656e-07,
+        "loss": 2.9802322387695312e-08,
+        "inputGradient": 1.0244548320770264e-08
+      },
+      "parameterGradientMaxAbs": {
+        "decoder_net.final_layer.linear.bias": 2.384185791015625e-07,
+        "decoder_net.final_layer.linear.weight": 2.9802322387695312e-08,
+        "decoder_net.layers.0.linear.bias": 2.9802322387695312e-08,
+        "decoder_net.layers.0.linear.weight": 5.960464477539063e-08,
+        "spec_encoder.conv_layers.0.bias": 1.1920928955078125e-07,
+        "spec_encoder.conv_layers.0.weight": 2.0489096641540527e-07,
+        "spec_encoder.lift_network.0.conv.weight": 6.28642737865448e-09,
+        "spec_encoder.lift_network.2.conv.weight": 4.470348358154297e-08,
+        "spec_encoder.spconv_layers.0.weights1": 2.2351741790771484e-08,
+        "spec_encoder.spconv_layers.0.weights2": 2.9802322387695312e-08
+      }
+    },
+    {
+      "case": "nvidia-2d",
+      "device": "gpu",
+      "passed": true,
+      "maxAbs": {
+        "prediction": 1.043081283569336e-07,
+        "loss": 0.0,
+        "inputGradient": 7.450580596923828e-09
+      },
+      "parameterGradientMaxAbs": {
+        "decoder_net.final_layer.linear.bias": 0.0,
+        "decoder_net.final_layer.linear.weight": 4.470348358154297e-08,
+        "decoder_net.layers.0.linear.bias": 1.1920928955078125e-07,
+        "decoder_net.layers.0.linear.weight": 1.1920928955078125e-07,
+        "spec_encoder.conv_layers.0.bias": 1.1920928955078125e-07,
+        "spec_encoder.conv_layers.0.weight": 2.39349901676178e-07,
+        "spec_encoder.lift_network.0.conv.weight": 1.3504177331924438e-08,
+        "spec_encoder.lift_network.2.conv.weight": 2.9802322387695312e-08,
+        "spec_encoder.spconv_layers.0.weights1": 3.725290298461914e-08,
+        "spec_encoder.spconv_layers.0.weights2": 5.960464477539063e-08
+      }
+    },
+    {
+      "case": "nvidia-3d",
+      "device": "cpu",
+      "passed": true,
+      "maxAbs": {
+        "prediction": 8.940696716308594e-08,
+        "loss": 2.9802322387695312e-08,
+        "inputGradient": 3.725290298461914e-09
+      },
+      "parameterGradientMaxAbs": {
+        "decoder_net.final_layer.linear.bias": 1.1920928955078125e-07,
+        "decoder_net.final_layer.linear.weight": 8.940696716308594e-08,
+        "decoder_net.layers.0.linear.bias": 5.960464477539063e-08,
+        "decoder_net.layers.0.linear.weight": 1.4901161193847656e-08,
+        "spec_encoder.conv_layers.0.bias": 3.8743019104003906e-07,
+        "spec_encoder.conv_layers.0.weight": 4.842877388000488e-08,
+        "spec_encoder.lift_network.0.conv.bias": 2.0489096641540527e-08,
+        "spec_encoder.lift_network.0.conv.weight": 8.195638656616211e-08,
+        "spec_encoder.lift_network.2.conv.bias": 1.4901161193847656e-08,
+        "spec_encoder.lift_network.2.conv.weight": 2.5960616767406464e-08,
+        "spec_encoder.spconv_layers.0.weights1": 1.4901161193847656e-08,
+        "spec_encoder.spconv_layers.0.weights2": 4.6566128730773926e-09,
+        "spec_encoder.spconv_layers.0.weights3": 4.889443516731262e-09,
+        "spec_encoder.spconv_layers.0.weights4": 5.122274160385132e-09
+      }
+    },
+    {
+      "case": "nvidia-3d",
+      "device": "gpu",
+      "passed": true,
+      "maxAbs": {
+        "prediction": 1.4901161193847656e-07,
+        "loss": 1.4901161193847656e-08,
+        "inputGradient": 1.0710209608078003e-08
+      },
+      "parameterGradientMaxAbs": {
+        "decoder_net.final_layer.linear.bias": 5.960464477539063e-08,
+        "decoder_net.final_layer.linear.weight": 7.82310962677002e-08,
+        "decoder_net.layers.0.linear.bias": 5.960464477539063e-08,
+        "decoder_net.layers.0.linear.weight": 2.60770320892334e-08,
+        "spec_encoder.conv_layers.0.bias": 7.450580596923828e-08,
+        "spec_encoder.conv_layers.0.weight": 5.774199962615967e-08,
+        "spec_encoder.lift_network.0.conv.bias": 2.514570951461792e-08,
+        "spec_encoder.lift_network.0.conv.weight": 5.21540641784668e-08,
+        "spec_encoder.lift_network.2.conv.bias": 5.960464477539063e-08,
+        "spec_encoder.lift_network.2.conv.weight": 2.2351741790771484e-08,
+        "spec_encoder.spconv_layers.0.weights1": 4.470348358154297e-08,
+        "spec_encoder.spconv_layers.0.weights2": 6.51925802230835e-09,
+        "spec_encoder.spconv_layers.0.weights3": 9.313225746154785e-09,
+        "spec_encoder.spconv_layers.0.weights4": 1.4901161193847656e-08
+      }
+    },
+    {
+      "case": "nvidia-4d",
+      "device": "cpu",
+      "passed": true,
+      "maxAbs": {
+        "prediction": 1.4901161193847656e-07,
+        "loss": 9.313225746154785e-09,
+        "inputGradient": 1.280568540096283e-09
+      },
+      "parameterGradientMaxAbs": {
+        "decoder_net.final_layer.linear.bias": 3.2782554626464844e-07,
+        "decoder_net.final_layer.linear.weight": 3.259629011154175e-08,
+        "decoder_net.layers.0.linear.bias": 2.086162567138672e-07,
+        "decoder_net.layers.0.linear.weight": 6.05359673500061e-08,
+        "spec_encoder.conv_layers.0.conv.bias": 1.7136335372924805e-07,
+        "spec_encoder.conv_layers.0.conv.weight": 5.21540641784668e-08,
+        "spec_encoder.lift_network.0.conv.conv.bias": 5.21540641784668e-08,
+        "spec_encoder.lift_network.0.conv.conv.weight": 4.0978193283081055e-08,
+        "spec_encoder.lift_network.2.conv.conv.bias": 7.450580596923828e-08,
+        "spec_encoder.lift_network.2.conv.conv.weight": 1.955777406692505e-08,
+        "spec_encoder.spconv_layers.0.weights1": 4.470348358154297e-08,
+        "spec_encoder.spconv_layers.0.weights2": 7.450580596923828e-09,
+        "spec_encoder.spconv_layers.0.weights3": 1.1175870895385742e-08,
+        "spec_encoder.spconv_layers.0.weights4": 1.4901161193847656e-08,
+        "spec_encoder.spconv_layers.0.weights5": 5.820766091346741e-09,
+        "spec_encoder.spconv_layers.0.weights6": 1.1641532182693481e-08,
+        "spec_encoder.spconv_layers.0.weights7": 9.313225746154785e-09,
+        "spec_encoder.spconv_layers.0.weights8": 1.1175870895385742e-08
+      }
+    },
+    {
+      "case": "nvidia-4d",
+      "device": "gpu",
+      "passed": true,
+      "maxAbs": {
+        "prediction": 1.5320256352424622e-07,
+        "loss": 1.6763806343078613e-08,
+        "inputGradient": 3.4924596548080444e-09
+      },
+      "parameterGradientMaxAbs": {
+        "decoder_net.final_layer.linear.bias": 5.960464477539063e-08,
+        "decoder_net.final_layer.linear.weight": 2.421438694000244e-08,
+        "decoder_net.layers.0.linear.bias": 1.7136335372924805e-07,
+        "decoder_net.layers.0.linear.weight": 1.0803341865539551e-07,
+        "spec_encoder.conv_layers.0.conv.bias": 1.4901161193847656e-07,
+        "spec_encoder.conv_layers.0.conv.weight": 1.7136335372924805e-07,
+        "spec_encoder.lift_network.0.conv.conv.bias": 3.725290298461914e-08,
+        "spec_encoder.lift_network.0.conv.conv.weight": 5.960464477539063e-08,
+        "spec_encoder.lift_network.2.conv.conv.bias": 3.725290298461914e-08,
+        "spec_encoder.lift_network.2.conv.conv.weight": 4.470348358154297e-08,
+        "spec_encoder.spconv_layers.0.weights1": 6.146728992462158e-08,
+        "spec_encoder.spconv_layers.0.weights2": 1.5366822481155396e-08,
+        "spec_encoder.spconv_layers.0.weights3": 1.7578713595867157e-08,
+        "spec_encoder.spconv_layers.0.weights4": 4.0978193283081055e-08,
+        "spec_encoder.spconv_layers.0.weights5": 1.30385160446167e-08,
+        "spec_encoder.spconv_layers.0.weights6": 1.30385160446167e-08,
+        "spec_encoder.spconv_layers.0.weights7": 8.381903171539307e-09,
+        "spec_encoder.spconv_layers.0.weights8": 1.3969838619232178e-08
+      }
+    },
+    {
+      "case": "padded-constant",
+      "device": "cpu",
+      "passed": true,
+      "maxAbs": {
+        "prediction": 1.1920928955078125e-07,
+        "loss": 0.0,
+        "inputGradient": 1.30385160446167e-08
+      },
+      "parameterGradientMaxAbs": {
+        "decoder_net.final_layer.linear.bias": 5.960464477539063e-08,
+        "decoder_net.final_layer.linear.weight": 7.450580596923828e-08,
+        "decoder_net.layers.0.linear.bias": 2.384185791015625e-07,
+        "decoder_net.layers.0.linear.weight": 5.960464477539063e-08,
+        "decoder_net.layers.1.linear.bias": 2.384185791015625e-07,
+        "decoder_net.layers.1.linear.weight": 1.1920928955078125e-07,
+        "spec_encoder.conv_layers.0.bias": 5.960464477539063e-08,
+        "spec_encoder.conv_layers.0.weight": 3.725290298461914e-08,
+        "spec_encoder.conv_layers.1.bias": 1.1920928955078125e-07,
+        "spec_encoder.conv_layers.1.weight": 5.960464477539063e-08,
+        "spec_encoder.lift_network.0.conv.weight": 2.1886080503463745e-08,
+        "spec_encoder.lift_network.2.conv.weight": 1.1175870895385742e-08,
+        "spec_encoder.spconv_layers.0.weights1": 7.450580596923828e-09,
+        "spec_encoder.spconv_layers.0.weights2": 3.725290298461914e-09,
+        "spec_encoder.spconv_layers.1.weights1": 2.9802322387695312e-08,
+        "spec_encoder.spconv_layers.1.weights2": 1.0710209608078003e-08
+      }
+    },
+    {
+      "case": "padded-constant",
+      "device": "gpu",
+      "passed": true,
+      "maxAbs": {
+        "prediction": 1.1920928955078125e-07,
+        "loss": 5.960464477539063e-08,
+        "inputGradient": 1.30385160446167e-08
+      },
+      "parameterGradientMaxAbs": {
+        "decoder_net.final_layer.linear.bias": 1.1920928955078125e-07,
+        "decoder_net.final_layer.linear.weight": 5.960464477539063e-08,
+        "decoder_net.layers.0.linear.bias": 2.384185791015625e-07,
+        "decoder_net.layers.0.linear.weight": 5.960464477539063e-08,
+        "decoder_net.layers.1.linear.bias": 4.76837158203125e-07,
+        "decoder_net.layers.1.linear.weight": 8.940696716308594e-08,
+        "spec_encoder.conv_layers.0.bias": 5.960464477539063e-08,
+        "spec_encoder.conv_layers.0.weight": 1.6763806343078613e-08,
+        "spec_encoder.conv_layers.1.bias": 1.1920928955078125e-07,
+        "spec_encoder.conv_layers.1.weight": 8.940696716308594e-08,
+        "spec_encoder.lift_network.0.conv.weight": 1.3969838619232178e-08,
+        "spec_encoder.lift_network.2.conv.weight": 7.450580596923828e-09,
+        "spec_encoder.spconv_layers.0.weights1": 7.450580596923828e-09,
+        "spec_encoder.spconv_layers.0.weights2": 5.122274160385132e-09,
+        "spec_encoder.spconv_layers.1.weights1": 2.9802322387695312e-08,
+        "spec_encoder.spconv_layers.1.weights2": 9.778887033462524e-09
+      }
+    },
+    {
+      "case": "padded-reflect",
+      "device": "cpu",
+      "passed": true,
+      "maxAbs": {
+        "prediction": 1.7881393432617188e-07,
+        "loss": 1.1920928955078125e-07,
+        "inputGradient": 7.450580596923828e-09
+      },
+      "parameterGradientMaxAbs": {
+        "decoder_net.final_layer.linear.bias": 5.960464477539063e-08,
+        "decoder_net.final_layer.linear.weight": 5.960464477539063e-08,
+        "decoder_net.layers.0.linear.bias": 5.960464477539063e-08,
+        "decoder_net.layers.0.linear.weight": 1.1920928955078125e-07,
+        "decoder_net.layers.1.linear.bias": 1.1920928955078125e-07,
+        "decoder_net.layers.1.linear.weight": 1.1920928955078125e-07,
+        "spec_encoder.conv_layers.0.bias": 5.960464477539063e-08,
+        "spec_encoder.conv_layers.0.weight": 3.725290298461914e-08,
+        "spec_encoder.conv_layers.1.bias": 2.980232238769531e-07,
+        "spec_encoder.conv_layers.1.weight": 8.940696716308594e-08,
+        "spec_encoder.lift_network.0.conv.weight": 1.4901161193847656e-08,
+        "spec_encoder.lift_network.2.conv.weight": 1.1175870895385742e-08,
+        "spec_encoder.spconv_layers.0.weights1": 1.4901161193847656e-08,
+        "spec_encoder.spconv_layers.0.weights2": 6.51925802230835e-09,
+        "spec_encoder.spconv_layers.1.weights1": 4.470348358154297e-08,
+        "spec_encoder.spconv_layers.1.weights2": 8.847564458847046e-09
+      }
+    },
+    {
+      "case": "padded-reflect",
+      "device": "gpu",
+      "passed": true,
+      "maxAbs": {
+        "prediction": 1.7881393432617188e-07,
+        "loss": 2.9802322387695312e-08,
+        "inputGradient": 6.05359673500061e-09
+      },
+      "parameterGradientMaxAbs": {
+        "decoder_net.final_layer.linear.bias": 1.1920928955078125e-07,
+        "decoder_net.final_layer.linear.weight": 5.960464477539063e-08,
+        "decoder_net.layers.0.linear.bias": 2.384185791015625e-07,
+        "decoder_net.layers.0.linear.weight": 1.1920928955078125e-07,
+        "decoder_net.layers.1.linear.bias": 2.384185791015625e-07,
+        "decoder_net.layers.1.linear.weight": 5.960464477539063e-08,
+        "spec_encoder.conv_layers.0.bias": 5.960464477539063e-08,
+        "spec_encoder.conv_layers.0.weight": 4.470348358154297e-08,
+        "spec_encoder.conv_layers.1.bias": 1.1920928955078125e-07,
+        "spec_encoder.conv_layers.1.weight": 5.960464477539063e-08,
+        "spec_encoder.lift_network.0.conv.weight": 1.4901161193847656e-08,
+        "spec_encoder.lift_network.2.conv.weight": 1.30385160446167e-08,
+        "spec_encoder.spconv_layers.0.weights1": 1.4901161193847656e-08,
+        "spec_encoder.spconv_layers.0.weights2": 7.450580596923828e-09,
+        "spec_encoder.spconv_layers.1.weights1": 2.9802322387695312e-08,
+        "spec_encoder.spconv_layers.1.weights2": 9.313225746154785e-09
+      }
+    },
+    {
+      "case": "padded-replicate",
+      "device": "cpu",
+      "passed": true,
+      "maxAbs": {
+        "prediction": 1.7881393432617188e-07,
+        "loss": 2.9802322387695312e-08,
+        "inputGradient": 8.381903171539307e-09
+      },
+      "parameterGradientMaxAbs": {
+        "decoder_net.final_layer.linear.bias": 5.960464477539063e-08,
+        "decoder_net.final_layer.linear.weight": 5.960464477539063e-08,
+        "decoder_net.layers.0.linear.bias": 2.384185791015625e-07,
+        "decoder_net.layers.0.linear.weight": 1.1920928955078125e-07,
+        "decoder_net.layers.1.linear.bias": 1.1920928955078125e-07,
+        "decoder_net.layers.1.linear.weight": 1.1920928955078125e-07,
+        "spec_encoder.conv_layers.0.bias": 5.960464477539063e-08,
+        "spec_encoder.conv_layers.0.weight": 1.4901161193847656e-08,
+        "spec_encoder.conv_layers.1.bias": 1.6391277313232422e-07,
+        "spec_encoder.conv_layers.1.weight": 4.0978193283081055e-08,
+        "spec_encoder.lift_network.0.conv.weight": 1.4901161193847656e-08,
+        "spec_encoder.lift_network.2.conv.weight": 1.4901161193847656e-08,
+        "spec_encoder.spconv_layers.0.weights1": 2.2351741790771484e-08,
+        "spec_encoder.spconv_layers.0.weights2": 9.778887033462524e-09,
+        "spec_encoder.spconv_layers.1.weights1": 4.470348358154297e-08,
+        "spec_encoder.spconv_layers.1.weights2": 1.1175870895385742e-08
+      }
+    },
+    {
+      "case": "padded-replicate",
+      "device": "gpu",
+      "passed": true,
+      "maxAbs": {
+        "prediction": 1.1920928955078125e-07,
+        "loss": 8.940696716308594e-08,
+        "inputGradient": 7.450580596923828e-09
+      },
+      "parameterGradientMaxAbs": {
+        "decoder_net.final_layer.linear.bias": 1.1920928955078125e-07,
+        "decoder_net.final_layer.linear.weight": 7.450580596923828e-08,
+        "decoder_net.layers.0.linear.bias": 2.384185791015625e-07,
+        "decoder_net.layers.0.linear.weight": 1.1920928955078125e-07,
+        "decoder_net.layers.1.linear.bias": 3.5762786865234375e-07,
+        "decoder_net.layers.1.linear.weight": 1.7881393432617188e-07,
+        "spec_encoder.conv_layers.0.bias": 2.9802322387695312e-08,
+        "spec_encoder.conv_layers.0.weight": 2.60770320892334e-08,
+        "spec_encoder.conv_layers.1.bias": 1.7881393432617188e-07,
+        "spec_encoder.conv_layers.1.weight": 5.960464477539063e-08,
+        "spec_encoder.lift_network.0.conv.weight": 1.4901161193847656e-08,
+        "spec_encoder.lift_network.2.conv.weight": 1.6763806343078613e-08,
+        "spec_encoder.spconv_layers.0.weights1": 1.5832483768463135e-08,
+        "spec_encoder.spconv_layers.0.weights2": 1.1175870895385742e-08,
+        "spec_encoder.spconv_layers.1.weights1": 5.960464477539063e-08,
+        "spec_encoder.spconv_layers.1.weights2": 1.4901161193847656e-08
+      }
+    },
+    {
+      "case": "padded-circular",
+      "device": "cpu",
+      "passed": true,
+      "maxAbs": {
+        "prediction": 1.7881393432617188e-07,
+        "loss": 5.960464477539063e-08,
+        "inputGradient": 5.587935447692871e-09
+      },
+      "parameterGradientMaxAbs": {
+        "decoder_net.final_layer.linear.bias": 5.960464477539063e-08,
+        "decoder_net.final_layer.linear.weight": 5.960464477539063e-08,
+        "decoder_net.layers.0.linear.bias": 1.1920928955078125e-07,
+        "decoder_net.layers.0.linear.weight": 8.940696716308594e-08,
+        "decoder_net.layers.1.linear.bias": 1.1920928955078125e-07,
+        "decoder_net.layers.1.linear.weight": 5.960464477539063e-08,
+        "spec_encoder.conv_layers.0.bias": 2.9802322387695312e-08,
+        "spec_encoder.conv_layers.0.weight": 3.725290298461914e-08,
+        "spec_encoder.conv_layers.1.bias": 1.1920928955078125e-07,
+        "spec_encoder.conv_layers.1.weight": 8.940696716308594e-08,
+        "spec_encoder.lift_network.0.conv.weight": 3.329478204250336e-08,
+        "spec_encoder.lift_network.2.conv.weight": 1.4901161193847656e-08,
+        "spec_encoder.spconv_layers.0.weights1": 7.450580596923828e-09,
+        "spec_encoder.spconv_layers.0.weights2": 5.587935447692871e-09,
+        "spec_encoder.spconv_layers.1.weights1": 1.862645149230957e-08,
+        "spec_encoder.spconv_layers.1.weights2": 9.313225746154785e-09
+      }
+    },
+    {
+      "case": "padded-circular",
+      "device": "gpu",
+      "passed": true,
+      "maxAbs": {
+        "prediction": 1.1920928955078125e-07,
+        "loss": 0.0,
+        "inputGradient": 5.587935447692871e-09
+      },
+      "parameterGradientMaxAbs": {
+        "decoder_net.final_layer.linear.bias": 1.1920928955078125e-07,
+        "decoder_net.final_layer.linear.weight": 1.043081283569336e-07,
+        "decoder_net.layers.0.linear.bias": 2.384185791015625e-07,
+        "decoder_net.layers.0.linear.weight": 1.1920928955078125e-07,
+        "decoder_net.layers.1.linear.bias": 2.384185791015625e-07,
+        "decoder_net.layers.1.linear.weight": 5.960464477539063e-08,
+        "spec_encoder.conv_layers.0.bias": 1.1920928955078125e-07,
+        "spec_encoder.conv_layers.0.weight": 4.470348358154297e-08,
+        "spec_encoder.conv_layers.1.bias": 1.0058283805847168e-07,
+        "spec_encoder.conv_layers.1.weight": 8.940696716308594e-08,
+        "spec_encoder.lift_network.0.conv.weight": 3.3993273973464966e-08,
+        "spec_encoder.lift_network.2.conv.weight": 1.4901161193847656e-08,
+        "spec_encoder.spconv_layers.0.weights1": 1.1175870895385742e-08,
+        "spec_encoder.spconv_layers.0.weights2": 5.587935447692871e-09,
+        "spec_encoder.spconv_layers.1.weights1": 2.1420419216156006e-08,
+        "spec_encoder.spconv_layers.1.weights2": 1.3737007975578308e-08
+      }
+    }
+  ]
+}

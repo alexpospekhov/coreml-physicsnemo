@@ -1,0 +1,146 @@
+{
+  "cases": {
+    "golden": {
+      "atol": 2e-06,
+      "rtol": 4e-06,
+      "points": 4,
+      "cells": 2,
+      "maximumErrors": {
+        "/points": 0.0,
+        "/pointData/p_scalar/values": 0.0,
+        "/pointData/p_vector/values": 0.0,
+        "/cellData/c_scalar/values": 0.0,
+        "/cellData/c_vector/values": 0.0,
+        "/globalData/g_scalar/values": 0.0,
+        "/globalData/g_vector/values": 0.0,
+        "/centroids": 9.934107481068821e-09,
+        "/measures": 0.0,
+        "/cellMeans/p_scalar/values": 0.0,
+        "/cellMeans/p_vector/values": 0.0,
+        "/pointMeans/c_scalar/values": 0.0,
+        "/pointMeans/c_vector/values": 0.0,
+        "/pointIntegrals/p_scalar/values": 0.0,
+        "/pointIntegrals/p_vector/values": 0.0,
+        "/cellIntegrals/c_scalar/values": 0.0,
+        "/cellIntegrals/c_vector/values": 0.0,
+        "/barycentricGradients": 3.973642970223068e-08
+      }
+    },
+    "edges": {
+      "atol": 2e-09,
+      "rtol": 2e-08,
+      "points": 4,
+      "cells": 2,
+      "maximumErrors": {
+        "/points": 0.0,
+        "/pointData/affine/values": 0.0,
+        "/cellData/stress/values": 0.0,
+        "/globalData/time/values": 0.0,
+        "/centroids": 0.0,
+        "/measures": 0.0,
+        "/cellMeans/affine/values": 0.0,
+        "/pointMeans/stress/values": 0.0,
+        "/pointIntegrals/affine/values": 0.0,
+        "/cellIntegrals/stress/values": 0.0,
+        "/normals": 0.0,
+        "/pointNormals": 0.0
+      }
+    },
+    "surface": {
+      "atol": 2e-09,
+      "rtol": 2e-08,
+      "points": 5,
+      "cells": 2,
+      "maximumErrors": {
+        "/points": 0.0,
+        "/pointData/affine/values": 0.0,
+        "/cellData/stress/values": 0.0,
+        "/globalData/time/values": 0.0,
+        "/centroids": 0.0,
+        "/measures": 0.0,
+        "/cellMeans/affine/values": 0.0,
+        "/pointMeans/stress/values": 0.0,
+        "/pointIntegrals/affine/values": 0.0,
+        "/cellIntegrals/stress/values": 0.0,
+        "/normals": 0.0,
+        "/pointNormals": 0.0,
+        "/barycentricGradients": 0.0
+      }
+    },
+    "volume": {
+      "atol": 2e-09,
+      "rtol": 2e-08,
+      "points": 5,
+      "cells": 2,
+      "maximumErrors": {
+        "/points": 0.0,
+        "/pointData/affine/values": 0.0,
+        "/cellData/stress/values": 0.0,
+        "/globalData/time/values": 0.0,
+        "/centroids": 0.0,
+        "/measures": 0.0,
+        "/cellMeans/affine/values": 0.0,
+        "/pointMeans/stress/values": 0.0,
+        "/pointIntegrals/affine/values": 0.0,
+        "/cellIntegrals/stress/values": 0.0,
+        "/barycentricGradients": 0.0
+      }
+    },
+    "run_1": {
+      "atol": 2e-09,
+      "rtol": 2e-08,
+      "points": 65,
+      "cells": 52,
+      "maximumErrors": {
+        "/points": 0.0,
+        "/pointData/affine/values": 0.0,
+        "/cellData/stress/values": 0.0,
+        "/cellData/pressure_Pa/values": 0.0,
+        "/cellData/wallShear_Pa/values": 0.0,
+        "/globalData/time/values": 0.0,
+        "/centroids": 0.0,
+        "/measures": 8.470329472543003e-22,
+        "/cellMeans/affine/values": 0.0,
+        "/pointMeans/stress/values": 0.0,
+        "/pointMeans/pressure_Pa/values": 0.0,
+        "/pointMeans/wallShear_Pa/values": 0.0,
+        "/pointIntegrals/affine/values": 0.0,
+        "/cellIntegrals/stress/values": 0.0,
+        "/cellIntegrals/pressure_Pa/values": 0.0,
+        "/cellIntegrals/wallShear_Pa/values": 5.421010862427522e-20,
+        "/normals": 1.1102230246251565e-16,
+        "/pointNormals": 2.220446049250313e-16,
+        "/barycentricGradients": 1.2732925824820995e-11
+      }
+    },
+    "run_197": {
+      "atol": 2e-09,
+      "rtol": 2e-08,
+      "points": 31,
+      "cells": 32,
+      "maximumErrors": {
+        "/points": 0.0,
+        "/pointData/affine/values": 0.0,
+        "/cellData/stress/values": 0.0,
+        "/cellData/pressure_Pa/values": 0.0,
+        "/cellData/wallShear_Pa/values": 0.0,
+        "/globalData/time/values": 0.0,
+        "/centroids": 0.0,
+        "/measures": 3.308722450212111e-24,
+        "/cellMeans/affine/values": 0.0,
+        "/pointMeans/stress/values": 0.0,
+        "/pointMeans/pressure_Pa/values": 0.0,
+        "/pointMeans/wallShear_Pa/values": 0.0,
+        "/pointIntegrals/affine/values": 0.0,
+        "/cellIntegrals/stress/values": 0.0,
+        "/cellIntegrals/pressure_Pa/values": 0.0,
+        "/cellIntegrals/wallShear_Pa/values": 2.6469779601696886e-23,
+        "/normals": 1.1102230246251565e-16,
+        "/pointNormals": 2.220446049250313e-16,
+        "/barycentricGradients": 5.4569682106375694e-12
+      }
+    }
+  },
+  "truncatedInputRejected": true,
+  "clientSHA256": "8a41adfeeecab6d97ce41f3bb1ad04bc9a0c8be0a963d58729a09b07decbdbb1"
+}

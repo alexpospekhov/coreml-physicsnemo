@@ -1,0 +1,1975 @@
+{
+  "sourceRepo": "nvidia/fourcastnet1",
+  "sourceRevision": "c67a63995f6c8e0e557eb3d791f32f437e9b02d5",
+  "checkpointSHA256": "995cdfdc3b64330caade5518aff09e0ce8f941b4262f3f8eb792b6fea8b6423a",
+  "previewRevision": "5d8b3ad4f2af18e46a4dc46221eeb56ba2516e7b",
+  "previewPackage": "models/climate/FourCastNet-v2-AFNO/NVIDIA_FourCastNet_75M_AFNO.mlpackage",
+  "previewWeightsSHA256": "b07c946579bc483def669bc45cf34750f321612d614bde8339689cc3838a2634",
+  "architecture": {
+    "inp_shape": [
+      720,
+      1440
+    ],
+    "in_channels": 26,
+    "out_channels": 26,
+    "patch_size": [
+      8,
+      8
+    ],
+    "embed_dim": 768,
+    "depth": 12,
+    "mlp_ratio": 4.0,
+    "drop_rate": 0.0,
+    "num_blocks": 8,
+    "sparsity_threshold": 0.01,
+    "hard_thresholding_fraction": 1.0
+  },
+  "statistics": {
+    "global_means.npy": {
+      "sha256": "dd207b78084ad28387c1dc1110ac6db3bc85b25182433ce854ddb8968f219921",
+      "shape": [
+        1,
+        26,
+        1,
+        1
+      ],
+      "dtype": "float64"
+    },
+    "global_stds.npy": {
+      "sha256": "d2adff90952d7980e1951e3b7688451dbb11b63eb04c1b43991e30b2d65e3dcb",
+      "shape": [
+        1,
+        26,
+        1,
+        1
+      ],
+      "dtype": "float64"
+    }
+  },
+  "eligible": 148,
+  "matched": 148,
+  "tensors": [
+    {
+      "name": "pos_embed",
+      "shape": [
+        1,
+        16200,
+        768
+      ],
+      "elements": 12441600,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 2557696
+    },
+    {
+      "name": "patch_embed.proj.weight",
+      "shape": [
+        768,
+        26,
+        8,
+        8
+      ],
+      "elements": 1277952,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 128
+    },
+    {
+      "name": "patch_embed.proj.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 2556096
+    },
+    {
+      "name": "blocks.0.norm1.weight",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 27440960
+    },
+    {
+      "name": "blocks.0.norm1.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 27442560
+    },
+    {
+      "name": "blocks.0.filter.w1",
+      "shape": [
+        2,
+        8,
+        96,
+        96
+      ],
+      "elements": 147456,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        27542464,
+        27689984
+      ]
+    },
+    {
+      "name": "blocks.0.filter.b1",
+      "shape": [
+        2,
+        8,
+        96
+      ],
+      "elements": 1536,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        27837504,
+        27839104
+      ]
+    },
+    {
+      "name": "blocks.0.filter.w2",
+      "shape": [
+        2,
+        8,
+        96,
+        96
+      ],
+      "elements": 147456,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        27840704,
+        27988224
+      ]
+    },
+    {
+      "name": "blocks.0.filter.b2",
+      "shape": [
+        2,
+        8,
+        96
+      ],
+      "elements": 1536,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        28135744,
+        28137344
+      ]
+    },
+    {
+      "name": "blocks.0.norm2.weight",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 28220928
+    },
+    {
+      "name": "blocks.0.norm2.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 28222528
+    },
+    {
+      "name": "blocks.0.mlp.fc1.weight",
+      "shape": [
+        3072,
+        768
+      ],
+      "elements": 2359296,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 28224128
+    },
+    {
+      "name": "blocks.0.mlp.fc1.bias",
+      "shape": [
+        3072
+      ],
+      "elements": 3072,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 32942784
+    },
+    {
+      "name": "blocks.0.mlp.fc2.weight",
+      "shape": [
+        768,
+        3072
+      ],
+      "elements": 2359296,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 32948992
+    },
+    {
+      "name": "blocks.0.mlp.fc2.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 37667648
+    },
+    {
+      "name": "blocks.1.norm1.weight",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 37669248
+    },
+    {
+      "name": "blocks.1.norm1.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 37670848
+    },
+    {
+      "name": "blocks.1.filter.w1",
+      "shape": [
+        2,
+        8,
+        96,
+        96
+      ],
+      "elements": 147456,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        37672448,
+        37819968
+      ]
+    },
+    {
+      "name": "blocks.1.filter.b1",
+      "shape": [
+        2,
+        8,
+        96
+      ],
+      "elements": 1536,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        37967488,
+        37969088
+      ]
+    },
+    {
+      "name": "blocks.1.filter.w2",
+      "shape": [
+        2,
+        8,
+        96,
+        96
+      ],
+      "elements": 147456,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        37970688,
+        38118208
+      ]
+    },
+    {
+      "name": "blocks.1.filter.b2",
+      "shape": [
+        2,
+        8,
+        96
+      ],
+      "elements": 1536,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        38265728,
+        38267328
+      ]
+    },
+    {
+      "name": "blocks.1.norm2.weight",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 38268928
+    },
+    {
+      "name": "blocks.1.norm2.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 38270528
+    },
+    {
+      "name": "blocks.1.mlp.fc1.weight",
+      "shape": [
+        3072,
+        768
+      ],
+      "elements": 2359296,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 38272128
+    },
+    {
+      "name": "blocks.1.mlp.fc1.bias",
+      "shape": [
+        3072
+      ],
+      "elements": 3072,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 42990784
+    },
+    {
+      "name": "blocks.1.mlp.fc2.weight",
+      "shape": [
+        768,
+        3072
+      ],
+      "elements": 2359296,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 42996992
+    },
+    {
+      "name": "blocks.1.mlp.fc2.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 47715648
+    },
+    {
+      "name": "blocks.2.norm1.weight",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 47717248
+    },
+    {
+      "name": "blocks.2.norm1.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 47718848
+    },
+    {
+      "name": "blocks.2.filter.w1",
+      "shape": [
+        2,
+        8,
+        96,
+        96
+      ],
+      "elements": 147456,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        47720448,
+        47867968
+      ]
+    },
+    {
+      "name": "blocks.2.filter.b1",
+      "shape": [
+        2,
+        8,
+        96
+      ],
+      "elements": 1536,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        48015488,
+        48017088
+      ]
+    },
+    {
+      "name": "blocks.2.filter.w2",
+      "shape": [
+        2,
+        8,
+        96,
+        96
+      ],
+      "elements": 147456,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        48018688,
+        48166208
+      ]
+    },
+    {
+      "name": "blocks.2.filter.b2",
+      "shape": [
+        2,
+        8,
+        96
+      ],
+      "elements": 1536,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        48313728,
+        48315328
+      ]
+    },
+    {
+      "name": "blocks.2.norm2.weight",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 48316928
+    },
+    {
+      "name": "blocks.2.norm2.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 48318528
+    },
+    {
+      "name": "blocks.2.mlp.fc1.weight",
+      "shape": [
+        3072,
+        768
+      ],
+      "elements": 2359296,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 48320128
+    },
+    {
+      "name": "blocks.2.mlp.fc1.bias",
+      "shape": [
+        3072
+      ],
+      "elements": 3072,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 53038784
+    },
+    {
+      "name": "blocks.2.mlp.fc2.weight",
+      "shape": [
+        768,
+        3072
+      ],
+      "elements": 2359296,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 53044992
+    },
+    {
+      "name": "blocks.2.mlp.fc2.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 57763648
+    },
+    {
+      "name": "blocks.3.norm1.weight",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 57765248
+    },
+    {
+      "name": "blocks.3.norm1.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 57766848
+    },
+    {
+      "name": "blocks.3.filter.w1",
+      "shape": [
+        2,
+        8,
+        96,
+        96
+      ],
+      "elements": 147456,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        57768448,
+        57915968
+      ]
+    },
+    {
+      "name": "blocks.3.filter.b1",
+      "shape": [
+        2,
+        8,
+        96
+      ],
+      "elements": 1536,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        58063488,
+        58065088
+      ]
+    },
+    {
+      "name": "blocks.3.filter.w2",
+      "shape": [
+        2,
+        8,
+        96,
+        96
+      ],
+      "elements": 147456,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        58066688,
+        58214208
+      ]
+    },
+    {
+      "name": "blocks.3.filter.b2",
+      "shape": [
+        2,
+        8,
+        96
+      ],
+      "elements": 1536,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        58361728,
+        58363328
+      ]
+    },
+    {
+      "name": "blocks.3.norm2.weight",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 58364928
+    },
+    {
+      "name": "blocks.3.norm2.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 58366528
+    },
+    {
+      "name": "blocks.3.mlp.fc1.weight",
+      "shape": [
+        3072,
+        768
+      ],
+      "elements": 2359296,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 58368128
+    },
+    {
+      "name": "blocks.3.mlp.fc1.bias",
+      "shape": [
+        3072
+      ],
+      "elements": 3072,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 63086784
+    },
+    {
+      "name": "blocks.3.mlp.fc2.weight",
+      "shape": [
+        768,
+        3072
+      ],
+      "elements": 2359296,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 63092992
+    },
+    {
+      "name": "blocks.3.mlp.fc2.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 67811648
+    },
+    {
+      "name": "blocks.4.norm1.weight",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 67813248
+    },
+    {
+      "name": "blocks.4.norm1.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 67814848
+    },
+    {
+      "name": "blocks.4.filter.w1",
+      "shape": [
+        2,
+        8,
+        96,
+        96
+      ],
+      "elements": 147456,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        67816448,
+        67963968
+      ]
+    },
+    {
+      "name": "blocks.4.filter.b1",
+      "shape": [
+        2,
+        8,
+        96
+      ],
+      "elements": 1536,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        68111488,
+        68113088
+      ]
+    },
+    {
+      "name": "blocks.4.filter.w2",
+      "shape": [
+        2,
+        8,
+        96,
+        96
+      ],
+      "elements": 147456,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        68114688,
+        68262208
+      ]
+    },
+    {
+      "name": "blocks.4.filter.b2",
+      "shape": [
+        2,
+        8,
+        96
+      ],
+      "elements": 1536,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        68409728,
+        68411328
+      ]
+    },
+    {
+      "name": "blocks.4.norm2.weight",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 68412928
+    },
+    {
+      "name": "blocks.4.norm2.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 68414528
+    },
+    {
+      "name": "blocks.4.mlp.fc1.weight",
+      "shape": [
+        3072,
+        768
+      ],
+      "elements": 2359296,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 68416128
+    },
+    {
+      "name": "blocks.4.mlp.fc1.bias",
+      "shape": [
+        3072
+      ],
+      "elements": 3072,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 73134784
+    },
+    {
+      "name": "blocks.4.mlp.fc2.weight",
+      "shape": [
+        768,
+        3072
+      ],
+      "elements": 2359296,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 73140992
+    },
+    {
+      "name": "blocks.4.mlp.fc2.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 77859648
+    },
+    {
+      "name": "blocks.5.norm1.weight",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 77861248
+    },
+    {
+      "name": "blocks.5.norm1.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 77862848
+    },
+    {
+      "name": "blocks.5.filter.w1",
+      "shape": [
+        2,
+        8,
+        96,
+        96
+      ],
+      "elements": 147456,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        77864448,
+        78011968
+      ]
+    },
+    {
+      "name": "blocks.5.filter.b1",
+      "shape": [
+        2,
+        8,
+        96
+      ],
+      "elements": 1536,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        78159488,
+        78161088
+      ]
+    },
+    {
+      "name": "blocks.5.filter.w2",
+      "shape": [
+        2,
+        8,
+        96,
+        96
+      ],
+      "elements": 147456,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        78162688,
+        78310208
+      ]
+    },
+    {
+      "name": "blocks.5.filter.b2",
+      "shape": [
+        2,
+        8,
+        96
+      ],
+      "elements": 1536,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        78457728,
+        78459328
+      ]
+    },
+    {
+      "name": "blocks.5.norm2.weight",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 78460928
+    },
+    {
+      "name": "blocks.5.norm2.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 78462528
+    },
+    {
+      "name": "blocks.5.mlp.fc1.weight",
+      "shape": [
+        3072,
+        768
+      ],
+      "elements": 2359296,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 78464128
+    },
+    {
+      "name": "blocks.5.mlp.fc1.bias",
+      "shape": [
+        3072
+      ],
+      "elements": 3072,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 83182784
+    },
+    {
+      "name": "blocks.5.mlp.fc2.weight",
+      "shape": [
+        768,
+        3072
+      ],
+      "elements": 2359296,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 83188992
+    },
+    {
+      "name": "blocks.5.mlp.fc2.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 87907648
+    },
+    {
+      "name": "blocks.6.norm1.weight",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 87909248
+    },
+    {
+      "name": "blocks.6.norm1.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 87910848
+    },
+    {
+      "name": "blocks.6.filter.w1",
+      "shape": [
+        2,
+        8,
+        96,
+        96
+      ],
+      "elements": 147456,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        87912448,
+        88059968
+      ]
+    },
+    {
+      "name": "blocks.6.filter.b1",
+      "shape": [
+        2,
+        8,
+        96
+      ],
+      "elements": 1536,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        88207488,
+        88209088
+      ]
+    },
+    {
+      "name": "blocks.6.filter.w2",
+      "shape": [
+        2,
+        8,
+        96,
+        96
+      ],
+      "elements": 147456,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        88210688,
+        88358208
+      ]
+    },
+    {
+      "name": "blocks.6.filter.b2",
+      "shape": [
+        2,
+        8,
+        96
+      ],
+      "elements": 1536,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        88505728,
+        88507328
+      ]
+    },
+    {
+      "name": "blocks.6.norm2.weight",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 88508928
+    },
+    {
+      "name": "blocks.6.norm2.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 88510528
+    },
+    {
+      "name": "blocks.6.mlp.fc1.weight",
+      "shape": [
+        3072,
+        768
+      ],
+      "elements": 2359296,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 88512128
+    },
+    {
+      "name": "blocks.6.mlp.fc1.bias",
+      "shape": [
+        3072
+      ],
+      "elements": 3072,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 93230784
+    },
+    {
+      "name": "blocks.6.mlp.fc2.weight",
+      "shape": [
+        768,
+        3072
+      ],
+      "elements": 2359296,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 93236992
+    },
+    {
+      "name": "blocks.6.mlp.fc2.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 97955648
+    },
+    {
+      "name": "blocks.7.norm1.weight",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 97957248
+    },
+    {
+      "name": "blocks.7.norm1.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 97958848
+    },
+    {
+      "name": "blocks.7.filter.w1",
+      "shape": [
+        2,
+        8,
+        96,
+        96
+      ],
+      "elements": 147456,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        97960448,
+        98107968
+      ]
+    },
+    {
+      "name": "blocks.7.filter.b1",
+      "shape": [
+        2,
+        8,
+        96
+      ],
+      "elements": 1536,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        98255488,
+        98257088
+      ]
+    },
+    {
+      "name": "blocks.7.filter.w2",
+      "shape": [
+        2,
+        8,
+        96,
+        96
+      ],
+      "elements": 147456,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        98258688,
+        98406208
+      ]
+    },
+    {
+      "name": "blocks.7.filter.b2",
+      "shape": [
+        2,
+        8,
+        96
+      ],
+      "elements": 1536,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        98553728,
+        98555328
+      ]
+    },
+    {
+      "name": "blocks.7.norm2.weight",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 98556928
+    },
+    {
+      "name": "blocks.7.norm2.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 98558528
+    },
+    {
+      "name": "blocks.7.mlp.fc1.weight",
+      "shape": [
+        3072,
+        768
+      ],
+      "elements": 2359296,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 98560128
+    },
+    {
+      "name": "blocks.7.mlp.fc1.bias",
+      "shape": [
+        3072
+      ],
+      "elements": 3072,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 103278784
+    },
+    {
+      "name": "blocks.7.mlp.fc2.weight",
+      "shape": [
+        768,
+        3072
+      ],
+      "elements": 2359296,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 103284992
+    },
+    {
+      "name": "blocks.7.mlp.fc2.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 108003648
+    },
+    {
+      "name": "blocks.8.norm1.weight",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 108005248
+    },
+    {
+      "name": "blocks.8.norm1.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 108006848
+    },
+    {
+      "name": "blocks.8.filter.w1",
+      "shape": [
+        2,
+        8,
+        96,
+        96
+      ],
+      "elements": 147456,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        108008448,
+        108155968
+      ]
+    },
+    {
+      "name": "blocks.8.filter.b1",
+      "shape": [
+        2,
+        8,
+        96
+      ],
+      "elements": 1536,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        108303488,
+        108305088
+      ]
+    },
+    {
+      "name": "blocks.8.filter.w2",
+      "shape": [
+        2,
+        8,
+        96,
+        96
+      ],
+      "elements": 147456,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        108306688,
+        108454208
+      ]
+    },
+    {
+      "name": "blocks.8.filter.b2",
+      "shape": [
+        2,
+        8,
+        96
+      ],
+      "elements": 1536,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        108601728,
+        108603328
+      ]
+    },
+    {
+      "name": "blocks.8.norm2.weight",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 108604928
+    },
+    {
+      "name": "blocks.8.norm2.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 108606528
+    },
+    {
+      "name": "blocks.8.mlp.fc1.weight",
+      "shape": [
+        3072,
+        768
+      ],
+      "elements": 2359296,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 108608128
+    },
+    {
+      "name": "blocks.8.mlp.fc1.bias",
+      "shape": [
+        3072
+      ],
+      "elements": 3072,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 113326784
+    },
+    {
+      "name": "blocks.8.mlp.fc2.weight",
+      "shape": [
+        768,
+        3072
+      ],
+      "elements": 2359296,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 113332992
+    },
+    {
+      "name": "blocks.8.mlp.fc2.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 118051648
+    },
+    {
+      "name": "blocks.9.norm1.weight",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 118053248
+    },
+    {
+      "name": "blocks.9.norm1.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 118054848
+    },
+    {
+      "name": "blocks.9.filter.w1",
+      "shape": [
+        2,
+        8,
+        96,
+        96
+      ],
+      "elements": 147456,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        118056448,
+        118203968
+      ]
+    },
+    {
+      "name": "blocks.9.filter.b1",
+      "shape": [
+        2,
+        8,
+        96
+      ],
+      "elements": 1536,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        118351488,
+        118353088
+      ]
+    },
+    {
+      "name": "blocks.9.filter.w2",
+      "shape": [
+        2,
+        8,
+        96,
+        96
+      ],
+      "elements": 147456,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        118354688,
+        118502208
+      ]
+    },
+    {
+      "name": "blocks.9.filter.b2",
+      "shape": [
+        2,
+        8,
+        96
+      ],
+      "elements": 1536,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        118649728,
+        118651328
+      ]
+    },
+    {
+      "name": "blocks.9.norm2.weight",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 118652928
+    },
+    {
+      "name": "blocks.9.norm2.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 118654528
+    },
+    {
+      "name": "blocks.9.mlp.fc1.weight",
+      "shape": [
+        3072,
+        768
+      ],
+      "elements": 2359296,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 118656128
+    },
+    {
+      "name": "blocks.9.mlp.fc1.bias",
+      "shape": [
+        3072
+      ],
+      "elements": 3072,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 123374784
+    },
+    {
+      "name": "blocks.9.mlp.fc2.weight",
+      "shape": [
+        768,
+        3072
+      ],
+      "elements": 2359296,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 123380992
+    },
+    {
+      "name": "blocks.9.mlp.fc2.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 128099648
+    },
+    {
+      "name": "blocks.10.norm1.weight",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 128101248
+    },
+    {
+      "name": "blocks.10.norm1.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 128102848
+    },
+    {
+      "name": "blocks.10.filter.w1",
+      "shape": [
+        2,
+        8,
+        96,
+        96
+      ],
+      "elements": 147456,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        128104448,
+        128251968
+      ]
+    },
+    {
+      "name": "blocks.10.filter.b1",
+      "shape": [
+        2,
+        8,
+        96
+      ],
+      "elements": 1536,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        128399488,
+        128401088
+      ]
+    },
+    {
+      "name": "blocks.10.filter.w2",
+      "shape": [
+        2,
+        8,
+        96,
+        96
+      ],
+      "elements": 147456,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        128402688,
+        128550208
+      ]
+    },
+    {
+      "name": "blocks.10.filter.b2",
+      "shape": [
+        2,
+        8,
+        96
+      ],
+      "elements": 1536,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        128697728,
+        128699328
+      ]
+    },
+    {
+      "name": "blocks.10.norm2.weight",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 128700928
+    },
+    {
+      "name": "blocks.10.norm2.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 128702528
+    },
+    {
+      "name": "blocks.10.mlp.fc1.weight",
+      "shape": [
+        3072,
+        768
+      ],
+      "elements": 2359296,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 128704128
+    },
+    {
+      "name": "blocks.10.mlp.fc1.bias",
+      "shape": [
+        3072
+      ],
+      "elements": 3072,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 133422784
+    },
+    {
+      "name": "blocks.10.mlp.fc2.weight",
+      "shape": [
+        768,
+        3072
+      ],
+      "elements": 2359296,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 133428992
+    },
+    {
+      "name": "blocks.10.mlp.fc2.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 138147648
+    },
+    {
+      "name": "blocks.11.norm1.weight",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 138149248
+    },
+    {
+      "name": "blocks.11.norm1.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 138150848
+    },
+    {
+      "name": "blocks.11.filter.w1",
+      "shape": [
+        2,
+        8,
+        96,
+        96
+      ],
+      "elements": 147456,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        138152448,
+        138299968
+      ]
+    },
+    {
+      "name": "blocks.11.filter.b1",
+      "shape": [
+        2,
+        8,
+        96
+      ],
+      "elements": 1536,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        138447488,
+        138449088
+      ]
+    },
+    {
+      "name": "blocks.11.filter.w2",
+      "shape": [
+        2,
+        8,
+        96,
+        96
+      ],
+      "elements": 147456,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        138450688,
+        138598208
+      ]
+    },
+    {
+      "name": "blocks.11.filter.b2",
+      "shape": [
+        2,
+        8,
+        96
+      ],
+      "elements": 1536,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "complexPlaneOffsets": [
+        138745728,
+        138747328
+      ]
+    },
+    {
+      "name": "blocks.11.norm2.weight",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 138748928
+    },
+    {
+      "name": "blocks.11.norm2.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 138750528
+    },
+    {
+      "name": "blocks.11.mlp.fc1.weight",
+      "shape": [
+        3072,
+        768
+      ],
+      "elements": 2359296,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 138752128
+    },
+    {
+      "name": "blocks.11.mlp.fc1.bias",
+      "shape": [
+        3072
+      ],
+      "elements": 3072,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 143470784
+    },
+    {
+      "name": "blocks.11.mlp.fc2.weight",
+      "shape": [
+        768,
+        3072
+      ],
+      "elements": 2359296,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 143476992
+    },
+    {
+      "name": "blocks.11.mlp.fc2.bias",
+      "shape": [
+        768
+      ],
+      "elements": 768,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 148195648
+    },
+    {
+      "name": "head.weight",
+      "shape": [
+        1664,
+        768
+      ],
+      "elements": 1277952,
+      "matched": true,
+      "status": "tested",
+      "dtype": "<f2",
+      "byteOffset": 148197248
+    }
+  ]
+}

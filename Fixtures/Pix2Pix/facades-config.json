@@ -1,0 +1,20 @@
+{
+  "family": "unet",
+  "inputChannels": 3,
+  "outputChannels": 3,
+  "dimension": 2,
+  "width": 64,
+  "downsampling": 8,
+  "upsampling": 8,
+  "residualBlocks": 0,
+  "activation": "relu",
+  "padding": "reflect",
+  "normalization": {
+    "kind": "batch",
+    "affine": true,
+    "trackRunning": true,
+    "epsilon": 1e-05,
+    "momentum": 0.1
+  },
+  "dropout": true
+}

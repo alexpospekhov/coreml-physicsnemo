@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-13",
+  "host": "Mac15,9 (Apple M3 Max, 48 GB UMA)",
+  "toolchain": "macOS 27.3 RC (26C60), CoreAI.framework 3610.5.4, coreai-core 1.0.0, coreai-torch 0.4.4, torch 2.13.0",
+  "scope": "Silent numerical corruption bugs isolated on CoreAI ComputeUnitKind.cpu() (BNNSGraph CPU delegate) during 24-model PhysicsNeMo GA live sanity audit (0% GPU)",
+  "bugs": [
+    {
+      "id": "COREAI-CPU-BUG-1",
+      "title": "8D reshape + 3-axis reduce_max silent NaN/garbage corruption above ~1M elements",
+      "repro_op": "x.reshape(b, c, d//2, 2, h//2, 2, w//2, 2).amax(dim=(3, 5, 7))",
+      "measured_threshold": {
+        "shape_1_6_32_32_32_geo_proc_sdf": { "max_abs": 4.053e-06, "mae": 3.035e-07, "status": "EXACT" },
+        "shape_1_6_64_64_64_geo_proc_sdf": { "max_abs": 6.496, "mae": 0.6588, "status": "CORRUPTED" },
+        "shape_1_8_64_64_64_maxpool_only": { "max_abs": "NaN", "mae": "NaN", "status": "CORRUPTED" },
+        "shape_1_6_128_64_64_geo_proc_sdf": { "max_abs": 6.597, "mae": 0.7806, "status": "CORRUPTED" }
+      },
+      "workaround_applied": "Replaced 8D reshape+amax in Tools/coreai_domino.py MaxPool3d2x2 with strictly-5D strided slice + torch.maximum along D, H, W",
+      "verified_fix": {
+        "maxpool3d_5d_safe_128x64x64": { "max_abs": 0.0, "mae": 0.0 },
+        "geo_proc_sdf_5d_safe_128x64x64": { "max_abs": 7.033e-06, "mae": 4.691e-07 },
+        "DoMINO-Surface_before": { "cos_fp64": 0.9967642, "snr_db_fp64": 21.40, "mae_fp64": 1.309e-02 },
+        "DoMINO-Surface_after": { "cos_fp64": 1.0, "snr_db_fp64": 133.06, "mae_fp64": 3.490e-08 },
+        "DoMINO-Volume_before": { "cos_fp64": 0.9991343, "snr_db_fp64": 27.58, "mae_fp64": 5.514e-02 },
+        "DoMINO-Volume_after": { "cos_fp64": 1.0, "snr_db_fp64": 127.47, "mae_fp64": 5.950e-07 }
+      },
+      "repro_scripts": [
+        "APPLEPHYSICSSILICON-coreml02-artifacts/bisect_gp64_cpu.py",
+        "APPLEPHYSICSSILICON-coreml02-artifacts/test_maxpool3d_5d_fix.py"
+      ]
+    },
+    {
+      "id": "COREAI-CPU-BUG-2",
+      "title": "Shared-tensor multi-branch attention fan-out silent corruption in CoreAI CPU delegate",
+      "repro_pattern": "Single tensor st=(1,8,128,56) consumed by both self-attention SDPA (sst) and cross-attention SDPA (cst) in the same graph (GeoTransolver GALE block)",
+      "measured_isolation": {
+        "P3_self_sdpa_alone": { "snr_db": 129.62, "max_abs": 2.049e-08, "mae": 1.592e-09 },
+        "P4_cross_attn_alone": { "snr_db": 129.99, "max_abs": 2.086e-07, "mae": 1.599e-08 },
+        "P6_self_only_full_gale": { "snr_db": 125.23, "max_abs": 6.706e-08, "mae": 1.081e-08 },
+        "TestA_0d_sigmoid_blend_alone": { "snr_db": 404.58, "max_abs": 0.0, "mae": 0.0 },
+        "TestB_sst_plus_cst_same_graph": { "snr_db": 0.87, "max_abs": 1.543e-01, "mae": 5.143e-02 },
+        "BothBranches_return_sst_cst_same_graph": {
+          "sst_out_snr_db": -20.04,
+          "sst_out_mae": 4.785e-02,
+          "cst_out_snr_db": 15.67,
+          "cst_out_mae": 9.863e-03
+        }
+      },
+      "impact": "Affects ComputeUnitKind.cpu() only (GeoTransolver-Surface/Volume, CorrDiff-REA Diffusion DiTs, and ModAFNO-ERA5-2x2 modulation fan-out). PyTorch export wrappers match reference to 0.000e+00 (GeoTransolver) and 106.59 dB / 1.78e-06 MAE (ModAFNO RealDFT vs rfft2); GPU MPSGraph execution achieved 8.35e-07 MAE on GeoTransolver-Surface (COREAI_GEOTRANSOLVER_SURFACE.json) and 2.45e-06 MAE on ModAFNO-ERA5-2x2 (COREAI_MODAFNO_ERA5.json).",
+      "modafno_isolation": {
+        "pytorch_ref_vs_realdft_export": { "snr_db": 106.59, "max_abs": 1.831e-04, "mae": 1.780e-06 },
+        "coreai_cpu_delegate": { "cos_fp64": 0.994327, "snr_db_fp64": 19.45, "mae_fp64": 3.226e-02 }
+      },
+      "repro_scripts": [
+        "APPLEPHYSICSSILICON-coreml02-artifacts/bisect_gale_cum.py",
+        "APPLEPHYSICSSILICON-coreml02-artifacts/test_gale_aliasing.py"
+      ]
+    }
+  ]
+}

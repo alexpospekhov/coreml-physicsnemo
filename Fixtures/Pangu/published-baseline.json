@@ -1,0 +1,33 @@
+{
+  "torch": "2.10.0",
+  "sourceSHA256": "bbc5f1373e17286b74c139e8010a9f7b3b25815a18617239e75b5c2f582c8285",
+  "atol": 0.005,
+  "rtol": 0.001,
+  "results": [
+    {
+      "output": "surface",
+      "shape": [
+        2,
+        4,
+        32,
+        32
+      ],
+      "maxAbs": 0.01595282554626465,
+      "outsideTolerance": 1365,
+      "elements": 8192
+    },
+    {
+      "output": "upperAir",
+      "shape": [
+        2,
+        5,
+        13,
+        32,
+        32
+      ],
+      "maxAbs": 0.01143503189086914,
+      "outsideTolerance": 1502,
+      "elements": 133120
+    }
+  ]
+}

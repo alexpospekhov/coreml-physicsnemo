@@ -1,0 +1,142 @@
+{
+  "cases": {
+    "golden": {
+      "nQueries": 3,
+      "maxErrors": {
+        "/distance": 1.3371656493177397e-07,
+        "/points_mean/values": 0.0,
+        "/points_unique/values": 0.0,
+        "/points_projected/values": 0.0,
+        "/cells_mean/values": 0.0,
+        "/cells_unique/values": 0.0,
+        "/cells_projected/values": 0.0,
+        "/pointFieldGradient/values": 1.1920928955078125e-07,
+        "/boundaryData/c_scalar/values": 0.0,
+        "/boundaryData/c_vector/values": 0.0,
+        "/transformedPoints": 0.0
+      }
+    },
+    "edges": {
+      "nQueries": 4,
+      "maxErrors": {
+        "/distance": 0.0,
+        "/points_mean/values": 0.0,
+        "/points_unique/values": 0.0,
+        "/points_projected/values": 0.0,
+        "/cells_mean/values": 0.0,
+        "/cells_unique/values": 0.0,
+        "/cells_projected/values": 0.0,
+        "/boundaryData/stress/values": 0.0,
+        "/transformedPoints": 0.0
+      }
+    },
+    "surface": {
+      "nQueries": 4,
+      "maxErrors": {
+        "/distance": 0.0,
+        "/points_mean/values": 0.0,
+        "/points_unique/values": 0.0,
+        "/points_projected/values": 0.0,
+        "/cells_mean/values": 0.0,
+        "/cells_unique/values": 0.0,
+        "/cells_projected/values": 0.0,
+        "/pointFieldGradient/values": 0.0,
+        "/boundaryData/stress/values": 0.0,
+        "/transformedPoints": 0.0
+      }
+    },
+    "volume": {
+      "nQueries": 3,
+      "maxErrors": {
+        "/distance": 8.881784197001252e-16,
+        "/points_mean/values": 8.881784197001252e-16,
+        "/points_unique/values": 8.881784197001252e-16,
+        "/points_projected/values": 0.0,
+        "/cells_mean/values": 0.0,
+        "/cells_unique/values": 0.0,
+        "/cells_projected/values": 0.0,
+        "/pointFieldGradient/values": 0.0,
+        "/boundaryData/stress/values": 0.0,
+        "/transformedPoints": 0.0
+      }
+    },
+    "run_1": {
+      "nQueries": 4,
+      "maxErrors": {
+        "/distance": 0.0,
+        "/points_mean/values": 0.0,
+        "/points_unique/values": 0.0,
+        "/points_projected/values": 1.7763568394002505e-15,
+        "/cells_mean/values": 0.0,
+        "/cells_unique/values": 0.0,
+        "/cells_projected/values": 0.0,
+        "/pointFieldGradient/values": 7.275957614183426e-12,
+        "/boundaryData/stress/values": 0.0,
+        "/boundaryData/pressure_Pa/values": 0.0,
+        "/boundaryData/wallShear_Pa/values": 0.0,
+        "/transformedPoints": 0.0
+      }
+    },
+    "run_197": {
+      "nQueries": 4,
+      "maxErrors": {
+        "/distance": 0.0,
+        "/points_mean/values": 4.440892098500626e-16,
+        "/points_unique/values": 4.440892098500626e-16,
+        "/points_projected/values": 4.440892098500626e-16,
+        "/cells_mean/values": 0.0,
+        "/cells_unique/values": 0.0,
+        "/cells_projected/values": 0.0,
+        "/pointFieldGradient/values": 7.275957614183426e-12,
+        "/boundaryData/stress/values": 0.0,
+        "/boundaryData/pressure_Pa/values": 0.0,
+        "/boundaryData/wallShear_Pa/values": 0.0,
+        "/transformedPoints": 0.0
+      }
+    }
+  },
+  "seed": 1491,
+  "sampleIDs": {
+    "values": [
+      5025734,
+      5025679,
+      5025581,
+      5025687,
+      5025799,
+      5025841,
+      5025680,
+      5385363,
+      5383296,
+      5385350,
+      5385349,
+      5383295,
+      5385346,
+      5385352
+    ],
+    "shape": [
+      2,
+      7
+    ],
+    "dtype": "torch.int64"
+  },
+  "metadata": [
+    {
+      "split": "full_train",
+      "caseID": "run_1"
+    },
+    {
+      "split": "full_test",
+      "caseID": "run_197"
+    }
+  ],
+  "concatRows": 96,
+  "metricErrors": {
+    "/mse_all/values": 8.881784197001252e-16,
+    "/rmse_all/values": 4.440892098500626e-16,
+    "/mse_perChannel/values": 1.7763568394002505e-15,
+    "/rmse_perChannel/values": 2.220446049250313e-16,
+    "/mse_last/values": 3.552713678800501e-15,
+    "/rmse_last/values": 4.440892098500626e-16
+  },
+  "clientSHA256": "8a41adfeeecab6d97ce41f3bb1ad04bc9a0c8be0a963d58729a09b07decbdbb1"
+}

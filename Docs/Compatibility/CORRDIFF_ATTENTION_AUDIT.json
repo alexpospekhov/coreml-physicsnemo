@@ -1,0 +1,97 @@
+{
+  "checkpoint_sha256": "ee6fcd02b438f99dc7a4caea32e287060b2c3bac1410c15e51621429b0a44e1d",
+  "checkpoint_physicsnemo": "2.2.0a0",
+  "compiled_weights_sha256": "25fe7bda6c3d7907ecce2bba0e819f1f3a1ac784dfe3a41e7537234f3ad8fd2a",
+  "source_attention": "natten2d_rope",
+  "neighborhood_width": 23,
+  "neighbors": 529,
+  "global_tokens": 16384,
+  "unmasked_global_attention_calls": 16,
+  "qkv_matrices": [
+    {
+      "key": "model.model.blocks.0.attention.qkv.weight",
+      "values": 1769472,
+      "mismatch_count": 0
+    },
+    {
+      "key": "model.model.blocks.1.attention.qkv.weight",
+      "values": 1769472,
+      "mismatch_count": 0
+    },
+    {
+      "key": "model.model.blocks.2.attention.qkv.weight",
+      "values": 1769472,
+      "mismatch_count": 0
+    },
+    {
+      "key": "model.model.blocks.3.attention.qkv.weight",
+      "values": 1769472,
+      "mismatch_count": 0
+    },
+    {
+      "key": "model.model.blocks.4.attention.qkv.weight",
+      "values": 1769472,
+      "mismatch_count": 0
+    },
+    {
+      "key": "model.model.blocks.5.attention.qkv.weight",
+      "values": 1769472,
+      "mismatch_count": 0
+    },
+    {
+      "key": "model.model.blocks.6.attention.qkv.weight",
+      "values": 1769472,
+      "mismatch_count": 0
+    },
+    {
+      "key": "model.model.blocks.7.attention.qkv.weight",
+      "values": 1769472,
+      "mismatch_count": 0
+    },
+    {
+      "key": "model.model.blocks.8.attention.qkv.weight",
+      "values": 1769472,
+      "mismatch_count": 0
+    },
+    {
+      "key": "model.model.blocks.9.attention.qkv.weight",
+      "values": 1769472,
+      "mismatch_count": 0
+    },
+    {
+      "key": "model.model.blocks.10.attention.qkv.weight",
+      "values": 1769472,
+      "mismatch_count": 0
+    },
+    {
+      "key": "model.model.blocks.11.attention.qkv.weight",
+      "values": 1769472,
+      "mismatch_count": 0
+    },
+    {
+      "key": "model.model.blocks.12.attention.qkv.weight",
+      "values": 1769472,
+      "mismatch_count": 0
+    },
+    {
+      "key": "model.model.blocks.13.attention.qkv.weight",
+      "values": 1769472,
+      "mismatch_count": 0
+    },
+    {
+      "key": "model.model.blocks.14.attention.qkv.weight",
+      "values": 1769472,
+      "mismatch_count": 0
+    },
+    {
+      "key": "model.model.blocks.15.attention.qkv.weight",
+      "values": 1769472,
+      "mismatch_count": 0
+    }
+  ],
+  "center_query_corner_impulse": {
+    "local": 0.0,
+    "global_attention": 6.103515625e-05
+  },
+  "scope": "Operator-domain counterexample; physical forecast error is unmeasured."
+}

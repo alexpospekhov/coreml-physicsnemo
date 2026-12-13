@@ -1,0 +1,50 @@
+{
+  "denoiser": "NVIDIA_CorrDiff_174M_Diffusion.mlmodelc",
+  "weights_sha256": "25fe7bda6c3d7907ecce2bba0e819f1f3a1ac784dfe3a41e7537234f3ad8fd2a",
+  "mil_sha256": "15ee68864e20d4f9123722bc5037498b433db501526c264edff27b65bf3bc432",
+  "torch": "2.10.0",
+  "coremltools": "9.0",
+  "backend": "CPU_AND_GPU",
+  "times": [
+    1.0,
+    0.5,
+    0.25,
+    0.0
+  ],
+  "initial_and_condition": "deterministic synthetic fields",
+  "comparison": "shared Core ML denoiser, independent samplers",
+  "absolute_tolerance": 1e-06,
+  "relative_tolerance": 1e-05,
+  "results": [
+    {
+      "step": 0,
+      "values": 2949120,
+      "max_absolute_error": 0.0,
+      "range": [
+        -1.00390625,
+        0.79443359375
+      ],
+      "native_sha256": "6f16c05a9f4d97baf1600c6e3bb6d866d8dbfaad9bb8f8f90ca1527ce3ad7b60"
+    },
+    {
+      "step": 1,
+      "values": 2949120,
+      "max_absolute_error": 0.0,
+      "range": [
+        -1.436279296875,
+        0.815673828125
+      ],
+      "native_sha256": "495f4664de8e09cbf705b492468975decabc4f2bb4ca8f66267eefbb670bc384"
+    },
+    {
+      "step": 2,
+      "values": 2949120,
+      "max_absolute_error": 0.0,
+      "range": [
+        -2.21484375,
+        0.88134765625
+      ],
+      "native_sha256": "22e0628eae3ef549ffd5af9d912d2bac92e1b8af132b7f48f50fe085b203f6f8"
+    }
+  ]
+}

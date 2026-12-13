@@ -1,0 +1,130 @@
+{
+  "versions": {
+    "torch": "2.10.0",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.32.0",
+    "onnxscript": "0.7.2",
+    "onnx_ir": "1.1.0",
+    "flatbuffers": "25.12.19"
+  },
+  "batch": 5,
+  "seed": 1496,
+  "checks": [
+    {
+      "activation": "silu",
+      "step": 1,
+      "opset": 15,
+      "checkpoint_sha256": "e79bc68c7364d8725a2e18e78c6bfcd9dc69e49a84d5b5007cef2c6e7da1ea79",
+      "graph_sha256": "d73d0af0cd07c2d510cb46e9eded7107434cc1d307d58f3b8c0acbdd02d6dde6",
+      "errors": [
+        {
+          "input": 0,
+          "backend": "swift",
+          "max_abs": 8.940696716308594e-08
+        },
+        {
+          "input": 0,
+          "backend": "onnxruntime",
+          "max_abs": 8.940696716308594e-08
+        },
+        {
+          "input": 1,
+          "backend": "swift",
+          "max_abs": 3.725290298461914e-08
+        },
+        {
+          "input": 1,
+          "backend": "onnxruntime",
+          "max_abs": 5.960464477539063e-08
+        }
+      ]
+    },
+    {
+      "activation": "relu",
+      "step": 1,
+      "opset": 15,
+      "checkpoint_sha256": "ed1b0c6ff608563dc3f233b094f058771b6d9d42b729b386d98c2f008ca4b400",
+      "graph_sha256": "98d976e75822cc62e958fed5c099eeef272f00f66369f045a6d925cc6ba92731",
+      "errors": [
+        {
+          "input": 0,
+          "backend": "swift",
+          "max_abs": 4.470348358154297e-08
+        },
+        {
+          "input": 0,
+          "backend": "onnxruntime",
+          "max_abs": 4.470348358154297e-08
+        },
+        {
+          "input": 1,
+          "backend": "swift",
+          "max_abs": 7.450580596923828e-08
+        },
+        {
+          "input": 1,
+          "backend": "onnxruntime",
+          "max_abs": 7.450580596923828e-08
+        }
+      ]
+    },
+    {
+      "activation": "tanh",
+      "step": 1,
+      "opset": 15,
+      "checkpoint_sha256": "579b003e768064ec111cf9a953eecf98f517662ee97708185f71d8cb49477f5b",
+      "graph_sha256": "4102d9057ed943e3a459f0c24744b6811b7e68eef553e6836c72f18cad500772",
+      "errors": [
+        {
+          "input": 0,
+          "backend": "swift",
+          "max_abs": 6.332993507385254e-08
+        },
+        {
+          "input": 0,
+          "backend": "onnxruntime",
+          "max_abs": 1.341104507446289e-07
+        },
+        {
+          "input": 1,
+          "backend": "swift",
+          "max_abs": 5.960464477539063e-08
+        },
+        {
+          "input": 1,
+          "backend": "onnxruntime",
+          "max_abs": 1.6391277313232422e-07
+        }
+      ]
+    },
+    {
+      "activation": "identity",
+      "step": 1,
+      "opset": 15,
+      "checkpoint_sha256": "6aa8061fb3c7d3819602bfd7826df3973cac6de7d30e1f8915f154ae090d4a5e",
+      "graph_sha256": "9c240561513fb893c0f74df98231920f7d3e7987109bf644dd348a31a891e19d",
+      "errors": [
+        {
+          "input": 0,
+          "backend": "swift",
+          "max_abs": 1.1920928955078125e-07
+        },
+        {
+          "input": 0,
+          "backend": "onnxruntime",
+          "max_abs": 1.1920928955078125e-07
+        },
+        {
+          "input": 1,
+          "backend": "swift",
+          "max_abs": 1.1920928955078125e-07
+        },
+        {
+          "input": 1,
+          "backend": "onnxruntime",
+          "max_abs": 1.1920928955078125e-07
+        }
+      ]
+    }
+  ]
+}

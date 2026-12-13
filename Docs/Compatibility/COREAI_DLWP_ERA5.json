@@ -1,0 +1,101 @@
+{
+  "source": "https://api.ngc.nvidia.com/v2/models/nvidia/modulus/modulus_dlwp_cubesphere/versions/v0.2/files/dlwp_cubesphere.zip",
+  "archive_sha256": "4aeb81ca8d4ad861a0d480c22815e973d301f91a28ebf4a81598813f32baef88",
+  "checkpoint_sha256": "d5fca730f37fd2b5d439a5cc0a17d728d351b785c6fc865305fb8f945ed8b670",
+  "parameters": 2678940,
+  "initial": "2018-01-02T00:00:00+00:00",
+  "channels": [
+    "t850",
+    "z1000",
+    "z700",
+    "z500",
+    "z300",
+    "tcwv",
+    "t2m"
+  ],
+  "units": [
+    "K",
+    "m2/s2",
+    "m2/s2",
+    "m2/s2",
+    "m2/s2",
+    "kg/m2",
+    "K"
+  ],
+  "asset": "DLWP-CS64.aimodel",
+  "asset_files": {
+    "main.hash": "cb01fdb97ee088998fac3d160d3dd401567b792e30853dea0917f509b48413c8",
+    "main.mlirb": "ed5d71fe8aa0cbca2518c2665c31cca69232f729d4a9d61f3bbeb45d6d1f09d3",
+    "metadata.json": "eb10d8c6fa7ca037dcf191ffa80fefbbe5f4e6275f163e900da16a4f8680464d"
+  },
+  "input_sha256": "5ad11c686a27ef2858f9bc55109e0608aa741a10bebff8566eba834b39ef9b3b",
+  "output_sha256": "3c72cc3c4910211febc2971df07addd9ae598c805fe6203c215cd427d9490ea1",
+  "swift_client_sha256": "912b5329767bb1d692be9bd3c295f5f4bab79857d76338bb9652022d3d2f74a2",
+  "signature": [
+    {
+      "inputs": [
+        {
+          "type": "NDArray (Float16, 1 \u00d7 18 \u00d7 6 \u00d7 64 \u00d7 64)",
+          "name": "weather"
+        }
+      ],
+      "name": "main",
+      "outputs": [
+        {
+          "type": "NDArray (Float16, 1 \u00d7 14 \u00d7 6 \u00d7 64 \u00d7 64)",
+          "name": "forecast"
+        }
+      ]
+    }
+  ],
+  "leads": [
+    {
+      "hours": 6,
+      "cube_channel_mae_vs_pytorch": {
+        "t850": 0.0033318410341174214,
+        "z1000": 0.3352680103387842,
+        "z700": 0.43203905565898293,
+        "z500": 0.6140780879887112,
+        "z300": 1.232507489308712,
+        "tcwv": 0.006011949951961362,
+        "t2m": 0.00424119361334311
+      },
+      "t2m_K_vs_pytorch": {
+        "mae": 0.004151399847257571,
+        "rmse": 0.00635365924946089
+      },
+      "t2m_K_vs_era5": {
+        "mae": 1.7090167131392808,
+        "rmse": 3.2089077674684945
+      },
+      "pytorch_t2m_K_vs_era5": {
+        "mae": 1.7097342060017375,
+        "rmse": 3.2103990430630143
+      }
+    },
+    {
+      "hours": 12,
+      "cube_channel_mae_vs_pytorch": {
+        "t850": 0.004285176089117675,
+        "z1000": 0.40948283190646273,
+        "z700": 0.4646292343340548,
+        "z500": 0.616165059023403,
+        "z300": 0.9572378728014281,
+        "tcwv": 0.005903799522900813,
+        "t2m": 0.00482283015517272
+      },
+      "t2m_K_vs_pytorch": {
+        "mae": 0.004758103347802102,
+        "rmse": 0.007774368927068614
+      },
+      "t2m_K_vs_era5": {
+        "mae": 1.6457034931890477,
+        "rmse": 2.971159896237719
+      },
+      "pytorch_t2m_K_vs_era5": {
+        "mae": 1.6462667730102953,
+        "rmse": 2.9720488660765865
+      }
+    }
+  ]
+}

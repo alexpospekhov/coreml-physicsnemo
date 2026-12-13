@@ -1,0 +1,27 @@
+{
+  "source_checkpoint_sha256": "eb98f399a050a8f8a24919335c61642e4a835bd4044f7e21abec231aa31fd82c",
+  "case_sha256": "592e75283ec3e784238c4d28f22677e678278e55f7cf80f899b34cb26b81a2a5",
+  "fp16_inputs_byte_identical": true,
+  "arrays": [
+    {
+      "name": "fx",
+      "shape": [
+        1,
+        1024,
+        5
+      ],
+      "sha256": "6ec44dc3b6ebb3195caddfa4d7df32295ba99af0bdb78fa6e2372149c22ae99e"
+    },
+    {
+      "name": "embedding",
+      "shape": [
+        1,
+        1024,
+        3
+      ],
+      "sha256": "f004baaa60773d024c5036c79cb22c96222a17b213dde4ce85d746ca764c0f16"
+    }
+  ],
+  "graph_smoke_backend": "PyTorch MPS FP16",
+  "max_abs_vs_reference": 0.5454463958740234
+}

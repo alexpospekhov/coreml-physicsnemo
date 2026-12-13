@@ -1,7 +1,7 @@
 ---
 language:
   - en
-license: apache-2.0
+license: openmdw-1.1
 arxiv: "2309.15214"
 tags:
   - coreml
@@ -22,9 +22,13 @@ Native Core ML release of **NVIDIA CorrDiff 98M Regression (Apple Neural Engine 
 - **Primary Scientific Paper**: [CorrDiff: Resolving Weather Extremes through High-Resolution Generative AI](https://arxiv.org/abs/2309.15214)
 - **Original Upstream Codebase**: [NVIDIA/earth2studio](https://github.com/NVIDIA/earth2studio)
 - **Port Maintainer & Optimization**: [Alex Pospekhov](https://huggingface.co/alexpospekhov) ([alexpospekhov/coreml-physicsnemo](https://huggingface.co/alexpospekhov/coreml-physicsnemo))
-- **License**: Apache License 2.0
+- **Checkpoint license**: OpenMDW-1.1
 
 ---
+
+## Checkpoint compatibility
+
+The 16 QKV matrices in this preview match the COSMO-REA6 regression checkpoint after FP16 conversion. The original checkpoint uses 23 × 23 neighborhood attention. The preview uses unmasked global attention over 16,384 tokens in each of the 16 blocks. Forecast accuracy and faithful export require restoring those neighborhoods and validating against the checkpoint. [Comparison](../../../Docs/Compatibility/CORRDIFF_REGRESSION_ATTENTION_AUDIT.json)
 
 ## Model Specifications
 - **Parameters**: 98M
@@ -98,5 +102,5 @@ out = model.predict({"atmospheric_sar_inputs": coarse, "time_step": t})
 ---
 
 ## License & Attribution
-- Original architecture and trained weights: **Apache License 2.0** (NVIDIA Corporation).
+- Original model materials: **OpenMDW-1.1**, NVIDIA Corporation. [Publisher checkpoint](https://huggingface.co/nvidia/corrdiff-cosmo-era5/blob/9e2e2388fc29e4a1aabc3d5869644c441d79af83/rea6/regression.mdlus) · [License text](../CorrDiff-Diffusion/LICENSE.NVIDIA)
 - Core ML conversion and Apple Silicon optimizations: **Apache License 2.0** (Alex Pospekhov).

@@ -1,0 +1,361 @@
+{
+  "upstream": "7e08f49f0af9af547f5834abbdcb7c486e2a4f32",
+  "torch": "2.10.0",
+  "cases": [
+    {
+      "name": "single",
+      "config": {
+        "input_channels": 2,
+        "output_channels": 2,
+        "n_constants": 0,
+        "decoder_input_channels": 0,
+        "input_time_dim": 1,
+        "output_time_dim": 1
+      },
+      "encoder": {
+        "_target_": "physicsnemo.models.dlwp_healpix.layers.UNetEncoder",
+        "conv_block": {
+          "_target_": "physicsnemo.models.dlwp_healpix.layers.ConvNeXtBlock",
+          "activation": {
+            "_target_": "physicsnemo.nn.CappedGELU",
+            "cap_value": 10
+          },
+          "kernel_size": 3,
+          "dilation": 1,
+          "upscale_factor": 2
+        },
+        "down_sampling_block": {
+          "_target_": "physicsnemo.nn.HEALPixAvgPool",
+          "pooling": 2
+        },
+        "_recursive_": false,
+        "n_channels": [
+          4,
+          8
+        ],
+        "n_layers": [
+          1,
+          1
+        ],
+        "dilations": [
+          1,
+          1
+        ]
+      },
+      "decoder": {
+        "_target_": "physicsnemo.models.dlwp_healpix.layers.UNetDecoder",
+        "conv_block": {
+          "_target_": "physicsnemo.models.dlwp_healpix.layers.ConvNeXtBlock",
+          "activation": {
+            "_target_": "physicsnemo.nn.CappedGELU",
+            "cap_value": 10
+          },
+          "kernel_size": 3,
+          "dilation": 1,
+          "upscale_factor": 2
+        },
+        "up_sampling_block": {
+          "_target_": "physicsnemo.models.dlwp_healpix.layers.TransposedConvUpsample",
+          "upsampling": 2,
+          "activation": {
+            "_target_": "physicsnemo.nn.CappedGELU",
+            "cap_value": 10
+          }
+        },
+        "output_layer": {
+          "_target_": "physicsnemo.models.dlwp_healpix.layers.BasicConvBlock",
+          "kernel_size": 1,
+          "n_layers": 1
+        },
+        "_recursive_": false,
+        "n_channels": [
+          8,
+          4
+        ],
+        "n_layers": [
+          1,
+          1
+        ],
+        "dilations": [
+          1,
+          1
+        ]
+      },
+      "seed": 1493,
+      "inputSHA256": "fefa77ab3913132841851ba002ac91baa23f4384383b03cd10b5d3cbf5dba3d7",
+      "stateSHA256": "cdd754e862399aa4e5bf9c65ee20d8192ef4a6a66e92ab1ab86b34f68042d516",
+      "referenceSHA256": "8b40ffeb9e65872c02deb7135fe612bb4ebe76170d668502f9ba190a82d4178f",
+      "parameterTensors": 36
+    },
+    {
+      "name": "feedback",
+      "config": {
+        "input_channels": 2,
+        "output_channels": 2,
+        "n_constants": 1,
+        "decoder_input_channels": 1,
+        "input_time_dim": 2,
+        "output_time_dim": 4
+      },
+      "encoder": {
+        "_target_": "physicsnemo.models.dlwp_healpix.layers.UNetEncoder",
+        "conv_block": {
+          "_target_": "physicsnemo.models.dlwp_healpix.layers.ConvNeXtBlock",
+          "activation": {
+            "_target_": "physicsnemo.nn.CappedGELU",
+            "cap_value": 10
+          },
+          "kernel_size": 3,
+          "dilation": 1,
+          "upscale_factor": 2
+        },
+        "down_sampling_block": {
+          "_target_": "physicsnemo.nn.HEALPixAvgPool",
+          "pooling": 2
+        },
+        "_recursive_": false,
+        "n_channels": [
+          4,
+          8
+        ],
+        "n_layers": [
+          1,
+          1
+        ],
+        "dilations": [
+          1,
+          1
+        ]
+      },
+      "decoder": {
+        "_target_": "physicsnemo.models.dlwp_healpix.layers.UNetDecoder",
+        "conv_block": {
+          "_target_": "physicsnemo.models.dlwp_healpix.layers.ConvNeXtBlock",
+          "activation": {
+            "_target_": "physicsnemo.nn.CappedGELU",
+            "cap_value": 10
+          },
+          "kernel_size": 3,
+          "dilation": 1,
+          "upscale_factor": 2
+        },
+        "up_sampling_block": {
+          "_target_": "physicsnemo.models.dlwp_healpix.layers.TransposedConvUpsample",
+          "upsampling": 2,
+          "activation": {
+            "_target_": "physicsnemo.nn.CappedGELU",
+            "cap_value": 10
+          }
+        },
+        "output_layer": {
+          "_target_": "physicsnemo.models.dlwp_healpix.layers.BasicConvBlock",
+          "kernel_size": 1,
+          "n_layers": 1
+        },
+        "_recursive_": false,
+        "n_channels": [
+          8,
+          4
+        ],
+        "n_layers": [
+          1,
+          1
+        ],
+        "dilations": [
+          1,
+          1
+        ]
+      },
+      "seed": 1494,
+      "inputSHA256": "178fbe2c27884c8c8f92709180f07a635d3cd3748fa201c9851f1dbc263f4149",
+      "stateSHA256": "15af5fd12e1c43912f87e0654c6f2b6da2e7943149b1bd0f45a5708d5bde36ab",
+      "referenceSHA256": "4098e3587f32dbf83b9fb1377f7b0493fe737930a1f9be15084929d9d2ce44e4",
+      "parameterTensors": 36
+    },
+    {
+      "name": "diagnostic",
+      "config": {
+        "input_channels": 2,
+        "output_channels": 2,
+        "n_constants": 1,
+        "decoder_input_channels": 0,
+        "input_time_dim": 2,
+        "output_time_dim": 1
+      },
+      "encoder": {
+        "_target_": "physicsnemo.models.dlwp_healpix.layers.UNetEncoder",
+        "conv_block": {
+          "_target_": "physicsnemo.models.dlwp_healpix.layers.ConvNeXtBlock",
+          "activation": {
+            "_target_": "physicsnemo.nn.CappedGELU",
+            "cap_value": 10
+          },
+          "kernel_size": 3,
+          "dilation": 1,
+          "upscale_factor": 2
+        },
+        "down_sampling_block": {
+          "_target_": "physicsnemo.nn.HEALPixAvgPool",
+          "pooling": 2
+        },
+        "_recursive_": false,
+        "n_channels": [
+          4,
+          8
+        ],
+        "n_layers": [
+          1,
+          1
+        ],
+        "dilations": [
+          1,
+          1
+        ]
+      },
+      "decoder": {
+        "_target_": "physicsnemo.models.dlwp_healpix.layers.UNetDecoder",
+        "conv_block": {
+          "_target_": "physicsnemo.models.dlwp_healpix.layers.ConvNeXtBlock",
+          "activation": {
+            "_target_": "physicsnemo.nn.CappedGELU",
+            "cap_value": 10
+          },
+          "kernel_size": 3,
+          "dilation": 1,
+          "upscale_factor": 2
+        },
+        "up_sampling_block": {
+          "_target_": "physicsnemo.models.dlwp_healpix.layers.TransposedConvUpsample",
+          "upsampling": 2,
+          "activation": {
+            "_target_": "physicsnemo.nn.CappedGELU",
+            "cap_value": 10
+          }
+        },
+        "output_layer": {
+          "_target_": "physicsnemo.models.dlwp_healpix.layers.BasicConvBlock",
+          "kernel_size": 1,
+          "n_layers": 1
+        },
+        "_recursive_": false,
+        "n_channels": [
+          8,
+          4
+        ],
+        "n_layers": [
+          1,
+          1
+        ],
+        "dilations": [
+          1,
+          1
+        ]
+      },
+      "seed": 1495,
+      "inputSHA256": "4fc895f0963469131c5f75c1791262fc88780aa72b1fdde05475edba56aaa42d",
+      "stateSHA256": "3f772d116fc255e521d3f2938c2833dc5bfff86281727c976508958174a94f12",
+      "referenceSHA256": "9d86be146061e2ec7b5c77bbea789a44f2e30af7065cf49a5a44dccb827febb9",
+      "parameterTensors": 36
+    },
+    {
+      "name": "coupled",
+      "config": {
+        "input_channels": 2,
+        "output_channels": 2,
+        "n_constants": 1,
+        "decoder_input_channels": 1,
+        "input_time_dim": 1,
+        "output_time_dim": 2,
+        "couplings": [
+          {
+            "params": {
+              "variables": [
+                "x",
+                "y"
+              ],
+              "input_times": [
+                0
+              ]
+            }
+          }
+        ]
+      },
+      "encoder": {
+        "_target_": "physicsnemo.models.dlwp_healpix.layers.UNetEncoder",
+        "conv_block": {
+          "_target_": "physicsnemo.models.dlwp_healpix.layers.ConvNeXtBlock",
+          "activation": {
+            "_target_": "physicsnemo.nn.CappedGELU",
+            "cap_value": 10
+          },
+          "kernel_size": 3,
+          "dilation": 1,
+          "upscale_factor": 2
+        },
+        "down_sampling_block": {
+          "_target_": "physicsnemo.nn.HEALPixAvgPool",
+          "pooling": 2
+        },
+        "_recursive_": false,
+        "n_channels": [
+          4,
+          8
+        ],
+        "n_layers": [
+          1,
+          1
+        ],
+        "dilations": [
+          1,
+          1
+        ]
+      },
+      "decoder": {
+        "_target_": "physicsnemo.models.dlwp_healpix.layers.UNetDecoder",
+        "conv_block": {
+          "_target_": "physicsnemo.models.dlwp_healpix.layers.ConvNeXtBlock",
+          "activation": {
+            "_target_": "physicsnemo.nn.CappedGELU",
+            "cap_value": 10
+          },
+          "kernel_size": 3,
+          "dilation": 1,
+          "upscale_factor": 2
+        },
+        "up_sampling_block": {
+          "_target_": "physicsnemo.models.dlwp_healpix.layers.TransposedConvUpsample",
+          "upsampling": 2,
+          "activation": {
+            "_target_": "physicsnemo.nn.CappedGELU",
+            "cap_value": 10
+          }
+        },
+        "output_layer": {
+          "_target_": "physicsnemo.models.dlwp_healpix.layers.BasicConvBlock",
+          "kernel_size": 1,
+          "n_layers": 1
+        },
+        "_recursive_": false,
+        "n_channels": [
+          8,
+          4
+        ],
+        "n_layers": [
+          1,
+          1
+        ],
+        "dilations": [
+          1,
+          1
+        ]
+      },
+      "seed": 1496,
+      "inputSHA256": "5aca3ac0722320beba9e431c8fc31a1f725608e8542680a5e4b41c33221d84d1",
+      "stateSHA256": "8af74ebd6208dedd11401ca94ff4022d09fd06c769c6838a1127eb8b12a76bc1",
+      "referenceSHA256": "a914bc2c1bbf5d8b1f7a928fa75fe49b1febfc41711fb85fdbd2f17f3f912e2e",
+      "parameterTensors": 36
+    }
+  ],
+  "atol": 4e-05,
+  "rtol": 0.0004
+}

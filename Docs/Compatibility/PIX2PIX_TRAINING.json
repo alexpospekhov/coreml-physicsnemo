@@ -1,0 +1,74 @@
+{
+  "clientSHA256": "7dd097c920f7013fa35e67cea0f263c57e97880df6acf02a964d6706388e9277",
+  "atol": 6e-05,
+  "rtol": 0.0005,
+  "learningRate": 0.001,
+  "conflictingAliasRejected": true,
+  "invalidUpdatePreservesCheckpoint": true,
+  "results": [
+    {
+      "case": "2d-replicate",
+      "device": "cpu",
+      "step": 1,
+      "maxWeightError": 1.4901161193847656e-08,
+      "runningBufferMaxAbs": 1.1175870895385742e-08,
+      "resumedPredictionMaxAbs": 2.2351741790771484e-08
+    },
+    {
+      "case": "2d-replicate",
+      "device": "cpu",
+      "step": 2,
+      "maxWeightError": 1.4901161193847656e-08,
+      "runningBufferMaxAbs": 5.960464477539063e-08,
+      "resumedPredictionMaxAbs": 1.955777406692505e-08
+    },
+    {
+      "case": "2d-replicate",
+      "device": "gpu",
+      "step": 1,
+      "maxWeightError": 1.4901161193847656e-08,
+      "runningBufferMaxAbs": 7.450580596923828e-09,
+      "resumedPredictionMaxAbs": 2.2351741790771484e-08
+    },
+    {
+      "case": "2d-replicate",
+      "device": "gpu",
+      "step": 2,
+      "maxWeightError": 1.4901161193847656e-08,
+      "runningBufferMaxAbs": 5.960464477539063e-08,
+      "resumedPredictionMaxAbs": 1.6996636986732483e-08
+    },
+    {
+      "case": "unet-dropout",
+      "device": "cpu",
+      "step": 1,
+      "maxWeightError": 1.4901161193847656e-08,
+      "runningBufferMaxAbs": 0.0,
+      "resumedPredictionMaxAbs": 5.289912223815918e-07
+    },
+    {
+      "case": "unet-dropout",
+      "device": "cpu",
+      "step": 2,
+      "maxWeightError": 1.4901161193847656e-08,
+      "runningBufferMaxAbs": 0.0,
+      "resumedPredictionMaxAbs": 1.2218952178955078e-06
+    },
+    {
+      "case": "unet-dropout",
+      "device": "gpu",
+      "step": 1,
+      "maxWeightError": 1.4901161193847656e-08,
+      "runningBufferMaxAbs": 0.0,
+      "resumedPredictionMaxAbs": 5.21540641784668e-07
+    },
+    {
+      "case": "unet-dropout",
+      "device": "gpu",
+      "step": 2,
+      "maxWeightError": 1.4901161193847656e-08,
+      "runningBufferMaxAbs": 0.0,
+      "resumedPredictionMaxAbs": 9.238719940185547e-07
+    }
+  ]
+}

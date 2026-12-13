@@ -1,0 +1,65 @@
+{
+  "checkpoint_sha256": "b7e545f7368c2fca3be7db34fd210c1691f4dc65c43d4aaf79f9c951986a2ce3",
+  "input_sha256": [
+    "25887ceddbaa63179a80dc47db39c7923d34c0b9846bced4cf146a86213e5ea1",
+    "eca63b9ef4ba8348e577a4ffffe42d42d362420bf0291e868b91372e3705a355"
+  ],
+  "swift_output_sha256": "343b505e34d77b07a9a3c30d3469f3f590066207dfaeb5b2f1b327d7691f4738",
+  "sigma": 8.0,
+  "annual_phase": [
+    0.0,
+    1.0
+  ],
+  "crop_real_weights_fp64_control": {
+    "grid": [
+      64,
+      64
+    ],
+    "attn_kernel": 5,
+    "sigma": 8.0,
+    "pytorch_fp32_cpu_vs_fp64": {
+      "mae": 0.0025517813167061716,
+      "max_abs": 0.017767260227651308,
+      "relative_l2": 0.005724777834014188
+    },
+    "pytorch_fp32_mps_vs_fp64": {
+      "mae": 0.0018932398060979207,
+      "max_abs": 0.013771634576941805,
+      "relative_l2": 0.00405309230854589
+    },
+    "pytorch_fp32_mps_vs_cpu": {
+      "mae": 0.003194643996712238,
+      "max_abs": 0.016186267137527466,
+      "relative_l2": 0.0069109750346695005
+    },
+    "coreai_sep_mod_vs_fp64": {
+      "mae": 0.0025028008901098555,
+      "max_abs": 0.02135827769584825,
+      "relative_l2": 0.00548672914770742
+    },
+    "coreai_sep_mod_vs_pytorch_mps": {
+      "mae": 0.0007579008501621006,
+      "max_abs": 0.008217871189117432,
+      "relative_l2": 0.0017692697902072648
+    }
+  },
+  "full_grid_1024x1792": {
+    "perturbation_std": 1e-06,
+    "perturbation_seed": 0,
+    "pytorch_mps_repeat_vs_mps": {
+      "mae": 0.0,
+      "max_abs": 0.0,
+      "relative_l2": 0.0
+    },
+    "pytorch_mps_perturbed_1e6_vs_mps": {
+      "mae": 0.013074212407229845,
+      "max_abs": 3.6361560821533203,
+      "relative_l2": 0.05180876190119356
+    },
+    "swift_coreai_sep_mod_vs_mps": {
+      "mae": 0.014582774862962436,
+      "max_abs": 3.455172896385193,
+      "relative_l2": 0.05635219078897519
+    }
+  }
+}

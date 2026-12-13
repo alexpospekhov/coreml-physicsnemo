@@ -1,0 +1,12 @@
+{
+  "experiment_id": "E-004",
+  "date": "2026-12-13",
+  "host": "Mac15,9 (Apple M3 Max, 48 GB UMA)",
+  "toolchain": "macOS 27.3 RC (26C60), Xcode 27.3 RC (27C47), CoreAI.framework 3610.5.4",
+  "status": "BLOCKED",
+  "reason": "External Metal GPU workloads active on this Mac throughout the session (first QWEN4 train_gen2_turbo_opsd.py pid 50208, then QWEN4 run_pingpong_coreai_rlvr.py + pi-coding-agent qwen4-35b-a3b-coreai-v10-swift-apple pid 38412 and met1899_step1_gpu_ocr_worker.py pid 6910). Per One-Metal Law #8, idle-GPU xctrace/macmon benchmark refresh and live GPU execution of the 14 GPU-deferred models (6 TorchMetalKernel + 2 giant CMIP6 UNets + 5 CoreAI-CPU-bug-affected models + 1 CPU-JIT-unsupported FIGConvNet; 10 live CPU PASS + 14 GPU-deferred = 24) remain deferred until GPU is 100% idle.",
+  "authoritative_existing_gpu_receipts": [
+    "Docs/Compatibility/COREAI_INSTRUMENTS_BENCHMARK.json",
+    "Docs/Compatibility/COREAI_ENERGY_BENCHMARK.json"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "maxAbsoluteErrors": [
+    {
+      "prediction": 2.9802322387695312e-08,
+      "loss": 0,
+      "gradient": 1.4901161193847656e-08,
+      "parameter": 1.1641532182693481e-10,
+      "exp_avg": 1.862645149230957e-09,
+      "exp_avg_sq": 2.2737367544323206e-12
+    },
+    {
+      "prediction": 2.2351741790771484e-08,
+      "loss": 0,
+      "gradient": 1.4901161193847656e-08,
+      "parameter": 2.9802322387695312e-08,
+      "exp_avg": 3.725290298461914e-09,
+      "exp_avg_sq": 4.547473508864641e-12
+    }
+  ],
+  "evalError": 2.9802322387695312e-08,
+  "repeatResumeIdentical": true,
+  "nativeSeedReproduced": true,
+  "parameterTensors": 6,
+  "rejections": {
+    "missing-parameter": "Parameter or optimizer names differ from the model",
+    "wrong-shape": "Wrong shape for final_layer.linear.weight",
+    "missing-moment": "Parameter or optimizer names differ from the model",
+    "nonfinite-value": "The data couldn\u2019t be read because it isn\u2019t in the correct format.",
+    "missing-buffer": "Unsupported dense checkpoint state",
+    "overflowing-batch": "Invalid FP32 values for prediction"
+  },
+  "fixtureSHA256": "05faaf201a7e9ce0dd43ac43618b3fa2095616656dbc08d042e89d87a872284a",
+  "clientSHA256": "eb6472a7956c05467ee7eda2ea11cace118bca8b253a81cc2d70dd046570aa24",
+  "os": "27.3",
+  "chip": "Apple M3 Max",
+  "xcode": "Xcode 27.3\nBuild version 27C5020n"
+}

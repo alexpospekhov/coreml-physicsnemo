@@ -1,0 +1,88 @@
+{
+  "checkpoint_sha256": "22c9f41c4c936e434c86ef746a4a8bc8109b135f9756fe1b12e72992f63280df",
+  "client_sha256": "d131ff083cb03590abb9f959d5849e8b6a9fce17cb4fa2f34e48dcd7a813d793",
+  "parameters": 6577413,
+  "asset_files": {
+    "main.hash": "6d62f55f525c96974c2104c5ab6100eee374129fb0f105151b8a3c03e664fc23",
+    "main.mlirb": "38bec4d8fb300efeab8ea2895fe3984f019e89a249b39795b74e6e9e7c2d3a90",
+    "metadata.json": "0c7b9ddd2a1a4b0603c15f2abb7ce78a98600be361dde26a273671c893edc5e5"
+  },
+  "signature": [
+    {
+      "name": "main",
+      "outputs": [
+        {
+          "type": "NDArray (Float32, 1 \u00d7 1024 \u00d7 4)",
+          "name": "fields"
+        },
+        {
+          "type": "NDArray (Float32, 1 \u00d7 1)",
+          "name": "drag"
+        }
+      ],
+      "inputs": [
+        {
+          "name": "vertices",
+          "type": "NDArray (Float32, 1 \u00d7 1024 \u00d7 3)"
+        },
+        {
+          "type": "NDArray (Int32, 75000 \u00d7 8)",
+          "name": "p2g_0"
+        },
+        {
+          "type": "NDArray (Int32, 75000 \u00d7 8)",
+          "name": "p2g_1"
+        },
+        {
+          "type": "NDArray (Int32, 75000 \u00d7 8)",
+          "name": "p2g_2"
+        },
+        {
+          "type": "NDArray (Int32, 1024 \u00d7 24)",
+          "name": "g2p_0"
+        },
+        {
+          "name": "g2p_1",
+          "type": "NDArray (Int32, 1024 \u00d7 24)"
+        },
+        {
+          "name": "g2p_2",
+          "type": "NDArray (Int32, 1024 \u00d7 24)"
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "points": 1024,
+      "synthetic_normalized": true,
+      "input_sha256": {
+        "vertices": "bbeeeb60d6d4c879319f42a218928314c84daa526dbb22c563e57405aab39585",
+        "p2g_0": "1afa7806eb6dbe63d8ce4483d45c1142a008df4c6e091890b94587442c3f77ea",
+        "p2g_1": "f6678f3a7ac6fc5f515e356e9ac49a9ed06abf13f4cd223763eab3b4eda0dccb",
+        "p2g_2": "311161ff9a0a8953433510d82bb34c785cdc264ef9205ab9ebeff4522befc2d9",
+        "g2p_0": "73737c4271cdb618cdf81cf9ee74977009a79cbb1d4274a635a002eae57f8825",
+        "g2p_1": "7f4eaf386d2fc584936fda71b428988cbbcc3c4ec04057be18d531152c674a28",
+        "g2p_2": "db66276499dba7eb3d9886b398a17262c22eda0472315b9321982978b8a709bd"
+      },
+      "output_sha256": {
+        "fields": "e55f24c585c6c80e5725c0aa440ceb04c08eec86c27930b1c0a94ee6e78e767d",
+        "drag": "84a437c64d995ef8bfc00052108ddd7b9d684aa83cf7743975ee70001432e77f"
+      },
+      "swift_timing_ms": {
+        "load_ms": 3256.013375,
+        "run_ms": 6839.710917
+      },
+      "fields_mae": 5.202898137213197e-06,
+      "fields_max_abs": 0.00012731552124023438,
+      "fields_relative_l2": 9.120156204821807e-06,
+      "drag_abs_err": 2.384185791015625e-07,
+      "per_channel_mae": [
+        3.521789039950818e-06,
+        5.463720299303532e-06,
+        6.410849891835824e-06,
+        5.415233317762613e-06
+      ]
+    }
+  ]
+}
