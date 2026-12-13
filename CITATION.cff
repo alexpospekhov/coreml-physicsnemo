@@ -11,6 +11,20 @@ url: "https://github.com/alexpospekhov/coreml-physicsnemo"
 license: Apache-2.0
 version: "2.0.0"
 date-released: "2026-12-13"
+doi: "10.5281/zenodo.25154083"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25154083"
+    description: "Zenodo archive of v2.0.0 source code"
+  - type: doi
+    value: "10.5281/zenodo.24891251"
+    description: "Zenodo concept DOI (all versions)"
+  - type: doi
+    value: "10.57967/hf/12403"
+    description: "Hugging Face Dataset: PhysicsNeMo-CoreAI-Apple-Silicon (24 Core AI 1.0 GA bundles)"
+  - type: doi
+    value: "10.57967/hf/12206"
+    description: "Hugging Face Weights (legacy v0.1.1): coreml-physicsnemo"
 keywords:
   - apple-silicon
   - swift
